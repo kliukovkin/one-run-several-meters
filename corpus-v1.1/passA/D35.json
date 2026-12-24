@@ -1,0 +1,102 @@
+{
+ "id": "D35",
+ "notes": "Energy from NVML cumulative energy counter differenced at task start and end. Headline is relative saving (up to 22%) in mJ/tok; Table 8 labels it energy per output token, while Sec. 5.1 divides total energy by prompt plus generated tokens. Custom CUDA kernels are mentioned but no CUDA or driver version. Table 9 and other hardware carry no energy figures.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We measured the total energy consumed by"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We measured the total energy consumed by"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "the GPU devices during LLM serving using NVML’s"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "the GPU devices during LLM serving using NVML’s"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "API returns the cumulative energy used from the time the"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "energy by invoking it at the start and end of the task and"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "energy by invoking it at the start and end of the task and"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "We implement layered prefill on top of vLLM (Kwon et al.,"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "arrivals with a Poisson process."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Table 8 reports energy per output token (mJ/tok) together"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "equipped with two NVIDIA H100 GPUs (80 GB each) con-"
+  }
+ }
+}

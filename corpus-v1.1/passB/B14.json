@@ -1,0 +1,102 @@
+{
+ "id": "B14",
+ "notes": "Zeus reading NVML (GPU) and RAPL (CPU/DRAM). energy_method coded power_integration because the paper says sampled power readings are summed over the workflow interval (although ZeusMonitor windows are used, which may difference counters; the paper does not say so). regime ambiguous: batch size (max-num-seqs) is swept at a fixed closed-loop concurrency of 8 or 16 users; coded fixed_batch, arrival_process is the alternative. Two headline units: energy per token (2.6x) and total energy per workflow in J (28% vLLM vs Parrot). Background interference is said to be isolated, but no idle/baseline handling is described. amdsmi is mentioned only as a Zeus capability. Parrot version not given; vLLM 0.9.1 given.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "throughput, and component-level (e.g., CPU, GPU, and DRAM) energy use."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "thermal conditions, we utilized Zeus [34] to measure component-level energy consumption, for repeated trials to ensure"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "component power traces (CPU, GPU, and DRAM) over the workflow’s execution interval."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "CPU/DRAM and NVML for NVIDIA GPU monitoring."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "run is computed by summing the sampled power readings across all components and time windows, using RAPL for"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Zeus reports windowed average energy consumption at one-second granularity"
+  },
+  "sampling_value_ms": {
+   "code": "1000",
+   "quote": "Zeus reports windowed average energy consumption at one-second granularity"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "run is computed by summing the sampled power readings across all components and time windows, using RAPL for"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "component power traces (CPU, GPU, and DRAM) over the workflow’s execution interval."
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "Serving Systems: We evaluate our workloads on two serving systems, vLLM [52] and Parrot [41], which embody distinct"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "We use vLLM V1 engine [53] (version 0.9.1)"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "stack includes CUDA 12.6, cuDNN 9.1.0, and Ubuntu 24.04.2 LTS"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": "with active cooling and isolating the inference process to eliminate background interference so that only the energy"
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "Section 4.2. We fix concurrency at 16 users per workload to ensure comparability"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy per Token: We measure energy efficiency using the metric of energy per token, defined as the ratio between"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "We evaluate the following metrics, repeating each experiment ten times and reporting the mean with a 95% confidence"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "NVIDIA Ampere A100 GPU [18] with 40 GB of HBM2 memory."
+  }
+ }
+}

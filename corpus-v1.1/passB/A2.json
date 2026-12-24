@@ -1,0 +1,102 @@
+{
+ "id": "A2",
+ "notes": "CodeCarbon-only study covering 88 models across 10 tasks; LLM part = text generation, summarization and zero-shot BLOOMz/Flan-T5. if_nvml coded yes by the CodeCarbon rule (NVML is not named). if_rapl coded yes because the paper mentions CPU energy in the CodeCarbon breakdown; RAPL itself is not named, and CodeCarbon could have used a fallback estimate. Headline is kWh per 1,000 inferences, coded wh_per_query. Idle power of the seven unused GPUs is stated as included; no idle value given. Window = the set of 1,000 inferences; whether model loading is included is not stated. Training/finetuning energies in Table 5 come from other papers or TDP and are not coded.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "deployment cost as the amount of energy and carbon required to perform 1,000 inferences on representative benchmark dataset using"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "used the Code Carbon package [47] to measure both the energy consumed and the carbon emitted during inference 3 ."
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "fine-grained breakdown by hardware component (GPU, CPU and RAM), which can be used to carry out further analyses."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "used the Code Carbon package [47] to measure both the energy consumed and the carbon emitted during inference 3 ."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "fine-grained breakdown by hardware component (GPU, CPU and RAM), which can be used to carry out further analyses."
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "alongside the logs produced by Code Carbon, which not only provides the total energy consumed but also a more"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "For each model, we ran 1,000 inferences for each of the 3 datasets from the task it was trained for (listed in Table 1),"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "using the Transformers [55] library. We ran each set of inferences 10 times to ensure statistical significance of our"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "While all of our experiments were run on a single GPU, the idle power usage of the other GPUs is also reflected in the numbers that we report in our"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "measurements. We set up the inferences sequentially – i.e., without batching – in order to reflect the variability of"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "Mean and standard deviation of energy per 1,000 queries for the ten tasks examined in our analysis."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "using the Transformers [55] library. We ran each set of inferences 10 times to ensure statistical significance of our"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "We ran all of our experiments on a node of 8 NVIDIA A100-SXM4-80GB GPUs hosted on Amazon Web Services, and"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D92",
+ "notes": "Apple M4 Mac Mini, llama.cpp, powermetrics at 100 ms, CPU+GPU SoC package energy by numerical integration; energy is the fitness of a compiler-pass search, headline is relative energy reduction of optimised vs -O0/-O3 builds. llama.cpp version/commit not stated (hashes promised in a later repository). Threats to validity say claims refer to processor-level energy, not wall power. Idle not mentioned. LLVM version 16.0.6 is not an engine version.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Experiments conducted on a Mac Mini with Apple Silicon M4 using llama.cpp demonstrate that, for two Llama"
+  },
+  "boundary": {
+   "code": "soc_package",
+   "quote": "measuring both total SoC energy"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "For energy consumption measurements, the powermetrics [50] tool"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "interval of 100 ms was selected to balance measurement granularity"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "interval of 100 ms was selected to balance measurement granularity"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "Unlike wall-power meters, which aggregate total sys-"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "power samples over the execution runtime"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "power samples over the execution runtime"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "llama.cpp [4] is an inference engine for LLMs written in C/C++"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "-n 128, forcing the processing and generation of 128 tokens, respec-"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "measuring both total SoC energy"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "every candidate solution is executed 5 times, and"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "We employ a Mac device that incorporates the Apple Silicon M4 chip,"
+  }
+ }
+}

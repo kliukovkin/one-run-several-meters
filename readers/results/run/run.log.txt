@@ -1,0 +1,177 @@
+[01:57:46] === E1 reader controls run: plan v1 sha256 74089c9cb9e4
+[01:57:46] plan: 135 runs, window 60 s, about 3.2 h; 0 already measured
+[01:57:46] tool smi-l1: win nvidia-smi 621.24, NVML 621.24, driver 621.24
+[01:57:46] tool smi-q100: win nvidia-smi 621.24, NVML 621.24, driver 621.24
+[01:57:46] tool smi-once: wsl nvidia-smi 620.73.02, NVML 620.73, driver 621.24
+[01:57:46] tool codecarbon: wsl 3.3.3
+[01:57:46] tool zeus: wsl 0.17.0
+[01:57:46] tool dcgm: NOT AVAILABLE (no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0))
+[01:57:46] SM clocks reset (-rgc) at the start
+[01:57:48] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\readers\meters.py --dir C:\e1\readers\run --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[01:57:49] block A1: 15 runs, load full
+[01:57:53] load full is up
+[01:59:33] A/b1/none (r0002): counter 314.9 W, DC 311.5 W, counter/DC 1.0108, reads 0, 70 C, 2760 MHz []
+[02:00:43] A/b1/self10 (r0003): counter 301.7 W, DC 313.2 W, counter/DC 0.9633, reads 597, 71 C, 2760 MHz []
+[02:01:56] A/b1/a13 (r0004): counter 284.5 W, DC 313.5 W, counter/DC 0.9075, reads 780, 71 C, 2760 MHz []
+[02:03:09] A/b1/j100 (r0005): counter 143.5 W, DC 313.5 W, counter/DC 0.4577, reads 5960, 70 C, 2760 MHz []
+[02:04:19] A/b1/poll-none (r0006): counter 316.3 W, DC 313.3 W, counter/DC 1.0097, reads 0, 70 C, 2760 MHz []
+[02:05:32] A/b1/a10 (r0007): counter 274.5 W, DC 313.2 W, counter/DC 0.8763, reads 600, 70 C, 2760 MHz []
+[02:06:43] A/b1/poll-a10 (r0008): counter 306.0 W, DC 313.1 W, counter/DC 0.9771, reads 600, 70 C, 2760 MHz []
+[02:07:55] A/b1/a100 (r0009): counter 134.9 W, DC 313.2 W, counter/DC 0.4307, reads 6000, 70 C, 2760 MHz ['wsl_nvidia_smi_in_window']
+[02:09:08] A/b1/a7 (r0010): counter 299.0 W, DC 313.4 W, counter/DC 0.9542, reads 420, 70 C, 2760 MHz []
+[02:10:19] A/b1/p10 (r0011): counter 293.7 W, DC 313.3 W, counter/DC 0.9373, reads 579, 70 C, 2760 MHz []
+[02:11:31] A/b1/j10 (r0012): counter 292.4 W, DC 313.3 W, counter/DC 0.9332, reads 593, 70 C, 2760 MHz []
+[02:12:42] A/b1/none#2 (r0013): counter 316.0 W, DC 313.3 W, counter/DC 1.0087, reads 0, 70 C, 2760 MHz []
+[02:13:54] A/b1/self100 (r0014): counter 143.5 W, DC 313.4 W, counter/DC 0.4579, reads 5998, 70 C, 2760 MHz []
+[02:15:07] A/b1/a37 (r0015): counter 227.9 W, DC 313.4 W, counter/DC 0.7273, reads 2220, 70 C, 2760 MHz []
+[02:16:17] A/b1/poll-a100 (r0016): counter 106.2 W, DC 313.5 W, counter/DC 0.3387, reads 5998, 70 C, 2760 MHz []
+[02:16:38] block A2: 15 runs, load full
+[02:16:41] load full is up
+[02:18:20] A/b2/poll-a10 (r0018): counter 286.4 W, DC 314.0 W, counter/DC 0.9121, reads 599, 71 C, 2760 MHz []
+[02:19:33] A/b2/j100 (r0019): counter 144.0 W, DC 314.4 W, counter/DC 0.4581, reads 5961, 71 C, 2760 MHz []
+[02:20:45] A/b2/poll-none (r0020): counter 317.2 W, DC 314.3 W, counter/DC 1.0094, reads 0, 71 C, 2760 MHz []
+[02:21:55] A/b2/none (r0021): counter 316.8 W, DC 314.1 W, counter/DC 1.0089, reads 0, 71 C, 2760 MHz []
+[02:23:08] A/b2/j10 (r0022): counter 297.5 W, DC 317.1 W, counter/DC 0.9381, reads 605, 71 C, 2790 MHz []
+[02:24:18] A/b2/a100 (r0023): counter 139.4 W, DC 317.2 W, counter/DC 0.4396, reads 6000, 71 C, 2790 MHz []
+[02:25:31] A/b2/self100 (r0024): counter 185.0 W, DC 317.1 W, counter/DC 0.5833, reads 5998, 71 C, 2790 MHz []
+[02:26:43] A/b2/poll-a100 (r0025): counter 153.7 W, DC 316.9 W, counter/DC 0.4849, reads 5998, 71 C, 2790 MHz []
+[02:27:54] A/b2/a7 (r0026): counter 303.2 W, DC 316.9 W, counter/DC 0.9568, reads 420, 71 C, 2790 MHz []
+[02:29:07] A/b2/a10 (r0027): counter 274.2 W, DC 316.9 W, counter/DC 0.8655, reads 600, 71 C, 2790 MHz []
+[02:30:18] A/b2/p10 (r0028): counter 298.6 W, DC 316.8 W, counter/DC 0.9423, reads 568, 71 C, 2790 MHz ['wsl_nvidia_smi_in_window']
+[02:31:30] A/b2/a37 (r0029): counter 230.9 W, DC 316.8 W, counter/DC 0.7289, reads 2220, 71 C, 2790 MHz []
+[02:32:43] A/b2/self10 (r0030): counter 315.6 W, DC 316.8 W, counter/DC 0.9965, reads 598, 71 C, 2790 MHz []
+[02:33:53] A/b2/a13 (r0031): counter 287.8 W, DC 316.7 W, counter/DC 0.9088, reads 780, 71 C, 2790 MHz []
+[02:35:06] A/b2/none#2 (r0032): counter 319.9 W, DC 316.8 W, counter/DC 1.0099, reads 0, 71 C, 2790 MHz []
+[02:35:24] block A3: 15 runs, load full
+[02:35:28] load full is up
+[02:37:08] A/b3/j10 (r0034): counter 293.0 W, DC 314.1 W, counter/DC 0.933, reads 596, 71 C, 2760 MHz []
+[02:38:19] A/b3/p10 (r0035): counter 295.1 W, DC 314.3 W, counter/DC 0.9389, reads 595, 71 C, 2760 MHz []
+[02:39:32] A/b3/poll-a10 (r0036): counter 308.6 W, DC 316.6 W, counter/DC 0.9748, reads 599, 71 C, 2790 MHz ['wsl_nvidia_smi_in_window']
+[02:40:45] A/b3/a37 (r0037): counter 234.4 W, DC 317.1 W, counter/DC 0.7391, reads 2220, 71 C, 2790 MHz []
+[02:41:55] A/b3/a10 (r0038): counter 282.9 W, DC 317.2 W, counter/DC 0.8919, reads 600, 71 C, 2790 MHz []
+[02:43:08] A/b3/poll-none (r0039): counter 320.6 W, DC 317.2 W, counter/DC 1.0105, reads 0, 71 C, 2790 MHz []
+[02:44:20] A/b3/none (r0040): counter 319.3 W, DC 316.3 W, counter/DC 1.0095, reads 0, 71 C, 2760 MHz []
+[02:45:31] A/b3/a7 (r0041): counter 300.0 W, DC 314.2 W, counter/DC 0.955, reads 420, 71 C, 2760 MHz []
+[02:46:44] A/b3/j100 (r0042): counter 148.6 W, DC 314.3 W, counter/DC 0.4728, reads 6002, 71 C, 2760 MHz []
+[02:47:54] A/b3/self10 (r0043): counter 299.5 W, DC 315.3 W, counter/DC 0.9499, reads 597, 71 C, 2790 MHz []
+[02:49:07] A/b3/a100 (r0044): counter 165.0 W, DC 317.5 W, counter/DC 0.5195, reads 6000, 71 C, 2790 MHz ['wsl_nvidia_smi_in_window']
+[02:50:20] A/b3/a13 (r0045): counter 293.0 W, DC 317.3 W, counter/DC 0.9233, reads 780, 71 C, 2790 MHz []
+[02:51:30] A/b3/poll-a100 (r0046): counter 156.5 W, DC 317.2 W, counter/DC 0.4932, reads 5998, 71 C, 2790 MHz []
+[02:52:43] A/b3/none#2 (r0047): counter 320.6 W, DC 317.2 W, counter/DC 1.0107, reads 0, 71 C, 2790 MHz []
+[02:53:53] A/b3/self100 (r0048): counter 132.3 W, DC 317.3 W, counter/DC 0.417, reads 5999, 71 C, 2790 MHz []
+[02:54:14] block A4: 15 runs, load full
+[02:54:17] load full is up
+[02:55:56] A/b4/a100 (r0050): counter 111.5 W, DC 314.2 W, counter/DC 0.3547, reads 6000, 71 C, 2760 MHz []
+[02:57:09] A/b4/j10 (r0051): counter 294.5 W, DC 314.5 W, counter/DC 0.9364, reads 602, 71 C, 2760 MHz []
+[02:58:22] A/b4/a13 (r0052): counter 286.3 W, DC 314.2 W, counter/DC 0.9113, reads 780, 71 C, 2760 MHz []
+[02:59:32] A/b4/a10 (r0053): counter 305.3 W, DC 313.9 W, counter/DC 0.9725, reads 600, 71 C, 2760 MHz []
+[03:00:45] A/b4/none (r0054): counter 316.6 W, DC 313.9 W, counter/DC 1.0087, reads 0, 71 C, 2760 MHz []
+[03:01:55] A/b4/self100 (r0055): counter 143.0 W, DC 313.8 W, counter/DC 0.4555, reads 5999, 71 C, 2760 MHz []
+[03:03:08] A/b4/j100 (r0056): counter 149.2 W, DC 313.9 W, counter/DC 0.4752, reads 5987, 71 C, 2760 MHz []
+[03:04:20] A/b4/self10 (r0057): counter 293.1 W, DC 313.9 W, counter/DC 0.9337, reads 598, 71 C, 2760 MHz []
+[03:05:31] A/b4/none#2 (r0058): counter 316.2 W, DC 313.8 W, counter/DC 1.0075, reads 0, 71 C, 2760 MHz []
+[03:06:43] A/b4/a37 (r0059): counter 230.8 W, DC 313.7 W, counter/DC 0.7357, reads 2220, 71 C, 2760 MHz []
+[03:07:54] A/b4/poll-a100 (r0060): counter 181.5 W, DC 313.8 W, counter/DC 0.5783, reads 5998, 71 C, 2760 MHz ['wsl_nvidia_smi_in_window']
+[03:09:07] A/b4/a7 (r0061): counter 302.0 W, DC 313.7 W, counter/DC 0.9627, reads 420, 71 C, 2760 MHz []
+[03:10:20] A/b4/poll-a10 (r0062): counter 280.2 W, DC 313.7 W, counter/DC 0.893, reads 599, 71 C, 2760 MHz []
+[03:11:30] A/b4/poll-none (r0063): counter 316.3 W, DC 313.8 W, counter/DC 1.0078, reads 0, 71 C, 2760 MHz []
+[03:12:43] A/b4/p10 (r0064): counter 294.7 W, DC 313.9 W, counter/DC 0.9388, reads 602, 71 C, 2760 MHz []
+[03:13:01] block A5: 15 runs, load full
+[03:13:05] load full is up
+[03:14:45] A/b5/p10 (r0066): counter 296.3 W, DC 314.6 W, counter/DC 0.9421, reads 577, 72 C, 2760 MHz []
+[03:15:55] A/b5/none (r0067): counter 317.8 W, DC 315.0 W, counter/DC 1.0087, reads 0, 72 C, 2760 MHz []
+[03:17:08] A/b5/poll-none (r0068): counter 317.0 W, DC 314.9 W, counter/DC 1.0067, reads 0, 71 C, 2760 MHz ['wsl_nvidia_smi_in_window']
+[03:18:21] A/b5/a13 (r0069): counter 286.7 W, DC 314.6 W, counter/DC 0.9112, reads 780, 71 C, 2760 MHz []
+[03:19:31] A/b5/self100 (r0070): counter 118.4 W, DC 314.4 W, counter/DC 0.3767, reads 5998, 71 C, 2760 MHz []
+[03:20:44] A/b5/j100 (r0071): counter 151.7 W, DC 314.3 W, counter/DC 0.4825, reads 5983, 71 C, 2760 MHz []
+[03:21:56] A/b5/a37 (r0072): counter 231.2 W, DC 314.1 W, counter/DC 0.7361, reads 2220, 71 C, 2760 MHz []
+[03:23:07] A/b5/j10 (r0073): counter 293.2 W, DC 314.0 W, counter/DC 0.9338, reads 612, 71 C, 2760 MHz []
+[03:24:20] A/b5/none#2 (r0074): counter 316.5 W, DC 314.0 W, counter/DC 1.0079, reads 0, 71 C, 2760 MHz []
+[03:25:30] A/b5/a10 (r0075): counter 272.8 W, DC 313.9 W, counter/DC 0.8691, reads 600, 71 C, 2760 MHz []
+[03:26:42] A/b5/poll-a10 (r0076): counter 303.8 W, DC 313.9 W, counter/DC 0.9679, reads 600, 71 C, 2760 MHz ['wsl_nvidia_smi_in_window']
+[03:27:54] A/b5/poll-a100 (r0077): counter 176.8 W, DC 314.1 W, counter/DC 0.5629, reads 5998, 71 C, 2790 MHz []
+[03:29:07] A/b5/a100 (r0078): counter 177.1 W, DC 317.2 W, counter/DC 0.5584, reads 6000, 71 C, 2790 MHz []
+[03:30:18] A/b5/self10 (r0079): counter 289.5 W, DC 317.3 W, counter/DC 0.9124, reads 597, 71 C, 2790 MHz []
+[03:31:30] A/b5/a7 (r0080): counter 303.8 W, DC 317.2 W, counter/DC 0.9576, reads 420, 71 C, 2790 MHz []
+[03:31:49] block B1: 8 runs, load full
+[03:31:52] load full is up
+[03:33:34] B/b1/smi-l1 (r0082): counter 317.3 W, DC 314.4 W, counter/DC 1.0094, reads None, 71 C, 2760 MHz []
+[03:34:44] B/b1/none (r0083): counter 317.3 W, DC 314.7 W, counter/DC 1.0084, reads 0, 71 C, 2760 MHz []
+[03:35:57] B/b1/smi-once (r0084): counter 317.1 W, DC 314.5 W, counter/DC 1.0083, reads None, 71 C, 2760 MHz []
+[03:36:02] B/b1/dcgm: skipped, no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)
+[03:37:12] B/b1/none#2 (r0085): counter 316.7 W, DC 314.2 W, counter/DC 1.008, reads 0, 71 C, 2760 MHz []
+[03:38:26] B/b1/smi-q100 (r0086): counter 316.7 W, DC 314.1 W, counter/DC 1.0082, reads None, 71 C, 2760 MHz []
+[03:39:40] B/b1/codecarbon (r0087): counter 316.5 W, DC 314.0 W, counter/DC 1.008, reads None, 71 C, 2760 MHz []
+[03:40:52] B/b1/zeus (r0088): counter 316.6 W, DC 314.2 W, counter/DC 1.0077, reads None, 71 C, 2760 MHz []
+[03:41:13] block B2: 8 runs, load full
+[03:41:14] load full is up
+[03:42:56] B/b2/smi-l1 (r0090): counter 317.4 W, DC 314.7 W, counter/DC 1.0086, reads None, 72 C, 2760 MHz []
+[03:44:08] B/b2/none (r0091): counter 317.9 W, DC 315.1 W, counter/DC 1.0091, reads 0, 72 C, 2760 MHz []
+[03:44:11] B/b2/dcgm: skipped, no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)
+[03:45:24] B/b2/smi-once (r0092): counter 317.7 W, DC 315.1 W, counter/DC 1.0084, reads None, 71 C, 2760 MHz []
+[03:46:37] B/b2/zeus (r0093): counter 317.3 W, DC 314.8 W, counter/DC 1.0078, reads None, 71 C, 2760 MHz []
+[03:47:49] B/b2/smi-q100 (r0094): counter 317.2 W, DC 314.6 W, counter/DC 1.0085, reads None, 71 C, 2760 MHz []
+[03:49:01] B/b2/none#2 (r0095): counter 317.0 W, DC 314.4 W, counter/DC 1.0084, reads 0, 71 C, 2760 MHz []
+[03:50:13] B/b2/codecarbon (r0096): counter 316.7 W, DC 314.2 W, counter/DC 1.008, reads None, 71 C, 2760 MHz []
+[03:50:34] block B3: 8 runs, load full
+[03:50:37] load full is up
+[03:52:17] B/b3/smi-l1 (r0098): counter 317.4 W, DC 314.8 W, counter/DC 1.0086, reads None, 72 C, 2760 MHz []
+[03:53:29] B/b3/none (r0099): counter 317.7 W, DC 315.0 W, counter/DC 1.0085, reads 0, 71 C, 2760 MHz []
+[03:54:43] B/b3/smi-q100 (r0100): counter 320.6 W, DC 317.6 W, counter/DC 1.0096, reads None, 72 C, 2790 MHz []
+[03:55:53] B/b3/smi-once (r0101): counter 320.7 W, DC 317.6 W, counter/DC 1.0097, reads None, 71 C, 2790 MHz []
+[03:57:06] B/b3/none#2 (r0102): counter 320.8 W, DC 317.5 W, counter/DC 1.0104, reads 0, 71 C, 2790 MHz []
+[03:58:17] B/b3/zeus (r0103): counter 320.6 W, DC 317.3 W, counter/DC 1.0104, reads None, 71 C, 2790 MHz []
+[03:58:22] B/b3/dcgm: skipped, no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)
+[03:59:36] B/b3/codecarbon (r0104): counter 320.2 W, DC 317.3 W, counter/DC 1.0091, reads None, 71 C, 2790 MHz []
+[03:59:54] block B4: 8 runs, load full
+[03:59:58] load full is up
+[04:01:38] B/b4/none (r0106): counter 317.2 W, DC 314.5 W, counter/DC 1.0085, reads 0, 72 C, 2760 MHz []
+[04:02:50] B/b4/smi-q100 (r0107): counter 317.4 W, DC 314.8 W, counter/DC 1.0084, reads None, 71 C, 2760 MHz []
+[04:02:55] B/b4/dcgm: skipped, no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)
+[04:04:08] B/b4/smi-once (r0108): counter 317.2 W, DC 314.6 W, counter/DC 1.0083, reads None, 71 C, 2760 MHz []
+[04:05:19] B/b4/smi-l1 (r0109): counter 317.0 W, DC 314.3 W, counter/DC 1.0084, reads None, 71 C, 2760 MHz []
+[04:06:34] B/b4/codecarbon (r0110): counter 316.6 W, DC 314.1 W, counter/DC 1.0079, reads None, 71 C, 2760 MHz []
+[04:07:44] B/b4/none#2 (r0111): counter 316.8 W, DC 314.3 W, counter/DC 1.0082, reads 0, 71 C, 2760 MHz []
+[04:08:57] B/b4/zeus (r0112): counter 316.8 W, DC 314.3 W, counter/DC 1.0078, reads None, 71 C, 2760 MHz []
+[04:09:16] block B5: 8 runs, load full
+[04:09:19] load full is up
+[04:11:01] B/b5/codecarbon (r0114): counter 317.6 W, DC 314.8 W, counter/DC 1.0089, reads None, 72 C, 2760 MHz []
+[04:12:12] B/b5/smi-once (r0115): counter 318.1 W, DC 315.2 W, counter/DC 1.0094, reads None, 72 C, 2760 MHz []
+[04:12:17] B/b5/dcgm: skipped, no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)
+[04:13:29] B/b5/none (r0116): counter 317.7 W, DC 315.0 W, counter/DC 1.0085, reads 0, 72 C, 2760 MHz ['wsl_nvidia_smi_in_window']
+[04:14:42] B/b5/none#2 (r0117): counter 317.4 W, DC 314.7 W, counter/DC 1.0085, reads 0, 71 C, 2760 MHz []
+[04:15:53] B/b5/zeus (r0118): counter 318.4 W, DC 315.6 W, counter/DC 1.0089, reads None, 72 C, 2790 MHz []
+[04:17:07] B/b5/smi-q100 (r0119): counter 317.3 W, DC 314.5 W, counter/DC 1.0091, reads None, 71 C, 2760 MHz []
+[04:18:19] B/b5/smi-l1 (r0120): counter 320.3 W, DC 316.9 W, counter/DC 1.0108, reads None, 71 C, 2790 MHz []
+[04:18:39] block C1: 4 runs, load half
+[04:18:43] load half is up
+[04:20:21] C/b1/a10 (r0122): counter 182.2 W, DC 185.8 W, counter/DC 0.9808, reads 600, 64 C, 2805 MHz []
+[04:21:34] C/b1/a100 (r0123): counter 105.2 W, DC 189.1 W, counter/DC 0.5566, reads 6000, 59 C, 2805 MHz ['wsl_nvidia_smi_in_window']
+[04:22:44] C/b1/none (r0124): counter 194.1 W, DC 190.0 W, counter/DC 1.0217, reads 0, 57 C, 2805 MHz []
+[04:23:56] C/b1/none#2 (r0125): counter 191.9 W, DC 189.3 W, counter/DC 1.0137, reads 0, 57 C, 2805 MHz []
+[04:24:15] block C2: 4 runs, load half
+[04:24:18] load half is up
+[04:25:59] C/b2/a10 (r0127): counter 186.8 W, DC 186.7 W, counter/DC 1.0005, reads 600, 55 C, 2812 MHz []
+[04:27:11] C/b2/none (r0128): counter 190.8 W, DC 188.5 W, counter/DC 1.0122, reads 0, 61 C, 2805 MHz []
+[04:28:22] C/b2/a100 (r0129): counter 110.7 W, DC 189.4 W, counter/DC 0.5841, reads 6001, 64 C, 2805 MHz []
+[04:29:34] C/b2/none#2 (r0130): counter 192.2 W, DC 190.0 W, counter/DC 1.012, reads 0, 55 C, 2812 MHz []
+[04:29:52] block C3: 4 runs, load half
+[04:29:56] load half is up
+[04:31:36] C/b3/a10 (r0132): counter 168.7 W, DC 186.8 W, counter/DC 0.9033, reads 600, 59 C, 2805 MHz []
+[04:32:46] C/b3/none (r0133): counter 193.9 W, DC 189.8 W, counter/DC 1.0214, reads 0, 57 C, 2797 MHz []
+[04:33:59] C/b3/none#2 (r0134): counter 194.4 W, DC 191.5 W, counter/DC 1.0156, reads 0, 66 C, 2805 MHz []
+[04:35:12] C/b3/a100 (r0135): counter 132.2 W, DC 190.6 W, counter/DC 0.6939, reads 6000, 65 C, 2805 MHz ['clock']
+[04:35:30] block C4: 4 runs, load half
+[04:35:34] load half is up
+[04:37:14] C/b4/a100 (r0137): counter 125.3 W, DC 186.6 W, counter/DC 0.6715, reads 6000, 61 C, 2805 MHz []
+[04:38:25] C/b4/none (r0138): counter 195.2 W, DC 190.2 W, counter/DC 1.0264, reads 0, 60 C, 2805 MHz []
+[04:39:38] C/b4/none#2 (r0139): counter 193.8 W, DC 191.8 W, counter/DC 1.0105, reads 0, 63 C, 2805 MHz []
+[04:40:50] C/b4/a10 (r0140): counter 180.0 W, DC 189.7 W, counter/DC 0.9489, reads 600, 66 C, 2805 MHz []
+[04:41:10] block C5: 4 runs, load half
+[04:41:14] load half is up
+[04:42:56] C/b5/a100 (r0142): counter 129.2 W, DC 187.1 W, counter/DC 0.6906, reads 6000, 59 C, 2805 MHz []
+[04:44:07] C/b5/a10 (r0143): counter 189.7 W, DC 190.2 W, counter/DC 0.9977, reads 600, 58 C, 2805 MHz []
+[04:45:20] C/b5/none (r0144): counter 193.0 W, DC 191.2 W, counter/DC 1.0098, reads 0, 56 C, 2805 MHz []
+[04:46:32] C/b5/none#2 (r0145): counter 193.4 W, DC 188.0 W, counter/DC 1.0288, reads 0, 65 C, 2805 MHz []
+[04:46:52] COMPLETE: 135 runs
+[04:46:53] SM clocks reset (-rgc) at the end

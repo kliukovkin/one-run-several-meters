@@ -1,0 +1,102 @@
+{
+ "id": "D8",
+ "notes": "GPU-only energy from DCGM power samples at 100 ms, summed x 0.1 s. nvidia-smi (1000 ms) vs dcgm (100 ms) aggregated energy compared -> internal_only. Window = largest consecutive segment with GPU utilization > 0%; idle power 34-36 W reported but not subtracted (coded excluded_by_window; measured_not_subtracted also arguable). Headline Table 2 reports average energy per task run in Wh; Table 4 also gives Wh/query (coded energy_total). SM/memory clocks fixed (GPU clock frequency, not a time source).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Measuring and comparing GPU energy consumption across various decoding strategies"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We use Nvidia built-in power sensors to measure GPU power consumption in our experiments."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "We use Nvidia built-in power sensors to measure GPU power consumption in our experiments."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "two on-board monitoring tools: Nvidia System Management Interface51(nvidia-smi) and Nvidia Data Center"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Since we recorded power measurements at 100-millisecond intervals"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "Since we recorded power measurements at 100-millisecond intervals"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "between nvidia-smi (with a 1000 ms interval) and dcgm (with a 100 ms interval)"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "joules is equivalent to the summation of the recorded power values over the entire inference duration multiply"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We then selected the largest consecutive active segment, which corresponds to the main text generation"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "HuggingFace Transformers library, which is enabled by default during inference."
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "have been implemented in the Hugging Face48 library (v4.51.3)."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "workload, filtering out idle periods before and after inference."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "The batch size was set to 1 in all experiments"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "hyperparameter was averaged across all 5 runs and reported in watt-hours."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "hyperparameters, repeating each parameter setting 5 times to ensure reliability and to capture energy variations"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "All the experiments were conducted on a compute node equipped with two NVIDIA A100-PCIE-40GB GPUs"
+  }
+ }
+}

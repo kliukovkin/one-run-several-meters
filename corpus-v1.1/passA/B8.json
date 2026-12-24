@@ -1,0 +1,102 @@
+{
+ "id": "B8",
+ "notes": "sampling: headline energy is from the NVML energy counter (counter_diff); a 50 ms power sampling interval is also stated (used for average power), so sampling_value_ms left null. repeats: stated counts vary (ten runs at 1K tokens, single run for decode at 16K+ output tokens). ext_validation is counter vs integrated NVML power samples. No idle baseline measurement reported. Driver 590.48 is primary; 595.91.07 for profiling, 595.71.05 for replication.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Our primary metric is energy per token (mJ/tok), measured separately for prefill"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Energy is the difference"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "of the board’s NVML energy counter over each run, and average power comes from"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVML power readings sampled every 50 ms. The counter updates at about 10 Hz,"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "The counter updates at about 10 Hz,"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": "NVML power readings sampled every 50 ms. The counter updates at about 10 Hz,"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "power samples agree with the counter to within 2%. Prefill is measured with"
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "of the board’s NVML energy counter over each run, and average power comes from"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "of the board’s NVML energy counter over each run, and average power comes from"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "Every model is served via vLLM [7] in BF16 from its HuggingFace checkpoint, with"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "989 TFLOPS BF16 dense peak, 700 W TDP) with NVIDIA driver 590.48. The"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": "Under eager execution the GPU also idles between kernels while the host launches"
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "speed), five power cap levels from 280 to 700 W, batch sizes from 1 to 32, and"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Our primary metric is energy per token (mJ/tok), measured separately for prefill"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "length, from three warmups and ten runs (the first discarded) at 1K tokens to a"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "on a single NVIDIA H200 SXM (HBM3e, 4.8 TB/s bandwidth,"
+  }
+ }
+}

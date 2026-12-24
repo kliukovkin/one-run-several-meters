@@ -1,0 +1,102 @@
+{
+ "id": "A3",
+ "notes": "Multi-modal benchmark (LLM, VLM, diffusion); coded for the LLM text-generation figures. Energy is measured with Zeus on A100/H100; the paper does not say whether Zeus reads counters or samples power, so sampling=not_stated and energy_method=tool_default. idle=excluded_by_window refers to trimming to the steady state (ramp-up/ramp-down removed); GPU idle baseline itself is not discussed, so not_stated is arguable. Zeus is said to support CPUs and other hardware, but reported energy is GPU only, so if_rapl=no. TDP-based estimates appear only as a comparison. engine=vllm (Diffusers is used for diffusion models only). No repeated runs (checklist item 7).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy measurements of 40 widely used model architectures across 6 different"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "measures the time and energy consumption of each configuration using Zeus [2],"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "We focus on software-based GPU energy measurement for the following reasons:"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "measures the time and energy consumption of each configuration using Zeus [2],"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "a library that provides programmatic energy measurement (Section 3.2)."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "identify the steady state as the time period where the batch size is"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "We adopt production-grade software and hardware (e.g., vLLM [39] on NVIDIA H100 GPUs)"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "when the system is ramping up initially with a full queue or ramping down at the end"
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "saturated at the server’s maximum configured batch size. This steady state is designed to closely"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "our approach is to mainly report energy consumption at the granularity of a single, whole generation"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "Justification: We were not able to run the benchmark multiple times due to the high monetary"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "We ran the benchmark on NVIDIA A100 (40 GB) and H100 (80 GB) GPUs,"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D5",
+ "coder": "OpenAI GPT-6 (Codex)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We measure actual GPU power draw in watt-hours"
+  },
+  "read_depth": {
+   "code": "partial",
+   "quote": "Processing all 𝑇 queries sequentially results in a time complexity"
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "direct GPU energy measurements"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "We measure actual GPU power draw in watt-hours"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "actual resource consumption using the zeus"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "actual resource consumption using the zeus"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "and energy consumption for a query 𝑞𝑡 as follows:"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "compatible models using the transformers [16] library"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "compatible models using the transformers [16] library"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": "GPU with 80 GB VRAM (CUDA 12.2)"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "CUDA 12.2"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "we process each request independently (batch_size = 1)"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "total energy consumption (Wh)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "Inference latency is measured with Python’s time mod-"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "executed 20 runs for GreenServ and each baseline MAB algorithm"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "an NVIDIA A100"
+  }
+ }
+}

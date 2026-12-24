@@ -1,0 +1,102 @@
+{
+ "id": "D39",
+ "notes": "Headline is a percentage energy saving (42%) from DVFS; the absolute unit behind it is energy per query/request in J (Tables XVI, XVIII), with mJ per token in Fig. 3, so metric = j_per_request. The 87% combined routing + DVFS saving is an estimate built from the measured values, not a separate modeled energy source, so kind = measured. Engine is not named (do_sample=False only hints at transformers), so not_stated. torch.cuda.synchronize() is GPU completion sync, not a clock check, so time_source = no. \"Otherwise idle system\" describes the host, not idle-power treatment. RTX PRO 6000 coded datacenter by v1.2 rule.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "quency (2842 MHz), average energy per query ranged from"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "energy at both end-to-end and phase-level granularity."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "ments reflect GPU consumption only and exclude system-level"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "using NVIDIA Management Library (NVML) telemetry via"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "nvidia-smi, sampled at 10 ms and integrated to compute"
+  },
+  "sampling_value_ms": {
+   "code": "10",
+   "quote": "nvidia-smi, sampled at 10 ms and integrated to compute"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "nvidia-smi, sampled at 10 ms and integrated to compute"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "power over inference duration. Latency is measured as end-"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "system, using batch sizes of 1, 4, and 8 to ensure controlled"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "per-request energy in joules. All timing measurements use"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "torch.cuda.synchronize() to ensure GPU operations"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "repeated three times, and we report mean values. Experiments"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "RTX PRO 6000 (Blackwell) GPU with 96 GB memory,"
+  }
+ }
+}

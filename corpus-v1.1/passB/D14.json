@@ -1,0 +1,102 @@
+{
+ "id": "D14",
+ "notes": "Energy and power on 8x A100 (p4d.24xlarge) with Triton + TensorRT-LLM; the paper never names the power/energy interface, sampling, or method. Boundary taken as GPU from 'GPU power consumption' in Fig. 2 caption. Headline: up to 43.8% lower energy and 1.71x TPJ on Azure trace (arrival process).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "show that throttLL’eM achieves up to 43.8% lower energy"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "and 10b show the E2E latency and energy"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "between tokens (TBT), d) GPU power consumption and e) energy efficiency."
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "consumption measured during the execution of the trace for"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "server [40] and TensorRT-LLM backend [39] which provides"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "Load generation: Workload is generated using invocation"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "and throttling-only achieve 0.87 and 0.99 TPJ respectively."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "AWS EC2 instance equipped with 8× NVIDIA A100 40GB"
+  }
+ }
+}

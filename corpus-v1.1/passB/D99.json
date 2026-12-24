@@ -1,0 +1,102 @@
+{
+ "id": "D99",
+ "notes": "Text file is the arXiv v2 version (arXiv:2407.05858v2) of the ASPLOS'25 paper. Prefill energy measured on Redmi K60 Pro via Android /sys/class/power_supply every 100 ms; how energy is computed from the readings is not described. Headline energy figures compare llm.npu (on MLLM/QNN) with llama.cpp-CPU, MLC-GPU and TFLite-GPU, so engine multiple. CUDA 12.5 is stated only for the A100 accuracy server, not the energy device, coded cuda not_stated. Batch/concurrency not stated (single prompts at lengths 64/256/1024 implied).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "achieves 22.4× faster prefill speed and 30.7× energy savings"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "sumption is obtained through /sys /class/power_supply in"
+  },
+  "boundary": {
+   "code": "device_battery",
+   "quote": "sumption is obtained through /sys /class/power_supply in"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "sumption is obtained through /sys /class/power_supply in"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Android OS by profiling every 100ms. All experiments are"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "Android OS by profiling every 100ms. All experiments are"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "latency, prefill energy consumption, prefill memory con-"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "llm.npu reduces energy consumption by 35.63–59.52×, 35.21–"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": "outlined in Section 4.4, the server should have CUDA 12.5 in-"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "Figure 15. Energy consumption under different prompt lengths on Redmi K60 Pro"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "repeated three times and we report the average numbers."
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "evaluated on the Redmi K60 Pro, the only rootable device."
+  }
+ }
+}

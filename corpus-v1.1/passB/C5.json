@@ -1,0 +1,102 @@
+{
+ "id": "C5",
+ "notes": "Headline = NPU+memory energy efficiency (tokens/J) during decoding on phones and laptop, measured with an in-house ADC monitor on current-limiting resistors (coded board_rails; also flagged if_other_sw because the codebook lists in-house monitors there). The development board is measured differently: total board power with an external USB power meter (FNIRSI FNB58), idle subtracted. Idle subtraction is stated for the board only; phones/laptop not stated. End-to-end device energy (incl. display, CPU) is a secondary figure. EnerInfer also predicts power with a random forest, but the reported efficiency is actual/measured. Two serving stacks: in-house framework (phones, laptop) and RKLLM (board); MLC LLM used for a side GPU test. gpu_driver/cuda na: NPU platforms. How power is turned into energy (integration, averaging) is not described. Regime: single inferences; a back-to-back stress test is used only for thermal evaluation.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "world LLMs show that EnerInfer improves energy efficiency"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "top is measured with an in-house power monitor that uses an"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "ADC to sample the voltage drop across the current-limiting"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "resistor in each hardware component. We attach a power me-"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "top is measured with an in-house power monitor that uses an"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "ADC to sample the voltage drop across the current-limiting"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "explores the possibilities of energy savings only during de-"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "We integrate EnerInfer into (i) an in-house LLM-serving"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "and the laptop and (ii) RKLLM [49] for evaluations on Orange"
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "the idle power consumption of the board."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "differences in workload characteristics (e.g., no batching at"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "efficiency—measured in tokens per joule of NPU and Mem"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "in §3, i.e., a high-end phone (H-phone), a laptop and a de-"
+  }
+ }
+}

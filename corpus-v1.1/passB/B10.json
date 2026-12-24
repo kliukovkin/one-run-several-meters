@@ -1,0 +1,102 @@
+{
+ "id": "B10",
+ "notes": "Headline figures are both CPU-model energy predictions (MAPE 6.23%/7.35% against measurement) and measured H100 device energy (1.39% paired saving), hence kind = mixed; boundary coded for the measured figure. Energy is the difference of DCGM's cumulative counter (field 156) read around the active request window; a separate 100-ms telemetry stream is emitted but is not the energy source, so sampling_value_ms = null (100 if telemetry were counted). ext_validation = internal_only because the model is compared with the counter; no physical meter. Regime: fixed closed concurrency (1-32) with unbounded offered rate, no Poisson arrivals. Idle is outside the window (active-window metric); no idle subtraction discussed. CUDA not given.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "study measures H100 device energy during the active benchmark"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "6.23%. Median and maximum energy APE are 4.96% and 13.84%; rank"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "DCGM supplies device energy, not host, network, cooling, fa-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "window using DCGM’s cumulative device-energy counter (field"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "DCGM’s cumulative device-energy counter around the active re-"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": "quest window, excluding model loading, health checks, graph cap-"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "the blind holdout and no-refit scope confirmation. Positive"
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "DCGM’s cumulative device-energy counter around the active re-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "quest window, excluding model loading, health checks, graph cap-"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "4.6.1. A digest-pinned vLLM 0.23.0 container serves Qwen2.5-7B-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "4.6.1. A digest-pinned vLLM 0.23.0 container serves Qwen2.5-7B-"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "GPU at a fixed 700-W limit, using driver 580.173.02 and DCGM"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "quest window, excluding model loading, health checks, graph cap-"
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "output tokens, and unbounded offered rate. Request count is eight"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "contain GPU device energy per 1,000 output tokens and output-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "frozen first. Every candidate then receives three Probe"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "All serving experiments run on one NVIDIA H100 80GB HBM3"
+  }
+ }
+}

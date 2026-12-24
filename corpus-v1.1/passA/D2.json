@@ -1,0 +1,102 @@
+{
+ "id": "D2",
+ "notes": "Kepler (RAPL for CPU/DRAM, NVML for GPU) attributes power to containers/pods; energy in J per full test run, also a per-component breakdown (Fig 8). Warm-up of 100 queries and 5 min cool-down per trial. Load pattern of LLMPerf requests not described. Idle/baseline not described.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "To collect energy consumption data, we used Kepler"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "Running Average Power Limit (RAPL) for CPU"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVIDIA Management Library (NVML)"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "Running Average Power Limit (RAPL) for CPU"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "To collect energy consumption data, we used Kepler"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "we therefore introduced a warm-up period to ensure"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "we adopted vLLM [25]."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "dependent variables for RQ1 were energy consumption (J), while"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "was tested over a period of 10 trials to"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "GeForce RTX 4090 GPU (24 GB VRAM)"
+  }
+ }
+}

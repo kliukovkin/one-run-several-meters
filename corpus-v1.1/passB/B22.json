@@ -1,0 +1,102 @@
+{
+ "id": "B22",
+ "notes": "Local energy is measured with CarbonTracker (NVIDIA SMI); energy of the API models is estimated as mean local power (or 0.9 x TDP) times API time, hence kind mixed; the measured part alone would be measured. Headline boundary follows the measured part. ext_validation internal_only: CarbonTracker values are compared with a TDP x time estimate, no physical meter. Window is the full benchmark run of 100 prompts. Engine is not named (device_map=\"auto\" and left-padding are mentioned, consistent with Transformers but not stated). Regime: local runs in batches of 8; API runs scheduled throughout the day. Unit reported is mWh per token plus total Wh.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy consumption analysis, reporting both the total energy"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "energy consumption of the equivalent API-based model, if run"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "which samples GPU power via NVIDIA System Management"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "which samples GPU power via NVIDIA System Management"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "which samples GPU power via NVIDIA System Management"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "the energy predictions for the local setup by comparing them"
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "Energy consumption is recorded with CarbonTracker [26],"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": ", we tracked energy consumption during"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": "acceleration on Ampere and Hopper GPUs, using device-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": "GPU utilization. Idle cycles between queries are minimized to"
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "parallel batches of eight to ensure deployment with sufficient"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "count of this run Ntokens . This yields mean energy per token"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "as Eiloc , and the wall-clock duration of each run as Tiloc ."
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "independently ten times, allowing mean and standard deviation"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "80GB, A100-PCI, H100, H100-PCI, and H200. These devices"
+  }
+ }
+}

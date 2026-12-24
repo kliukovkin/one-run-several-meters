@@ -1,0 +1,425 @@
+{
+ "A2": {
+  "arxiv": "2311.16863",
+  "ver": "v3",
+  "chars": 85279
+ },
+ "A3": {
+  "arxiv": "2505.06371",
+  "ver": "v2",
+  "chars": 142778
+ },
+ "A4": {
+  "arxiv": "2508.15734",
+  "ver": "v1",
+  "chars": 71633
+ },
+ "A6": {
+  "arxiv": "2601.22076",
+  "ver": "v2",
+  "chars": 132625
+ },
+ "A7": {
+  "arxiv": "https://huggingface.github.io/AIEnergyScore/",
+  "ver": "",
+  "chars": 53642,
+  "fetched": "2026-12-22, HTML to text"
+ },
+ "A8": {
+  "arxiv": "2410.12032",
+  "ver": "v2",
+  "chars": 112038
+ },
+ "A9": {
+  "arxiv": "2512.03024",
+  "ver": "v1",
+  "chars": 104218
+ },
+ "A10": {
+  "arxiv": "2604.09048",
+  "ver": "v1",
+  "chars": 139447
+ },
+ "A11": {
+  "arxiv": "2411.00136",
+  "ver": "v1",
+  "chars": 200467
+ },
+ "A12": {
+  "arxiv": "2511.16682",
+  "ver": "v2",
+  "chars": 85173
+ },
+ "A13": {
+  "arxiv": "2310.03003",
+  "ver": "v1",
+  "chars": 55482
+ },
+ "A14": {
+  "arxiv": "2407.16893",
+  "ver": "v2",
+  "chars": 141508
+ },
+ "A16": {
+  "arxiv": "https://www.technologyreview.com/2025/05/20/1116327/ai-energy-usage-climate-footprint-big-tech/ + https://www.technologyreview.com/2025/05/20/1116331/ai-energy-demand-methodology/",
+  "ver": "",
+  "chars": 52072,
+  "fetched": "2026-12-22, article and linked methodology note, HTML to text, concatenated"
+ },
+ "B1": {
+  "arxiv": "2609.29707",
+  "ver": "v2",
+  "chars": 75424
+ },
+ "B2": {
+  "arxiv": "2611.22160",
+  "ver": "v1",
+  "chars": 87315
+ },
+ "B3": {
+  "arxiv": "2607.09172",
+  "ver": "v2",
+  "chars": 115900
+ },
+ "B4": {
+  "arxiv": "2610.14389",
+  "ver": "v1",
+  "chars": 169237
+ },
+ "B5": {
+  "arxiv": "2610.19819",
+  "ver": "v1",
+  "chars": 52092
+ },
+ "B6": {
+  "arxiv": "2608.28044",
+  "ver": "v1",
+  "chars": 96703
+ },
+ "B7": {
+  "arxiv": "2604.04745",
+  "ver": "v1",
+  "chars": 112896
+ },
+ "B8": {
+  "arxiv": "2605.11999",
+  "ver": "v2",
+  "chars": 61986
+ },
+ "B9": {
+  "arxiv": "2610.28576",
+  "ver": "v1",
+  "chars": 104686
+ },
+ "B10": {
+  "arxiv": "2608.18149",
+  "ver": "v1",
+  "chars": 65770
+ },
+ "B12": {
+  "arxiv": "https://hotcarbon.org/assets/2025/paper-11.pdf",
+  "ver": "",
+  "chars": 67531,
+  "fetched": "2026-12-22, pdftotext -layout"
+ },
+ "B13": {
+  "arxiv": "2610.38315",
+  "ver": "v1",
+  "chars": 279532
+ },
+ "B14": {
+  "arxiv": "2604.09611",
+  "ver": "v1",
+  "chars": 123406
+ },
+ "B15": {
+  "arxiv": "2602.05695",
+  "ver": "v2",
+  "chars": 99361
+ },
+ "B16": {
+  "arxiv": "2608.00008",
+  "ver": "v2",
+  "chars": 165475
+ },
+ "B18": {
+  "arxiv": "2511.05597",
+  "ver": "v1",
+  "chars": 170367
+ },
+ "B19": {
+  "arxiv": "2610.40287",
+  "ver": "v1",
+  "chars": 88726
+ },
+ "B20": {
+  "arxiv": "2601.22362",
+  "ver": "v1",
+  "chars": 47270
+ },
+ "B22": {
+  "arxiv": "2603.15699",
+  "ver": "v1",
+  "chars": 48408
+ },
+ "C1": {
+  "arxiv": "2608.28667",
+  "ver": "v1",
+  "chars": 50147
+ },
+ "C2": {
+  "arxiv": "2605.00519",
+  "ver": "v2",
+  "chars": 43605
+ },
+ "C3": {
+  "arxiv": "2601.09527",
+  "ver": "v1",
+  "chars": 121104
+ },
+ "C5": {
+  "arxiv": "2606.23001",
+  "ver": "v2",
+  "chars": 162606
+ },
+ "C6": {
+  "arxiv": "2506.19884",
+  "ver": "v1",
+  "chars": 153308
+ },
+ "C7": {
+  "arxiv": "2603.26603",
+  "ver": "v2",
+  "chars": 137260
+ },
+ "C8": {
+  "arxiv": "2603.23640",
+  "ver": "v2",
+  "chars": 56577
+ },
+ "C10": {
+  "arxiv": "2509.22092",
+  "ver": "v1",
+  "chars": 71563
+ },
+ "D5": {
+  "arxiv": "2601.17551",
+  "ver": "v2",
+  "chars": 141200
+ },
+ "D6": {
+  "arxiv": "2504.03360",
+  "ver": "v1",
+  "chars": 182852
+ },
+ "D7": {
+  "arxiv": "2508.16712",
+  "ver": "v1",
+  "chars": 144543
+ },
+ "D9": {
+  "arxiv": "2407.09722",
+  "ver": "v4",
+  "chars": 97236
+ },
+ "D10": {
+  "arxiv": "2602.05712",
+  "ver": "v1",
+  "chars": 97577
+ },
+ "D11": {
+  "arxiv": "2601.12014",
+  "ver": "v1",
+  "chars": 113829
+ },
+ "D12": {
+  "arxiv": "2403.20306",
+  "ver": "v1",
+  "chars": 56273
+ },
+ "D15": {
+  "arxiv": "2602.22261",
+  "ver": "v1",
+  "chars": 47068
+ },
+ "D19": {
+  "arxiv": "2508.16449",
+  "ver": "v1",
+  "chars": 99321
+ },
+ "D35": {
+  "arxiv": "2510.08055",
+  "ver": "v2",
+  "chars": 171954
+ },
+ "D39": {
+  "arxiv": "2501.08219",
+  "ver": "v4",
+  "chars": 99804
+ },
+ "D40": {
+  "arxiv": "2602.18755",
+  "ver": "v3",
+  "chars": 174435
+ },
+ "D41": {
+  "arxiv": "2511.00807",
+  "ver": "v2",
+  "chars": 136081
+ },
+ "D69": {
+  "arxiv": "2405.00738",
+  "ver": "v1",
+  "chars": 59373
+ },
+ "D70": {
+  "arxiv": "2602.20515",
+  "ver": "v1",
+  "chars": 74341
+ },
+ "D77": {
+  "arxiv": "2509.10372",
+  "ver": "v1",
+  "chars": 341277
+ },
+ "D80": {
+  "arxiv": "2409.11424",
+  "ver": "v1",
+  "chars": 52368
+ },
+ "D85": {
+  "arxiv": "2408.04413",
+  "ver": "v1",
+  "chars": 120200
+ },
+ "D89": {
+  "arxiv": "2508.09173",
+  "ver": "v1",
+  "chars": 86632
+ },
+ "D101": {
+  "arxiv": "2509.04827",
+  "ver": "v3",
+  "chars": 170217
+ },
+ "D102": {
+  "arxiv": "2502.05043",
+  "ver": "v2",
+  "chars": 165493
+ },
+ "D105": {
+  "arxiv": "2403.12900",
+  "ver": "v1",
+  "chars": 118442
+ },
+ "D112": {
+  "arxiv": "2603.20492",
+  "ver": "v1",
+  "chars": 66939
+ },
+ "D119": {
+  "arxiv": "2501.01990",
+  "ver": "v1",
+  "chars": 66193
+ },
+ "D27": {
+  "arxiv": "2503.09114",
+  "ver": "v2",
+  "chars": 244953
+ },
+ "D2": {
+  "arxiv": "2601.02522",
+  "ver": "v2",
+  "chars": 126208
+ },
+ "D3": {
+  "arxiv": "https://aclanthology.org/2025.findings-emnlp.1402.pdf",
+  "ver": "",
+  "chars": 111256
+ },
+ "D4": {
+  "arxiv": "2505.12566",
+  "ver": "v1",
+  "chars": 90099
+ },
+ "D8": {
+  "arxiv": "https://www.nature.com/articles/s41598-025-31896-0.pdf",
+  "ver": "",
+  "chars": 105940
+ },
+ "D13": {
+  "arxiv": "2408.00741",
+  "ver": "v1",
+  "chars": 118361
+ },
+ "D14": {
+  "arxiv": "2408.05235",
+  "ver": "v1",
+  "chars": 137529
+ },
+ "D16": {
+  "arxiv": "https://aclanthology.org/2025.konvens-2.20.pdf",
+  "ver": "",
+  "chars": 107459
+ },
+ "D18": {
+  "arxiv": "https://aclanthology.org/2025.acl-long.1563.pdf",
+  "ver": "",
+  "chars": 95334
+ },
+ "D30": {
+  "arxiv": "2505.23970",
+  "ver": "v3",
+  "chars": 151814
+ },
+ "D36": {
+  "arxiv": "2409.16560",
+  "ver": "v2",
+  "chars": 73511
+ },
+ "D76": {
+  "arxiv": "https://www.mdpi.com/2079-9292/15/5/1052/pdf?version=1772529341",
+  "ver": "",
+  "chars": 75810
+ },
+ "D82": {
+  "arxiv": "2504.02118",
+  "ver": "v1",
+  "chars": 70442
+ },
+ "D90": {
+  "arxiv": "https://modha.org/wp-content/uploads/2024/09/NorthPole_HPEC_LLM_2024.pdf",
+  "ver": "",
+  "chars": 43375
+ },
+ "D91": {
+  "arxiv": "2412.19925",
+  "ver": "v2",
+  "chars": 36453
+ },
+ "D92": {
+  "arxiv": "https://rodin.uca.es/bitstream/10498/41000/1/1-s2.0-S0167739X26001172-main%281%29.pdf",
+  "ver": "",
+  "chars": 113187
+ },
+ "D99": {
+  "arxiv": "2407.05858",
+  "ver": "v2",
+  "chars": 195270
+ },
+ "D107": {
+  "arxiv": "2504.06307",
+  "ver": "v2",
+  "chars": 51292
+ },
+ "D108": {
+  "arxiv": "https://ieeexplore.ieee.org/document/10549890",
+  "ver": "",
+  "chars": 100685
+ },
+ "D118": {
+  "arxiv": "2603.25498",
+  "ver": "v1",
+  "chars": 91144
+ }
+}

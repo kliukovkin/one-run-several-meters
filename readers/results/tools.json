@@ -1,0 +1,33 @@
+{
+ "smi-l1": {
+  "kind": "win",
+  "exe": "nvidia-smi",
+  "python": "/mnt/c/e1/venv/Scripts/python.exe",
+  "version": "nvidia-smi 621.24, NVML 621.24, driver 621.24"
+ },
+ "smi-q100": {
+  "kind": "win",
+  "exe": "nvidia-smi",
+  "python": "/mnt/c/e1/venv/Scripts/python.exe",
+  "version": "nvidia-smi 621.24, NVML 621.24, driver 621.24"
+ },
+ "smi-once": {
+  "kind": "wsl",
+  "exe": "/usr/lib/wsl/lib/nvidia-smi",
+  "python": "/usr/bin/python3",
+  "version": "nvidia-smi 620.73.02, NVML 620.73, driver 621.24"
+ },
+ "codecarbon": {
+  "kind": "wsl",
+  "python": "~/e1-readers-venv/bin/python",
+  "version": "3.3.3"
+ },
+ "zeus": {
+  "kind": "wsl",
+  "python": "~/e1-readers-venv/bin/python",
+  "version": "0.17.0"
+ },
+ "dcgm": {
+  "unavailable": "no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)"
+ }
+}

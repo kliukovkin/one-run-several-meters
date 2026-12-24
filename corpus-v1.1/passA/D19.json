@@ -1,0 +1,102 @@
+{
+ "id": "D19",
+ "notes": "Judgement calls: (1) The paper never says how power/energy is measured: NVML is named for application-clock (DVFS) control, not for power readings. if_nvml=yes on the literal 'uses NVML family' rule; sampling and energy_method not_stated (the 20 ms and 200 ms intervals are controller ticks, not power sampling). (2) boundary gpu_only although the intro and conclusion say 'node-level'/'node energy' and a figure says 'System Energy'; abstract and takeaways say GPU energy and no node telemetry is described. (3) window_stated=yes is weak: whole trace replay (at least 30 minutes per run), split into prefill and decode. (4) engine trtllm (NVIDIA Dynamo v0.3.1 framework with TensorRT/TensorRT-LLM kernel); only the Dynamo version is given, so engine_version=not_stated. (5) The analytical prefill energy model drives the controller; headline results are on hardware, so kind=measured.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "up to 34% reduction in total energy consumption compared"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Our prototype implementation on A100 GPUs demonstrates"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "tently reduces GPU energy at scale without sacrificing"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "DVFS control         NVML application clocks (SM); mem-"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "GPU power. Figure 8 reports the measured power–frequency"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Alibaba trace at {1, 3, 5, 8, 10} QPS for at least 30 minutes per"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "Inference kernel     NVIDIA TensorRT / TensorRT-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "Framework            Dynamo v0.3.1 [20]"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "production traces from Alibaba ServeGen [44] (QPS: 1,3,5,8,10)"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "up to 34% reduction in total energy consumption compared"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "8× A100–SXM4 40 GB; intra-node"
+  }
+ }
+}

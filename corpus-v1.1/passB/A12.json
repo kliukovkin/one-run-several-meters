@@ -1,0 +1,102 @@
+{
+ "id": "A12",
+ "notes": "Energy = mean of NVML power samples x generation time (Eq. 12-13), i.e. a mean-power form of integration. Headline J/token spans single-stream, batch and Poisson server regimes. NVML error (<5%) is cited from other work, not validated here. 95% CIs reported but no repetition count. CUDA column in Table 6 gives 12.8/12.9; no driver version. psutil used for CPU/RAM utilisation only, not energy.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Energy efficiency is measured"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "NVML power telemetry"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "til telemetry. We focus on the GPU’s energy con-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "via NVML, shown to have errors below 5% (Yang"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "power reading (W) at sample i, n is the total num-"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "via NVML, shown to have errors below 5% (Yang"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Power × generation time"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "ber of samples, Tgen is the generation time in sec-"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "3.1-8B-Instruct) across four inference engines"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "NVIDIA L4, 24 GiB (CUDA 12.8)"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "all three serving regimes to minimise model, task"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Efficiency = Joules/Token."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "eration using consistent timing hooks across all"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "with wide confidence intervals, which undermines"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "INT4) using vLLM across L4, A10, and A30"
+  }
+ }
+}

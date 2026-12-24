@@ -1,0 +1,102 @@
+{
+ "id": "C7",
+ "notes": "llama.cpp CPU-only inference on a Samsung Galaxy S25 Ultra; energy from Android BatteryManager voltage x current logged at 100 ms, idle baseline subtracted, trapezoidal integration. No GPU used: gpu_driver and cuda coded na; gpu_class coded edge (phone SoC) although inference is CPU-only (none is the alternative). Both total J per run and J per token are reported; metric coded j_per_request (per-run total for one summarization request). 30 repetitions per configuration. Timestamps are Unix/'synchronized' without a described clock check, so time_source=no. No external meter (Monsoon discussed and rejected).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "total Joules and Joules per token, and assess output quality"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "workload-attributable energy directly from native system APIs,"
+  },
+  "boundary": {
+   "code": "device_battery",
+   "quote": "BatteryManager API [25], [47]. We developed a dedicated"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "External hardware monitors such as Monsoon [5]"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "application periodically logs battery voltage, current, temper-"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "ature, and Unix timestamps at a 100-millisecond sampling"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "ature, and Unix timestamps at a 100-millisecond sampling"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "may be lower than invasive external hardware instrumentation."
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "net power using trapezoidal integration. With N samples at"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "application to measure energy consumption alongside inference."
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "All selected models were executed using the"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": "the llama.cpp binary for CPU-only inference, allocating up"
+  },
+  "cuda": {
+   "code": "na",
+   "quote": "the llama.cpp binary for CPU-only inference, allocating up"
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "we perform a baseline subtraction. We recorded the device"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "A single inference run utilizing Gemma-2-9B"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "Fig. 8. Total energy per run across models and quantization schemes."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "temperature, current, voltage, and synchronized timestamps are"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "the model name, the targeted task type, and 30 repetitions to"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "the Samsung Galaxy S25 Ultra. Using llama.cpp as the"
+  }
+ }
+}

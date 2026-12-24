@@ -1,0 +1,102 @@
+{
+ "id": "D80",
+ "coder": "OpenAI GPT-6 (Codex)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "and a 6.1x improvement in energy efficiency compared to"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "arXiv:2002.05202, 2020."
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "system controller user interface (SCUI) to monitor power"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "energy efficiency when step = 256, we utilize the ZCU102"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "system controller user interface (SCUI) to monitor power"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "system controller user interface (SCUI) to monitor power"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": "energy efficiency when step = 256, we utilize the ZCU102"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "The host code and accelerator are both developed in"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": "Our design is implemented on the Xilinx Zynq ZCU102"
+  },
+  "cuda": {
+   "code": "na",
+   "quote": "Our design is implemented on the Xilinx Zynq ZCU102"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "of one to meet the real-time processing requirements."
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "(tok/s/W)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "we average the runtime of logits"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "Accelerator on Embedded FPGAs"
+  }
+ }
+}

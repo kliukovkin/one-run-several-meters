@@ -1,0 +1,102 @@
+{
+ "id": "C2",
+ "notes": "boundary: Nvidia side is GPU-only (PyNVML), Apple side is SoC power (powermetrics); the headline 23x ratio compares the two, coded widest = soc_package. energy_method: text says PyNVML energy counters were polled at 100 ms and also that total energy was derived by integrating power; coded power_integration. sampling interval 100 ms is stated for PyNVML only, not powermetrics. Headline energy figure is only a ratio (energy plots omitted; no absolute J values). engine: TensorRT-LLM and MLX (llama.cpp also used for offload). regime: batch size 1 mentioned only in passing. gpu_class: GeForce RTX cards plus Apple Silicon SoCs.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "dramatic inversion in efficiency: the Apple M3 Ultra delivers up to 23 times more"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "While we exclude specific energy plots for brevity, our measurements indicate a"
+  },
+  "boundary": {
+   "code": "soc_package",
+   "quote": "powermetrics utility to sample SoC power draw. Total energy was derived"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "PyNVML energy counters at 100ms intervals. On Apple Silicon, we utilized the"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "powermetrics utility to sample SoC power draw. Total energy was derived"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "PyNVML energy counters at 100ms intervals. On Apple Silicon, we utilized the"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "PyNVML energy counters at 100ms intervals. On Apple Silicon, we utilized the"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "power consumption over the duration of the inference task"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "power consumption over the duration of the inference task"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "For the accelerated benchmarks, we utilized TensorRT-LLM v1.1.0 [9] on"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "the Nvidia platform and MLX v0.30.6 [6] on Apple Silicon. For hybrid CPU-"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "bound at batch size 1, the newer architecture provides a throughput gain"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "Energy Efficiency (Tokens/Joule): On Nvidia platforms, we polled the"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "Metrics Collected: We report the average of three consecutive timed runs"
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "On the Nvidia RTX 5090, the NVFP4 format delivers a 1.6x throughput"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A6",
+ "notes": "LLM headline numbers come from vLLM; xDiT serves only diffusion models, so engine=vllm. Zeus is used for energy; its read interface (counter vs sampling) is not described, so energy_method=tool_default. idle coded excluded_by_window from the steady-state window for LLMs; the paper never discusses idle/baseline subtraction. regime: LLM batch-size sweep with steady state at saturated batch; diffusion uses fixed batches.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "study of inference time and energy across the gen-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Our goal is to measure time and energy consumption in"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "a production-representative manner. We focus on GPU"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Team, 2023) for energy measurement, but we have upgraded"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "mark (Chung et al., 2025), using Zeus (You et al., 2023; Zeus"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "saturates and compute energy per token by dividing steady-"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "use a production-grade serving stack: vLLM 0.11.1 (Kwon"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "use a production-grade serving stack: vLLM 0.11.1 (Kwon"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "For LLMs, we identify the steady state when batch size1"
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "For LLMs, we identify the steady state when batch size1"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "saturates and compute energy per token by dividing steady-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "B200 GPU nodes with NVSwitch support."
+  }
+ }
+}

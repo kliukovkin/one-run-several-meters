@@ -1,0 +1,102 @@
+{
+ "id": "B12",
+ "notes": "Quotes taken from single column segments of interleaved layout. Headline = per-token/response/second energy by component with IPMI total; idle ~120 W reported, not subtracted.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "we benchmark the power con-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "we use IPMI [5] to monitor total system power draw;"
+  },
+  "boundary": {
+   "code": "node_bmc",
+   "quote": "we use IPMI [5] to monitor total system power draw;"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "for GPU partition, we use NVIDIA Management Library [7]"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "then we use Intel RAPL [6] to record CPU and"
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "we use IPMI [5] to monitor total system power draw;"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "to collect real-time GPU power usage during the inference"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "includes engine initialization and model loading steps; and"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "vLLM, TensorRT-LLM, DeepSpeed, and Transformers."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "GPUs and CPUs consume"
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "Standard Load: Batch size of 128, output tokens of"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "The most important metrics to mea-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "perform multiple runs (100 times in our experiments)"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "The experiments were performed on a dedicated server with"
+  }
+ }
+}

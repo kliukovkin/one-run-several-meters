@@ -1,0 +1,102 @@
+{
+ "id": "C3",
+ "notes": "GPU-only energy via DCGM / DCGM-Exporter scraped by AIPerf; power samples summed (Eq. 1) with an unstated sampling interval (footnote: telemetry configuration to be released with code). Headline unit is Wh per million output tokens (Wh/MTok), coded j_per_token as energy per token. Driver given only as '570.x or later'. Regime: Poisson arrivals with a concurrency cap / concurrency sweep; each headline number is at one concurrency level. Quality evaluation is run once; no repetitions stated for energy runs. GPUs were rented via VAST.ai; both single- and dual-GPU. Power at idle is not discussed. The limitations section estimates 20-40% extra for CPU/memory/cooling but does not add it to the figures.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "provides 1.6× throughput over BF16 with 41% energy reduction and only 2–4% quality loss."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "GPU Telemetry and Energy Measurement. We collect GPU"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power only, excluding CPU/memory/cooling overhead (20–"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "metrics via AIPerf’s integration with NVIDIA DCGM [25] and"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "GPU power only, excluding CPU/memory/cooling overhead (20–"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "where P (ti ) is power at sample i, ∆t is the sampling interval, and"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "where P (ti ) is power at sample i, ∆t is the sampling interval, and"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We compute energy consumption per run as:"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "Inference Engine. All models are served using vLLM 0.12 [7],"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Inference Engine. All models are served using vLLM 0.12 [7],"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "setups). We configure all instances with NVIDIA driver version"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "570.x or later, CUDA 12.9, and cuDNN 9.x, which are required"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "• Request arrival pattern: Poisson arrivals using AIPerf’s"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Wh/MTok as our primary energy metric."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "expensive. We present a systematic evaluation of NVIDIA’s Blackwell consumer GPUs (RTX 5060 Ti, 5070 Ti, 5090) for production LLM"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D3",
+ "notes": "Paper is a client-side caching framework; energy/CO2 only for the locally run Llama4-Scout (8 H200), via Carbontracker, other LLMs are API-based with cost only. Headline CO2 reduction ~35% (average over methods, tasks, LLMs). if_nvml yes by Carbontracker being NVML family; CPU/RAPL not mentioned by the paper. Repeats: 10 runs for sections 4.2, 4.3, 5.1, other experiments once.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We measure these quantities using Carbontracker (Anthony et al., 2020)."
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We measure these quantities using Carbontracker (Anthony et al., 2020)."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "We measure these quantities using Carbontracker (Anthony et al., 2020)."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "(in grams) to run a reasoning strategy for a"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "models were deployed using the vLLM (Kwon et al.,"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "Energy consumption and Carbon footprint (Local LLMs only) measures the total energy con-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "each experiment 10 times and report both mean and"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "machine with 8 H200 GPUs, an AMD EPYC 9555"
+  }
+ }
+}

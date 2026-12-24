@@ -1,0 +1,102 @@
+{
+ "id": "B3",
+ "notes": "CPU energy is read 'via perf'; RAPL is not named in the text, coded if_rapl=yes because the codebook counts perf as a RAPL route. Energy = mean sampled power x run duration, coded power_integration. Idle energy measured in a 30 s calibration phase; no subtraction from headline is stated. Offline batch: all prompts of a dataset submitted at once (single-turn) or one batch per turn (multi-turn), coded saturated_batch; fixed_batch is the alternative. 'cuda 12.2.128' stated, no separate GPU driver version. Validity section cites literature on nvidia-smi error but no own meter comparison. Headline is total energy (kJ) per run over a dataset.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "options on energy consumption, performance,"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "draw of the CPU and GPU via perf and nvidia-smi,"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "runtime metrics and focus on (i) CPU and GPU energy usage,"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "using nvidia-smi and perf, respectively. On A100 GPUs,"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "draw of the CPU and GPU via perf and nvidia-smi,"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "respectively, both with a sampling rate of 1Hz. Energy con-"
+  },
+  "sampling_value_ms": {
+   "code": "1000",
+   "quote": "respectively, both with a sampling rate of 1Hz. Energy con-"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "E = W ×T formula, where W is the mean power draw of the"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "from a cold cache. Energy is measured exclusively during the"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "to vLLM’s offline inference interface. We use the offline"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "version 0.10.2, FlashInfer version 0.4.1, and cuda 12.2.128."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "version 0.10.2, FlashInfer version 0.4.1, and cuda 12.2.128."
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "phase, during which we measured the machine’s idle energy"
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "(EE, LB, NQ), all prompts are submitted as a single batch;"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "Fig. 1: Total energy consumption (kJ) by model, task,"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "repeated 30 times to capture metric fluctuations, leading to"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "Nvidia A100-SXM4-40GB GPUs. The system ran Debian 11"
+  }
+ }
+}

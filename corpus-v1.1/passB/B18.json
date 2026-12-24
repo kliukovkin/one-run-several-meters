@@ -1,0 +1,102 @@
+{
+ "id": "B18",
+ "notes": "Kind coded measured: the headline is the 32,500-measurement campaign; the regression predictor is trained on those measurements and validated against them (could be argued mixed). CodeCarbon over NVML, GPU energy only; power sampled 'periodically', interval not given. Regime multiple: both single prompts and fixed batches (typically 50 prompts supplied at once to vLLM with continuous batching) are reported as headline (Table IV: Energy and Energy1). CodeCarbon v2.4.1 appears only in the reference list; no vLLM version.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "inference energy consumption remain limited. In this work, we"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "present a large-scale measurement-based study comprising over"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "For our measurements, we focus exclusively on the GPU’s"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "which uses the NVIDIA Management Library (NVML). This"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "and (ii) RAPL files are not available on virtualized servers, so"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "not have access to the physical hardware, which prevents us"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "NVIDIA GPUs, in particular Power Draw. We will periodi-"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "cally sample the power used by the GPUs, to then have an"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "throughout the entire inference process. As such, we do not"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "The models are being run using the vLLM library [43],"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "for both single prompts and batched prompts, with all prompts"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "0.0137 Wh of energy. When the prompt length increases"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "configurations, specifically NVIDIA V100, T4, L4, A100, and"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "B5",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Table 1. Prefill Energy Intensity at 𝐿 ≈ 112𝑘 tokens."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "Volume 6 Issue 2, July 2026"
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We utilise a multi-threaded telemetry manager that samples GPU"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "power draw via the NVIDIA Management Library (NVML)"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "power draw via the NVIDIA Management Library (NVML)"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "CPU/DRAM telemetry (e.g., RAPL) is often restricted in virtualised"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "NVML-based telemetry)"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "1ms sampling rate"
+  },
+  "sampling_value_ms": {
+   "code": "1",
+   "quote": "1ms sampling rate"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "This allows us to integrate power"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "(prefill_start and prefill_end)."
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "Hugging Face SDPA baseline against the optimised vLLM engine"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "(prefill_start and prefill_end)."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "fixed synthetic inputs, greedy decoding, no batching"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy (J)    J/Tok"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "is timestamp-aligned with the inference engine’s event markers"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "context length is measured in a single run"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "conducted on NVIDIA A100 (80GB) instances"
+  }
+ }
+}

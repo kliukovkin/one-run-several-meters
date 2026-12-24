@@ -1,0 +1,102 @@
+{
+ "id": "D6",
+ "notes": "Judgement calls: (1) boundary = board_rails: Joulescope is an in-line meter between the Pi's power supply and the board (whole-device DC input), not an AC wall meter. (2) sampling_value_ms = 0.0005 from the 2 MHz instrument rate; the paper also says accumulated energy was recorded at 2 Hz (500 ms). (3) regime = single_request inferred from sequential evaluation per inference; concurrency is not stated outright. (4) gpu_class = edge (Raspberry Pi 4 SoC); inference is CPU-only, so 'none' is arguable. (5) repeats = no: 'multiple runs' without a count. (6) time_source = yes on the stated clock synchronisation. Headline appears both as J/token and J/response.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We measure the energy consumption of quantized LLM inference using Joulescope (JS110) [35],"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "rent measurements to compute total energy consumption."
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "ries between the Raspberry Pi 4 and its power"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "we selected Joulescope [35], an"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Its sampling frequency of the power consumption is 2 MHz, and we recorded the accumulated"
+  },
+  "sampling_value_ms": {
+   "code": "0.0005",
+   "quote": "Its sampling frequency of the power consumption is 2 MHz"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "energy consumption at 2 Hz. The Joulescope software, running on a laptop, records and visualizes"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "and accuracy metrics per inference operation."
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "framework [50], which serves as a high-level abstraction of llama.cpp [47]"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "and used the average value to subtract the baseline energy consumption from our measurements."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "During inference, models were evaluated sequentially per dataset, with continuous power logging."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "we computed the average energy consumption (Joules per token) for all model"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "with inference execution, we synchronized clocks between the RPi and the recording computer."
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "measurements across multiple runs for each model variant."
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "device (Raspberry Pi 4 with 4GB RAM)."
+  }
+ }
+}

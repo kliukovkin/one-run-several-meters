@@ -1,0 +1,34 @@
+[01:25:57] === E1 clock lock x1 pairs at 2475 MHz
+[01:25:57] order: p1/unlocked p1/2475 | 0 already measured
+[01:25:58] SM clocks reset (-rgc) at the start
+[01:25:58] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\readers\meters.py --dir C:\e1\readers\clocklock5 --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[01:26:00] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261222
+[01:28:05] p1/unlocked: 0.046311 J/tok counter, 0.045529 DC, 0.069088 wall, 6052 tok/s, p95 5.4158, SM 2807.844 MHz, R_a 1.01716 []
+[01:28:05] SM clocks reset (-rgc) after p1/unlocked
+[01:29:32] p1/2475: 0.039264 J/tok counter, 0.038408 DC, 0.061853 wall, 5835 tok/s, p95 5.6261, SM 2460 MHz, R_a 1.02228 []
+[01:29:32] SM clocks reset (-rgc) after p1/2475
+[01:29:32] COMPLETE: 2 cells
+[01:29:34] SM clocks reset (-rgc) at the end
+[04:56:48] === E1 clock lock x5 pairs at 2475 MHz
+[04:56:48] order: p1/unlocked p1/2475 p2/2475 p2/unlocked p3/unlocked p3/2475 p4/unlocked p4/2475 p5/unlocked p5/2475 | 2 already measured
+[04:56:49] SM clocks reset (-rgc) at the start
+[04:56:49] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\readers\meters.py --dir C:\e1\readers\clocklock5 --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[04:56:50] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261222
+[04:58:58] p2/2475: 0.038717 J/tok counter, 0.037835 DC, 0.060789 wall, 5835 tok/s, p95 5.6244, SM 2460 MHz, R_a 1.02331 []
+[04:58:58] SM clocks reset (-rgc) after p2/2475
+[05:00:25] p2/unlocked: 0.047134 J/tok counter, 0.046415 DC, 0.069759 wall, 6050 tok/s, p95 5.4189, SM 2804.467 MHz, R_a 1.01548 []
+[05:00:25] SM clocks reset (-rgc) after p2/unlocked
+[05:01:53] p3/unlocked: 0.047453 J/tok counter, 0.046818 DC, 0.070292 wall, 6043 tok/s, p95 5.4189, SM 2803.8 MHz, R_a 1.01356 []
+[05:01:53] SM clocks reset (-rgc) after p3/unlocked
+[05:03:20] p3/2475: 0.039749 J/tok counter, 0.038925 DC, 0.062159 wall, 5827 tok/s, p95 5.6293, SM 2460 MHz, R_a 1.02117 []
+[05:03:20] SM clocks reset (-rgc) after p3/2475
+[05:04:47] p4/unlocked: 0.047537 J/tok counter, 0.046889 DC, 0.070457 wall, 6051 tok/s, p95 5.4163, SM 2803.4 MHz, R_a 1.01382 []
+[05:04:47] SM clocks reset (-rgc) after p4/unlocked
+[05:06:15] p4/2475: 0.039786 J/tok counter, 0.038913 DC, 0.062188 wall, 5836 tok/s, p95 5.6248, SM 2460 MHz, R_a 1.02243 []
+[05:06:15] SM clocks reset (-rgc) after p4/2475
+[05:07:42] p5/unlocked: 0.047615 J/tok counter, 0.0469 DC, 0.070583 wall, 6046 tok/s, p95 5.419, SM 2804.067 MHz, R_a 1.01523 []
+[05:07:42] SM clocks reset (-rgc) after p5/unlocked
+[05:09:09] p5/2475: 0.03987 J/tok counter, 0.038996 DC, 0.062292 wall, 5820 tok/s, p95 5.6292, SM 2460 MHz, R_a 1.0224 []
+[05:09:09] SM clocks reset (-rgc) after p5/2475
+[05:09:09] COMPLETE: 10 cells
+[05:09:11] SM clocks reset (-rgc) at the end

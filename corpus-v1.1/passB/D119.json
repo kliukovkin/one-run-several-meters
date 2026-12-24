@@ -1,0 +1,102 @@
+{
+ "id": "D119",
+ "notes": "Energy = average NVML power x (median) execution time; coded power_integration as the closest value (samples averaged, then multiplied by time). Both per-prompt energy (Fig. 1b) and J/token for prefill/decode (Figs. 2b, 3b) are reported; per-prompt is Equation 1 and the first result, so metric=j_per_request, with j_per_token the alternative. Energy is measured; only carbon (operational via grid CI, embodied via ACT) is modeled. RTX 6000 Ada (workstation) and T4 both count as datacenter under v1.2. Batch sizes 1-64. Serving engine not named.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We first characterize the performance and energy consumption"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "on GPU power consumption. We use NVML [22] to measure the"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "on GPU power consumption. We use NVML [22] to measure the"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "on GPU power consumption. We use NVML [22] to measure the"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "GPU’s power every 100 ms. The energy consumption"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "GPU’s power every 100 ms. The energy consumption"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "a prompt is the product of the average GPU power"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "model sizes, we time LLM execution for 150 tokens and consider"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "3B and batch sizes from 1 to 64 (x-axis). Across all parameter sizes,"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "thus reduces the per-prompt energy consumption."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "RTX6000 Ada and T4, as listed in Table 1. RTX6000 Ada is based"
+  }
+ }
+}

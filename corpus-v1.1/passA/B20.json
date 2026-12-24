@@ -1,0 +1,102 @@
+{
+ "id": "B20",
+ "notes": "boundary: CPU (pyRAPL) and estimated RAM energy are also collected and Figure 3 caption shows GPU, CPU, RAM, but the headline numbers are described as GPU energy and limitations say GPU only; coded gpu_only. engine: Transformers (precision/batch study, baseline) and TGI v3.3.4 (arrival shaping) both give headline numbers; only TGI version stated. idle: about 120 W idle GPU power is mentioned without a measurement method and is not subtracted; coded not_stated (could be read as measured_not_subtracted). RAM energy is a CodeCarbon heuristic.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We perform a detailed empirical study of LLM inference energy and la-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "GPU and CPU energy were measured using the"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "System-level effects. Our energy measurements focus on GPU consumption only. CPU usage,"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "CodeCarbon library (Courty et al., 2024), which leverages NVML and pyRAPL for real-time"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "CodeCarbon library (Courty et al., 2024), which leverages NVML and pyRAPL for real-time"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "CodeCarbon library (Courty et al., 2024), which leverages NVML and pyRAPL for real-time"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "via nvml on the GPU host, and averaged over all requests."
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "All models were loaded and executed using the Transformers library (Wolf et al., 2020), which"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "using Hugging Face’s text-generation-inference (TGI) server (v3.3.4). TGI enables"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": "GPU idle power remains non-negligible - typically around 120 W even when no kernel is running"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "We evaluated the per-request energy consumption under different inter-arrival patterns:"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "batching) reduces the mean energy per request from 1.2 × 10−1 Wh to 9.6 × 10−3 Wh. This"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "count and usage duration. Latency was recorded at the CUDA kernel level."
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "For each configuration, we repeated the same request 10 times and report the average energy and"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "All runs were conducted on a dedicated NVIDIA H100 SXM GPU (80GB) and 8 AMD EPYC"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D41",
+ "notes": "Ambiguity on kind: the paper mixes 1-day pool-level simulations, a 'simulation framework' for LLF and real-GPU measurements, and never says plainly whether the headline 1-hour serving result (28.6%, 1863.78 Wh) ran on the described three-location testbed or was simulated from profiles. Coded measured (nvidia-smi captures power/energy; abstract says '1-hour serving'); mixed or modeled are arguable. Idle power is discussed but no idle measurement or treatment is stated.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "28.60% (1863.78 Wh) energy reduction and a 45.45% (1.78"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "dled by an LSTM model, while the nvidia-smi tool is used"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "to capture power and energy characteristics and for imple-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "dled by an LSTM model, while the nvidia-smi tool is used"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "to capture power and energy characteristics and for imple-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "During the 1-hour serving on production workloads, FREESH"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "(Kwon et al., 2023) as the inference engine for LLM serv-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "tion traces for workload prediction and online service traffic"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "28.60% (1863.78 Wh) energy reduction and a 45.45% (1.78"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "figured as follows: 4 A100s and 4 H100s at location 1, 12"
+  }
+ }
+}

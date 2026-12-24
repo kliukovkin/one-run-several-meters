@@ -1,0 +1,102 @@
+{
+ "id": "B10",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "study measures H100 device energy during the active benchmark"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "References"
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "Figure 2: Signed error of frozen CPU energy predictions on"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "DCGM supplies device energy, not host, network, cooling, fa-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "window using DCGM’s cumulative device-energy counter (field"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "156); host, network, cooling, model loading, and embodied energy"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": "energy remain outside our present metric."
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "DCGM supplies device energy"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "window using DCGM’s cumulative device-energy counter"
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "DCGM’s cumulative device-energy counter around the active re-"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": "A READY/GO/DONE/ACK handshake places reads of"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "observed median energy (J / 1k output tokens)"
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "DCGM’s cumulative device-energy counter around the active re-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "study measures H100 device energy during the active benchmark"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "NVIDIA H100 80GB serving Qwen2.5-7B-Instruct with vLLM"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "A digest-pinned vLLM 0.23.0 container"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "using driver 580.173.02"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "outside the active-window metric; deployment amortization may"
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "spanning 256–2,048 input tokens and concurrency 1–32"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "energy (J per 1k output tokens)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "A READY/GO/DONE/ACK handshake places reads of"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "repeats and three Verify repeats, yielding 36 and 36 real runs."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "All serving experiments run on one NVIDIA H100 80GB HBM3"
+  }
+ }
+}

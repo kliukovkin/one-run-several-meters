@@ -1,0 +1,102 @@
+{
+ "id": "D13",
+ "notes": "DynamoLLM. Energy figures come from cluster runs on 8xH100 servers (method of energy/power measurement never described: no interface, no sampling) and from a discrete-time simulator for the week-long traces; abstract headline (53% energy, 38% carbon) appears to rest on the simulated week-long runs, cluster runs give 35% (1 h) and 42% (1 day), hence kind mixed. nvidia-smi is named only for setting GPU frequency, not for measuring energy, so if_nvml no. Boundary of measured figures not stated (figures show both per-GPU and cluster power). Replayed production traces and Poisson loads -> arrival_process.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "efficiency, we measure the energy consumption in Watt-hours"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "discrete-time simulator that simulates the energy consumption"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": "via nvidia-smi [46]) incurs non-negligible overheads. It"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "over 5-minute intervals for the two systems. DynamoLLM"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "We build DynamoLLM on top of vLLM [26], a state-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "using the 1h open source production traces for the Conver-"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "day, DynamoLLM reduces the energy consumption by 42%."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "We run our experiments on servers with 8 H100 GPUs [44]."
+  }
+ }
+}

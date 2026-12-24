@@ -1,0 +1,102 @@
+{
+ "id": "D2",
+ "notes": "RAG system (vLLM Llama 3.1 8B on RTX 4090 + CPU components in Kubernetes). Energy from Kepler, which uses RAPL (CPU, DRAM) and NVML (GPU) and attributes power to containers; Kepler itself treated as a wrapper over RAPL/NVML, so if_other_sw=no. Sampling interval and window boundaries (warm-up of 100 queries before each trial, 5-min cool-down) are described for the procedure but the energy attribution window is not stated explicitly. Headline: % change of total energy (J) per configuration; 10 trials per configuration.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "reduce energy usage, up to 60% in some cases."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "To collect energy consumption data, we used Kepler9 , which"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "and DRAM power, and the NVIDIA Management Library (NVML)"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "and DRAM power, and the NVIDIA Management Library (NVML)"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "gathers real-time power consumption metrics from node compo-"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "To collect energy consumption data, we used Kepler9 , which"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "netes environment with GPU resources, we adopted vLLM [25]."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "dependent variables for RQ1 were energy consumption (J), while"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "variations + 1 baseline, was tested over a period of 10 trials to"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "GeForce RTX 4090 GPU (24 GB VRAM), an Intel Core i9-14900KF"
+  }
+ }
+}

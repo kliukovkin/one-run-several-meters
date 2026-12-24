@@ -1,0 +1,102 @@
+{
+ "id": "D16",
+ "notes": "CodeCarbon-only carbon cost (g CO2) of LLM inference; no mention of NVML/RAPL by name, CodeCarbon records CPU, GPU, RAM power. Metric is g CO2, coded other. Engine not named (HF weights in Python). Mixed A5000/3090 gives mixed class.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We calculate carbon cost using the CodeCarbon"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We calculate carbon cost using the CodeCarbon"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "power consumption of CPU, GPU, and"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We calculate carbon cost using the CodeCarbon"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "power consumption of CPU, GPU, and"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "We calculate carbon cost using the CodeCarbon"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": "Models are loaded in Python using the weights"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "employ much higher batch sizes (64 vs. 8), run on"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "the environmental impact of inference (g CO2 ) and"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "available on Hugging Face and run on A5000/3090"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A4",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "a median text prompt consumes 0.24 Wh of energy"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "Appendix A: Normalization"
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Specifically, we collect tray power, P, measurements for"
+  },
+  "boundary": {
+   "code": "facility",
+   "quote": "Ptotal ∗ ttotal ∗ PUE"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "to serve those jobs) to measure power supply unit (PSU)"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "the host and AI accelerators based on external power\n     supply units (PSUs)."
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "it is based on internal telemetry deployed across Google’s AI"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "Hourly average total machine power"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": "Hourly average total machine power"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Ptotal ∗ ttotal ∗ PUE"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We measure over a day or longer."
+  },
+  "engine": {
+   "code": "other",
+   "quote": "kernels [27], and Pathways [28] systems enable model"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": "models and TPUs are co-designed"
+  },
+  "cuda": {
+   "code": "na",
+   "quote": "models and TPUs are co-designed"
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "provisioned idle machines and the data center overhead (PUE)"
+  },
+  "regime": {
+   "code": "production",
+   "quote": "AI production environment."
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "Energy (Wh/prompt)          0.10            0.24"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "time each machine is allocated to a given job"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "We measure over a day or longer."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "serving AI computer deployed in the data center"
+  }
+ }
+}

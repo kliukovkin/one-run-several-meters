@@ -1,0 +1,102 @@
+{
+ "id": "D76",
+ "notes": "Energy (J) is for a ternary MatMul on ZCU102 (ZCU102 plus an RTX 3090 side comparison using 130 W cited from another paper). Ternary power said to be measured with XRT; non-ternary baseline is a post-synthesis estimate; power method/sensor not described, so coded mixed with boundary not_stated. LLM is a 220M Llama-2 style model; energy is per matmul, not per token. Metric j_per_request is nearest fit.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "is reported based on post-synthesis estimates"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": "For measuring power, the XRT [29] tool was used for the FPGA, and HWINFO [30] was"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "For measuring power, the XRT [29] tool was used for the FPGA, and HWINFO [30] was"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "other",
+   "quote": "The host code is compiled via g++ to manage"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "reduction in the total energy required to perform the matrix multiplication."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "such as an NVIDIA RTX 3090, possess large amounts of high-"
+  }
+ }
+}

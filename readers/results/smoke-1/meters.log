@@ -1,0 +1,2 @@
+2026-12-23 01:13:35 started: port COM3, wire limit 9500 mA, gap 5.0 s, shelly yes
+2026-12-23 01:21:54 ended: 9905 frames, 0 bad reads, shelly 499 ok / 0 failed, trip None

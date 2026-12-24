@@ -1,0 +1,102 @@
+{
+ "id": "D107",
+ "notes": "Energy/CO2 'monitoring power consumption' with no tool, interface or boundary named; code measured by the statement that energy is tracked, method not described. CPU-only laptop (i7-1165G7), no GPU mentioned. Headline CF kg CO2 per inference = E x alpha. Abstract says up to 55% reduction, introduction says up to 45%.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "we track energy usage and estimate carbon"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "We use Ollama [21] for local AI model deployment"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "Llama-3.2-1B 8 512 0.7 0.9 50 4"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "KG CO 2 PER INFERENCE"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "none",
+   "quote": "The hardware used includes an 11th Gen Intel(R) Core(TM)"
+  }
+ }
+}

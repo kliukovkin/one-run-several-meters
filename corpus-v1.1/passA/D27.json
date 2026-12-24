@@ -1,0 +1,102 @@
+{
+ "id": "D27",
+ "notes": "boundary: Raspberry Pi 5 uses PMIC readings (vcgencmd-derived), Orin uses sysfs metrics (sensor not named); both regression-calibrated against a Monsoon external DC monitor whose connection point is not described, so board_rails rather than a wall/whole-device code. sampling_value_ms: 10 ms is the nominal sleep/perf interval; the effective interval stated is 15-20 ms (Orin) and 30-35 ms (RPi 5). ext_validation: the meter is used to calibrate and test the on-device sensors (MAPE below 2.5%). energy_method: integration is inferred from current/voltage sampling and mean power estimation; the integration formula is not given. idle: no baseline subtraction or idle power measurement is reported; excluded_by_window rests on the cost-analysis caveat about loading and idle states plus per-phase (prefill/generation) reporting; not_stated is the alternative. regime: one fixed prompt, 100 output tokens, sequential runs. repeats: five runs, runs 2-5 reported. Cost, battery and break-even figures are derived from the measured energy.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Our study measures key"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "we leverage our empirical measurements to analyze"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "the RPi 5 were obtained from the power management integrated circuit, using code adapted from the"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "data we used an external Monsoon High Voltage Power Monitor [35]."
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "a custom C script that retrieved system metrics from sysfs files."
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "custom script implemented a 10 ms sleep interval between measurements."
+  },
+  "sampling_value_ms": {
+   "code": "10",
+   "quote": "custom script implemented a 10 ms sleep interval between measurements."
+  },
+  "ext_validation": {
+   "code": "yes_meter",
+   "quote": "this methodology and achieved a mean absolute percentage error below 2.5% for both devices on our test"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "the mean power draw for time periods longer than 100ms, aligned with the shortest time periods of interest"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "consumption per token for the Phi 3.5 Mini model across all tested configurations and devices."
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "All experiments were conducted using llama.cpp [17] (version 4501) as the inference engine."
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "All experiments were conducted using llama.cpp [17] (version 4501) as the inference engine."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": "NVIDIA Jetson Linux 36.3 (Ubuntu-based)"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "not account for power supply inefficiencies or energy usage during loading and idle states."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "A single input prompt was used for evaluation, consisting of a summary task of a short story generated"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Figure 9 illustrates the energy"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "configuration, five runs were performed to enhance statistical reliability."
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "the CPU-based Raspberry Pi 5 and the"
+  }
+ }
+}

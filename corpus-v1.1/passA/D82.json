@@ -1,0 +1,102 @@
+{
+ "id": "D82",
+ "notes": "Raspberry Pi 5 measured with an in-line USB multimeter (MakerHawk UM34C), 3 min idle and 3 min inference. Headline TPJ appears to use dynamic power (e.g. Llama1B Q2: 14.78 TPS / 2.85 W = 5.18 TPJ in Fig. 3, FP16 3.81/3.13=1.22 vs 1.21), so idle coded subtracted by arithmetic from Table 3, not by explicit statement. Inference engine not named in the text (k-quant suggests llama.cpp but not stated). Multimeter sampling rate not stated. Prior arXiv 2504.02118.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "power, and total power using a USB 3.0 multimeter, i.e.,"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "MakerHawk UM34C, connected to the Raspberry Pi. Power"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "MakerHawk UM34C, connected to the Raspberry Pi. Power"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Total Power: Recorded during three minutes of inference,"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "The dynamic power consumption is calculated as the differ-"
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "standardized prompt with a context length"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "tokens per joule (TPJ) to quantify"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "specifically on the Raspberry Pi 5 with 8GB of memory. To"
+  }
+ }
+}

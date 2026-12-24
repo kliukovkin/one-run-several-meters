@@ -1,0 +1,102 @@
+{
+ "id": "D70",
+ "notes": "Energy efficiency (Token/J) compares FPGA (Vivado tools, taken as vendor power estimate, hence modeled per v1.2; the paper does not state an on-board measurement) with GPU A5000 (nvidia-smi, measured); coded mixed. boundary gpu_only refers to the measured GPU side; the FPGA side is modeled. The one sentence on energy tools does not say which tool covers which platform; the split is read from the tool names. window_stated=yes rests on Token/Joule with one token per prefill (energy per prefill request). Engine is the official Flex-Prefill implementation (serving stack not named). Text gives 4.5x in abstract and 4x in conclusion.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "we report the energy efficiency in Token/Joule [Token count"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "tools, nvidia-smi for energy measurements."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "tools, nvidia-smi for energy measurements."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "tools, nvidia-smi for energy measurements."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "we report the energy efficiency in Token/Joule [Token count"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "against the official Flex-Prefill implementation [12] baselines."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "= 1 in prefill]. For our evaluations, we set the batch size to 1."
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "we report the energy efficiency in Token/Joule [Token count"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "ments, We use the Vitis Analyzer tool for FPGA and PyTorch"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "the Nvidia A5000 GPU. We evaluate FAST-Prefill (W8A8)"
+  }
+ }
+}

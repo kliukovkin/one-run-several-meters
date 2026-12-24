@@ -1,0 +1,17 @@
+[06:40:29] === E1 core night4: grid v1 sha256 a5bd0ee41d9e
+[06:40:29] model glm-4-9b-0414-awq is out of the grid: no AWQ-INT4 build of GLM-4-9B-0414 on the Hugging Face Hub on 2026-12-22 (the BF16 original, zai-org/GLM-4-9B-0414, is ~18 GB and does not fit 16 GB); protocol section 5 keeps it only if it loads cleanly
+[06:40:29] plan: 5 cells in 4 launches, about 0.5 h; order: no-engine > qwen3-1.7b-bf16 > llama-3.1-8b-fp8 > no-engine
+[06:40:30] NVML energy counter: yes
+[06:40:30] SM clocks reset (-rgc) at the start
+[06:40:31] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\core\meters.py --dir C:\e1\core\night4 --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[06:45:50] noengine-0: counter 17.0 W, wall 69.2 W []
+[06:45:50] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261226
+[06:46:20] model qwen3-1.7b-bf16 up in 30.0 s: KV 10.54 GiB, 89600 tokens, max concurrency 64
+[06:50:24] sentinel-0: 0.10393 J/tok counter, 0.101826 DC, 0.15431 wall, 2377 tok/s, R_a 1.02067, batch 15.63, err 0 []
+[06:50:44] starting vLLM: ~/e1-vllm/bin/vllm serve RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8 --revision 5bbe28ab517619a8766527ab71c5df1f6f162f1d --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261226
+[06:51:11] model llama-3.1-8b-fp8 up in 27.0 s: KV 5.24 GiB, 34816 tokens, max concurrency 27
+[06:55:16] llama-3.1-8b-fp8/c1/o128: 2.45701 J/tok counter, 2.398358 DC, 3.535642 wall, 95 tok/s, R_a 1.02446, batch 0.98, err 0 ['throttle_or_cap']
+[07:00:34] llama-3.1-8b-fp8/idle: None J/tok counter, None DC, None wall, 0 tok/s, R_a 1.5059, batch None, err 0 []
+[07:06:14] noengine-1: counter 17.1 W, wall 69.7 W []
+[07:06:14] COMPLETE: 5 cells of night4
+[07:06:15] SM clocks reset (-rgc) at the end

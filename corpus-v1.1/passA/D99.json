@@ -1,0 +1,102 @@
+{
+ "id": "D99",
+ "notes": "Energy on phones from Android sysfs power_supply (battery) every 100 ms, only Redmi K60 Pro, prefill energy; baselines llama.cpp, MLC-LLM, TFLite energy also reported. Prefill energy only; method of energy from samples not described.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Android OS by profiling every 100ms. All experiments are"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Android OS by profiling every 100ms. All experiments are"
+  },
+  "boundary": {
+   "code": "device_battery",
+   "quote": "Android OS by profiling every 100ms. All experiments are"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "Android OS by profiling every 100ms. All experiments are"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "by profiling every 100ms"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "by profiling every 100ms"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "latency, prefill energy consumption, prefill memory con-"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "including 3 widely used mobile LLM engines (TFLite [57],"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "Figure 15. Energy consumption under different prompt lengths on Redmi K60 Pro"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "repeated three times and we report the average numbers."
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "Redmi K60 Pro (Snapdragon"
+  }
+ }
+}

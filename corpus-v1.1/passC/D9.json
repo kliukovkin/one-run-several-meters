@@ -1,0 +1,102 @@
+{
+ "id": "D9",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "MTAD achieves a 1.26× speed-up and consumes 23.6% less energy than vanilla"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "F    H YPER - PARAMETER D ETAILS"
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "{1, 2, 4, 8, 16} for each run, we measured time and energy cost."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "To get GPU power every second,"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "we run the command “nvidia-smi"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "To get GPU power every second,"
+  },
+  "sampling_value_ms": {
+   "code": "1000",
+   "quote": "To get GPU power every second,"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "We follow the three principles proposed in (Yang et al., 2023) to minimize this error."
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "We add the results up to determine the to-\n tal energy consumption."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "For each method, we let it generate at most 128 tokens for each input and run it for 1, 000 seconds."
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": "which are the default warping operations in a public speculative decoding"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "using a batch size of 1, which is common for online serving"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "energy (J/token)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "To get GPU power every second,"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "The mean and standard deviation are computed across all datasets."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "1 Nvidia L40 GPU (48 GB)"
+  }
+ }
+}

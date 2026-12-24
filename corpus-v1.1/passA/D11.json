@@ -1,0 +1,102 @@
+{
+ "id": "D11",
+ "notes": "Judgement calls: (1) in_scope=yes although only carbon (kgCO2e, CE) is reported, no kWh/J figure; CE is the paper's energy-derived metric via CodeCarbon. (2) kind: paper contradicts itself. One passage says CE is 'derived from the number of generated tokens' via token-level cost and emission factors (would suggest token_based); the setup says it was estimated with CodeCarbon and 'measured' over the decoding phase. No per-token factor is given (LLM Carbon Calculator value is only the EES reference), so coded measured. (3) boundary not_stated: CodeCarbon components and CPU/RAM are never mentioned. (4) wall-clock is named only for generation duration, so time_source=no. (5) if_nvml=yes by the CodeCarbon-only rule. (6) regime single_request inferred from per-instance evaluation; concurrency is not described.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "in terms of the estimated carbon emissions (in kgCO2 e) produced"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "our evaluation protocol, emissions were measured exclusively dur-"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": "put generation were estimated using CodeCarbon4 . Consistent with"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "put generation were estimated using CodeCarbon4 . Consistent with"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "put generation were estimated using CodeCarbon4 . Consistent with"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "token and ending with the final token."
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "are computed at the level of a single generation instance and are"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "in terms of the estimated carbon emissions (in kgCO2 e) produced"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "clock time elapsed from the moment the model starts producing"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "natural language query is issued once for each original structured"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "RAM, and an NVIDIA RTX A6000 with 48 GB memory."
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D4",
+ "notes": "Energy per request from NVML on GPU incl. idle; DeepSpeed baseline vs HybridServe (PyTorch/Ray/Triton). Engine coded other (no single LLM engine). Headline also covers ViT/T5, GPT included. Driver/CUDA not given. Regime not described beyond per-time-frame division.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We thus design a metric – Joules per request."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "a GPU in a time frame. Specifically, the energy is measured"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "We accumulate"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "the periodic measurements and divide the accumulated energy"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "(v1.11.0), Ray (v1.9.2) and Triton (r22.21)"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "DeepSpeed [45] (version: 0.5.8)"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "The energy cost also includes idle GPU energy consumption."
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "We thus design a metric – Joules per request."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "has a Nvidia T4 GPU, 8 CPU threads and 128 GB memory."
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A9",
+ "notes": "Framework offers GPU, node (IPMI or rack PDU) and system views; which node source (IPMI vs PDU) was used for the headline 'total' energy per token on the H100 cluster is not said, coded node_bmc as widest. Figure 2 compares four engines; engine for later figures not stated. Workload profiles (Standard Load, High Concurrency, High Throughput) are defined by batch size and token count in the Figure 5 label, so regime coded fixed_batch. 'Idle' is named as a phase but no idle value or treatment is reported.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "token by 7.3×, even though parameter count grows 70×."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "run, TokenPowerBench samples power consumption from"
+  },
+  "boundary": {
+   "code": "node_bmc",
+   "quote": "DRAM power via Intel RAPL; and full-node power via"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "tray. GPU power is collected via NVML/DCGM; CPU and"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "DRAM power via Intel RAPL; and full-node power via"
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "IPMI or a rack-mounted PDU. Storing these readings side-"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "without specialized power meters, and (iii) a phase-aligned"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "ence phases. Our framework supports real-time sampling at"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "tegrate these tagged samples to obtain two clear numbers:"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "energy consumed during prefill and energy consumed dur-"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "and MoE) served by four mainstream engines: Transform-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": "time-correlated breakdown across prefill, decode, and idle"
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "from 32 to 1024 on six model families, including Llama,"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "how each setting affects joules per token and other energy-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "GPU cluster, each node is equipment with 4 NVIDIA H100"
+  }
+ }
+}

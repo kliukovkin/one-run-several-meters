@@ -1,0 +1,102 @@
+{
+ "id": "D89",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Camel reduced energy consumption to 21.8% (Llama3.2-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "Internet Computing (CCGRID), 559–568."
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Power consumption was monitored via the I2C"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "energy consumption E(t) as the average GPU energy con-"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": "Power consumption was monitored via the I2C"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "Power consumption was monitored via the I2C"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "interface at 100ms intervals."
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "interface at 100ms intervals."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "Ebatch = Ptotal · tbatch"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "sumed per request throughout this batch processing."
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "using Python 3.8 and the Llama.cpp framework."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "using Python 3.8 and the Llama.cpp framework."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "sumed per request throughout this batch processing."
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "When requests are sent at 1-second intervals,"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "the average energy consumed per request."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "data points over 49 rounds;"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "We implemented Camel on NVIDIA Jetson AGX Orin"
+  }
+ }
+}

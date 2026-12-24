@@ -1,0 +1,102 @@
+{
+ "id": "D15",
+ "notes": "NVML mean GPU power x duration (Python time module), per query; time_source=yes because that clock is used for energy. CUDA 11.8 stated, driver not. keep_alive:0 unloads models after each request; whether load time is inside the window is not said. Regime: queries appear sequential (no concurrency evaluated). Headline is % reduction of total kJ over 150 queries. Sampling interval not stated.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "model switching approach can reduce energy consumption by up to 67.5% compared to always using"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "(via NVML GPU power telemetry)"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "reported figures reflect GPU-dominant inference energy."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Management Library (NVML) GPU power telemetry combined with software-level timing via the"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "CPU-side energy was not independently instrumented;"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Python time module, recording per-query energy in Joules as the product of mean GPU power draw"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "(watts) and inference duration (seconds)."
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Model inference was executed through Ollama with Python 3.10"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "with CUDA 11.8 support."
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "deployment and did not examine effects of high concurrency or distributed architecture."
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "a mean of 84.2 kJ for the standard 150-"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "Management Library (NVML) GPU power telemetry combined with software-level timing via the"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "Each query was executed three times to"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "NVIDIA GeForce GTX 1650 Ti GPU (4 GB GDDR6 VRAM)"
+  }
+ }
+}

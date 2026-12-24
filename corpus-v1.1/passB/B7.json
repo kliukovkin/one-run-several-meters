@@ -1,0 +1,102 @@
+{
+ "id": "B7",
+ "notes": "Headline (19.7% of in-execution time, 10.7% of energy is execution-idle) covers a mixed academic cluster (training, batch inference, serving); the clearly LLM-inference figures are the vLLM Llama-13B trace replays on L40S (7-65% of energy) and the downscaling/load-imbalance experiments, so in_scope=yes. Metric is a fraction of GPU energy; total kWh also reported (74,491 kWh). regime=multiple: live cluster workloads plus arrival-trace replay. idle=included_deliberately: execution-idle energy is the quantity studied, deep idle is measured separately and excluded from the denominator. Intel VTune package+DRAM power is used only for the Figure 1 CPU-vs-GPU comparison; the paper does not name RAPL, so if_rapl=no and VTune is flagged under if_other_sw. The downscaling experiment uses average GPU power as a proxy for energy. engine is stated for the replay only. Driver/CUDA are given for the academic cluster. Time/energy fractions differ slightly in the paper (19.7% abstract vs 19.17% Table 2).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "76%/65% for Azure Code, 72%/52% for BurstGPT Chat, 18%/8%"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "passive profiling system that collects per-second GPU power"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "state. We quantify energy using NVML-reported board power:"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "host-, and job-level telemetry from NVML [34], DCGM [31],"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "package and DRAM power measured with Intel VTune; GPU power is total"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "package and DRAM power measured with Intel VTune; GPU power is total"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "ments have two important limits. First, telemetry is sampled"
+  },
+  "sampling_value_ms": {
+   "code": "1000",
+   "quote": "at 1 Hz, so very short bursts and sub-second transitions may"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "integrating power over all samples yields total GPU energy,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "The denominator therefore consists only of execution-idle"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "model [51] on L40S GPUs using vLLM [18]. Because the"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "model [51] on L40S GPUs using vLLM [18]. Because the"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "Driver 575.51.03, CUDA 12.9, DCGM 3.3.9"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "Driver 575.51.03, CUDA 12.9, DCGM 3.3.9"
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "while integrating only over execution-idle samples yields"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "with replays of production, industrial serving workloads."
+  },
+  "metric": {
+   "code": "other",
+   "quote": "the fraction of GPU energy spent in execution-idle."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "then aligned with scheduler records using timestamps and"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "multiple generations: 200 A6000 [36], 52 RTX 6000 Ada [35],"
+  }
+ }
+}

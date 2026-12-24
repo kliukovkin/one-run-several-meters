@@ -1,0 +1,102 @@
+{
+ "id": "A14",
+ "notes": "Headline = MELODI energy per token / per response in kWh (coded j_per_token as the per-token class; per-response also reported, Table 5). CPU energy is process-level via Scaphandre (RAPL), GPU via nvidia-smi power. Laptop 1 is CPU-only. Idle: no baseline subtraction; recording buffers R0=0.0/R1=0.2 s trim the window to the inference period, so coded excluded_by_window (0.2 s tail retained). Sampling: 10 Hz given as MELODI default/used rate in the tool comparison. ext_validation: compared with CodeCarbon, PyJoules, EnergyMeter (all software). Repeats: 100 iterations only in RQ5 (one prompt, seven models, laptop 2); main dataset runs each prompt once (no repeat count). Regime: prompts iterated one at a time through the API; batch size not stated explicitly. GPUs are RTX A5000, RTX A2000, Quadro RTX 4000 (professional cards = datacenter under v1.2).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "MELODI to profile inference-time energy consumption un-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "by integrating the power consumption over the duration t,"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "addresses only direct CPU and GPU power use, emphasiz-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVIDIA-SMI (via NVML)"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "RAPL (via Scaphandre)"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "data collection, supported by its higher sampling frequency"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "of 10 Hz compared to the lower frequency of CodeCarbon"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "four tools: MELODI, PyJoules [52], CodeCarbon [25], and"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "by integrating the power consumption over the duration t,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "baseline inclusion. We therefore set R0 = 0.0 and R1 = 0.2"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Ollama for our experiments due to its easy setup, compat-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "R0 = 0.0 removes this offset while still capturing 94% of"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "reproducible energy profiling at the level of individ-"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "sumption datasets focuses on two metrics: energy per token"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "timestamps, and CPU/GPU power traces, which were in-"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "token length for 100 it-"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "NVIDIA RTX A5000"
+  }
+ }
+}

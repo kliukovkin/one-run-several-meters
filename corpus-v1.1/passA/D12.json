@@ -1,0 +1,102 @@
+{
+ "id": "D12",
+ "notes": "No measurement tool, interface, sampling or window is described anywhere; all figures are normalized power/energy from DGX-H100 runs. kind=measured inferred from 'we run our experiments on' real hardware with energy results. boundary=gpu_only is a judgement call, based on 'GPU instance' and 'per-GPU power' captions; otherwise it would be not_stated.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Fig. 5. Normalized energy consumption of an 8-way tensor-parallel GPU"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We run our experiments on an NVIDIA DGX-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "Fig. 9. Normalized per-GPU power consumption of a LLama2 instance under"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "H100 [29] using vLLM [23], a state-of-the-art open-source"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "total requests per second being sent to a model instance."
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "total energy consumption at medium load for each configura-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "H100 [29] using vLLM [23], a state-of-the-art open-source"
+  }
+ }
+}

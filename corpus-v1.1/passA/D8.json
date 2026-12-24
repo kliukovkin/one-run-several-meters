@@ -1,0 +1,102 @@
+{
+ "id": "D8",
+ "notes": "Idle power (34-36 W) is reported but window trimmed to active GPU-utilisation segment, so coded excluded_by_window. nvidia-smi vs dcgm compared (internal only). Power SM/memory clocks fixed.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We use Nvidia built-in power sensors to measure GPU power consumption in our experiments."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "using the dcgm tool with a 100 ms sampling"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Nvidia System Management Interface51(nvidia-smi) and Nvidia Data Center"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "using the dcgm tool with a 100 ms sampling"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "between nvidia-smi (with a 1000 ms interval) and dcgm (with a 100 ms interval)."
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "to the summation of the recorded power values over the entire inference duration multiply"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We then selected the largest consecutive active segment, which corresponds to the main text generation"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "Hugging Face/PyTorch rather than inference frameworks like"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "filtering out idle periods before and after inference."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "The batch size was set to 1 in all experiments"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "Wh/query"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "repeating each parameter setting 5 times to ensure reliability and to capture energy variations"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "two NVIDIA A100-PCIE-40GB GPUs"
+  }
+ }
+}

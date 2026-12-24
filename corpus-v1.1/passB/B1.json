@@ -1,0 +1,102 @@
+{
+ "id": "B1",
+ "notes": "Headline system energy comes from IPMI/BMC (about every 1.5 s, averaged and lag-corrected by 3.3 s); NVML and RAPL cumulative counters are read at 10 Hz (100 ms) for component shares, so sampling_value_ms would be 100 if the component counters were taken as primary, and energy_method would be counter_diff for them. Idle power measured 300 s before/after each run and deliberately kept in task energy. Headline spans sequential agent tasks (kJ/task and mJ/tok), single-stream reasoning and Poisson serving. repeats: serving averaged over three windows and ten tasks per benchmark rerun with another seed; the main agent runs are single runs. IPMI cross-checked against RAPL only; authors state no external meter.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "is the system energy to complete one problem or request. Energy"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "and IPMI telemetry to attribute energy to hardware components and"
+  },
+  "boundary": {
+   "code": "node_bmc",
+   "quote": "use the measured IPMI energy. Computing phase energy directly from"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We read three power interfaces in a common timing loop. NVML"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "provides CPU package and DRAM energy counters, both sampled at"
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "IPMI reads CPU, memory, fan, and full-system power from"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "estimate, and we have no external power meter to validate the BMC"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "the sensors of the server’s BMC about every 1.5 s. We use its CPU"
+  },
+  "sampling_value_ms": {
+   "code": "1500",
+   "quote": "every 1.5 s, each reading averages the power of the preceding 2 s and"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "and memory readings to cross-check RAPL. Across the evaluated"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "a cumulative-energy curve, interpolate it linearly between samples,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "agent runner records the wall-clock interval of every model call, tool"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "610.57 with CUDA 13.3, and vLLM 0.30.0 [17]. Qwen3.8-27B [18]"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "610.57 with CUDA 13.3, and vLLM 0.30.0 [17]. Qwen3.8-27B [18]"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "are disabled on this server. It runs Ubuntu 26.04, NVIDIA driver"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "610.57 with CUDA 13.3, and vLLM 0.30.0 [17]. Qwen3.8-27B [18]"
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "and it keeps accruing while the agent waits for tools. The platform is"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "with conventional inference (Section III-C), and evaluate energy knobs"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "energy divided by the number of output tokens. Energy per task (kJ)"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "execution, sandbox setup, and test evaluation on the same host clock"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "RATES , AVERAGED OVER THREE 300 S WINDOWS ."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "The server has two NVIDIA RTX PRO 6000 Blackwell Server"
+  }
+ }
+}

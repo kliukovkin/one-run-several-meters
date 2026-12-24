@@ -1,0 +1,102 @@
+{
+ "id": "D102",
+ "notes": "EcoServe. Headline is carbon reduction (47%) from profiling-based energy/carbon models plus Splitwise simulator and ILP, built on the authors' own RAPL/NVML measurements; coded kind=modeled (mixed is arguable). Energy appears only as relative/modeled figures (Figs 12, 20). Fig. 20 mentions 5-minute generator runs, so parts may be real runs, but the text does not say energy there was read from hardware. Interface flags and vLLM/llama.cpp versions describe the profiling inputs. regime: online Poisson/Azure traces plus offline batch; coded arrival_process (assumed/multiple arguable). window_stated refers to the Fig. 20 right-sizing runs.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "performance, energy and carbon models using Python based"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "modeled",
+   "quote": "based performance, energy and carbon models using Python based"
+  },
+  "boundary": {
+   "code": "modeled",
+   "quote": "based performance, energy and carbon models using Python based"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "is empirically measured using NVML [56]."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "a combination of Intel RAPL [17]; the power consumption of GPUs"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "na",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "na",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "na",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "generator runs for 5 minutes length traces, and we discard the first"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "We use vLLM v0.6.2 and Llama.cpp (d5ed2b9) to de-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "We use vLLM v0.6.2 and Llama.cpp (d5ed2b9) to de-"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "drive the workload with a Poisson request generator with various"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "EcoServe achieves up to"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "combination of PCIe-based NVIDIA H100, A100, A6000, L4, and A40"
+  }
+ }
+}

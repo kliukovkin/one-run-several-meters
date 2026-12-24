@@ -1,0 +1,102 @@
+{
+ "id": "B13",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Energy per token falls from 4.9 to 0.28 J as idle time is amortized over more requests"
+  },
+  "read_depth": {
+   "code": "partial",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "extrapolating power and energy behaviors beyond the measured configurations."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "node power and energy summed over the GPUs of"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "For serving runs, the logger queries DCGM every 100 ms"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "For serving runs, the logger queries DCGM every 100 ms"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "Nominal 100-ms DCGM polling"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "Held-out error is the RMS of predicted minus measured"
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "hardware energy counter"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "600 s (closed loop)"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "main vLLM collection; the SGLang prefill–decode runs used in Section 5.3 form a separate calibration collection."
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "vLLM 0.28.0; version 0.21.0 for the"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "idle time is amortized over more requests"
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "among closed-loop (a fixed number of requests in flight), Poisson, or replayed BurstGPT traffic."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy per Token (J/token)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "giving up to three runs of the same configuration"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "Inference traces are collected with vLLM (Kwon et al., 2023) on A100, H100, and H200 GPUs,"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A6",
+ "notes": "Zeus on NVIDIA H100/B200, GPU energy only; interface below Zeus (NVML) is not named in the paper. Diffusion models (xDiT) also measured, but all LLM numbers come from vLLM. idle coded excluded_by_window because LLM energy is taken over the steady state only; the paper does not discuss idle subtraction explicitly. Static power is discussed conceptually and included in the figures. Headline LLM metric is energy per token; energy per response is derived from it.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "begin by presenting a large-scale measurement"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "using Zeus (You et al., 2023; Zeus"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "energy, as AI accelerators account for 50–70% of datacenter"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "using Zeus (You et al., 2023; Zeus"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "using Zeus (You et al., 2023; Zeus"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "For LLMs, we identify the steady state when batch size1"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "use a production-grade serving stack: vLLM 0.11.1 (Kwon"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "use a production-grade serving stack: vLLM 0.11.1 (Kwon"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "saturates and compute energy per token by dividing steady-"
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "saturates and compute energy per token by dividing steady-"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "saturates and compute energy per token by dividing steady-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "1,858 configurations on NVIDIA H100 and B200 GPUs (§3)."
+  }
+ }
+}

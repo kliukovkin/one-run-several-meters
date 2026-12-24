@@ -1,0 +1,102 @@
+{
+ "id": "D101",
+ "notes": "Energy is only said to be measured via pyNVML / NVIDIA Management Library; whether the energy counter or integrated power samples were used is not stated, nor any sampling interval. 'End-to-end energy' is not given a time span, so window_stated = no (borderline). Headline 36.3% is Qwen3-32B/ShareGPT at RPS 20 on A100 (2P2D); GH200 is a generalization test. Motivation profiling (Figs. 1, 5) uses fixed request batches; headline uses Poisson arrivals. The frequency-irrelevant static power is only in the theoretical model, not an idle treatment.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "reduces end-to-end energy by up to 36.3% versus a static"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "consumption (Joules) measured via pyNVML."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "consumption (Joules) measured via pyNVML."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "consumption (Joules) measured via pyNVML."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "consumption (Joules) measured via pyNVML."
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "sglang",
+   "quote": "top of SGLang (v0.4.7.post1) [59], a widely used LLM in-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "top of SGLang (v0.4.7.post1) [59], a widely used LLM in-"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "(more details in Appx. D) with Poisson-distributed controlled"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "consumption (Joules) measured via pyNVML."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "NVIDIA A100-80G SXM4 GPUs connected via NVLink."
+  }
+ }
+}

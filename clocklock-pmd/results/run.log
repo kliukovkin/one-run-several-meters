@@ -1,0 +1,147 @@
+[23:41:42] GPU busy (2163 MiB): not touching it
+[00:02:43] python: /mnt/c/e1/venv/Scripts/python.exe; GPU: NVIDIA GeForce RTX 5080, 621.24, 3090 MHz, 4
+[00:02:43] cell 01-none start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:05:41] cell 01-none rc=1
+[00:06:01] cell 02-2475 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:08:59] cell 02-2475 rc=1
+[00:09:22] cell 03-none start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:12:19] cell 03-none rc=1
+[00:12:42] cell 04-2475 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:15:40] cell 04-2475 rc=1
+[00:16:00] cell 05-none start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:18:57] cell 05-none rc=1
+[00:19:20] cell 06-2475 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:22:18] cell 06-2475 rc=1
+[00:22:41] cell 07-none start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:25:38] cell 07-none rc=1
+[00:25:59] cell 08-2475 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:28:59] cell 08-2475 rc=1
+[00:29:19] cell 09-none start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:32:17] cell 09-none rc=1
+[00:32:40] cell 10-2475 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:35:37] cell 10-2475 rc=1
+[00:35:57] cell 11-2300 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:38:58] cell 11-2300 rc=1
+[00:39:18] cell 12-2100 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:42:16] cell 12-2100 rc=1
+[00:42:39] cell 13-1920 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:45:36] cell 13-1920 rc=1
+[00:45:59] cell 14-1920 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:48:57] cell 14-1920 rc=1
+[00:49:17] cell 15-2100 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:52:14] cell 15-2100 rc=1
+[00:52:38] cell 16-2300 start
+Traceback (most recent call last):
+  File "C:\e1\pmd\ladder_env.py", line 224, in <module>
+    print("\n".join(L))
+  File "C:\Users\USER\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 12-14: character maps to <undefined>
+[00:55:35] cell 16-2300 rc=1
+[00:55:58] clocks reset: 180 MHz, 3090 MHz

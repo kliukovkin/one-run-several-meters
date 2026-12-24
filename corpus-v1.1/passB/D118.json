@@ -1,0 +1,102 @@
+{
+ "id": "D118",
+ "notes": "Energy via CodeCarbon sampling GPU power at 100 ms on 8x A100, but Eq. (2) is PUE x P_avg(TDP utilization) x tokens/throughput x C_grid; the paper says Table 2 energy (J/query) is 'calculated via Eq. (2), integrating the real-time system power draw'. Boundary coded facility because the stated energy formula multiplies by PUE (no PUE value given); measured part is GPU-only. Proprietary-model emissions in Table 1 are estimated by parameter-size scaling (comparators, not the headline). Engine: vLLM with HF Transformers, PyTorch 2.4 version given but no vLLM version. '300 random pairs per dataset' are samples for a t-test, not repetitions.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "reduces inference energy by 40.4% on"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "we integrated the CodeCarbon"
+  },
+  "boundary": {
+   "code": "facility",
+   "quote": "inference duration, adjusted by the Power Usage Effectiveness (PUE)"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "library [6], sampling GPU power draw at 100ms intervals."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "library [6], sampling GPU power draw at 100ms intervals."
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "library [6], sampling GPU power draw at 100ms intervals."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Energy consumption (E) is calculated via Eq. (2), integrating the"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "query set Q as the integration of system power draw over the"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "PyTorch 2.4 and HuggingFace Transformers, utilizing vLLM for"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "Energy is in Joules (J)/query"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "ing cluster node equipped with 8 × NVIDIA A100 Tensor Core"
+  }
+ }
+}

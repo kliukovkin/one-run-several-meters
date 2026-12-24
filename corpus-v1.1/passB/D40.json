@@ -1,0 +1,102 @@
+{
+ "id": "D40",
+ "notes": "Headline energy is measured GPU power summed over all GPUs; the predictive power model and simulator only drive placement/DVFS decisions, so kind=measured. Sampling is inconsistent in the paper: 10 ms with NVML_FI_DEV_POWER_INSTANT (Implementation, coded) versus 'sampled every 100 ms' (section 6.5). Integration of power samples into energy is implied (average power over the session, normalized by tokens), not written as a formula. idle: ramp-up/ramp-down trimmed and only steady state kept, coded excluded_by_window; idle gaps between batches inside steady state are not discussed for the headline (idle power is only modeled for prefill placement), so not_stated is the alternative. ext_validation=internal_only: predicted/simulated energy compared with NVML-measured energy. Prefill energy is normalized per request (first token), decode per output token; both labelled J/token.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "in joules per token. Specifically, prefill energy is normalized"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "asynchronously samples GPU power at fixed 10 ms intervals,"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "For power draw, we report the average GPU power (in"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "using the NVML_FI_DEV_POWER_INSTANT API from NVML."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "asynchronously samples GPU power at fixed 10 ms intervals,"
+  },
+  "sampling_value_ms": {
+   "code": "10",
+   "quote": "asynchronously samples GPU power at fixed 10 ms intervals,"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "To evaluate the power model, we compare predicted and"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "asynchronously samples GPU power at fixed 10 ms intervals,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "all metrics using only the steady-state portion. We define"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "We implemented DualScale on top of vLLM [18] in Python,"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "all metrics using only the steady-state portion. We define"
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "we generate bursty arrivals by sampling inter-arrival times"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "in joules per token. Specifically, prefill energy is normalized"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "H100 GPUs connected via InfiniBand, for a total of 16 GPUs."
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D107",
+ "notes": "Energy/CO2 figures (kg CO2 per inference task, up to 55% energy reduction) are given without any named tool, interface or meter; the only method statement is 'monitoring power consumption'. Coded kind=disclosure for that reason; an alternative reading is measured with boundary not_stated. CPU-only laptop (i7-1165G7, Windows 11), Ollama 4-bit. Headline is CO2 per inference (CF = E x alpha), so metric=other.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "CF IS COMPUTED AS"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "disclosure",
+   "quote": "we track energy usage and estimate carbon"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "na",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "na",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "na",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "na",
+   "quote": ""
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "We use Ollama [21] for local AI model deployment"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "Model          Batch    Max     Temp.   Top-p   Top-k   Beam"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "IN E QUATION (4) AND REPORTED IN KG CO 2 PER INFERENCE ."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "none",
+   "quote": "The hardware used includes an 11th Gen Intel(R) Core(TM)"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D7",
+ "notes": "qMeter quantization characterization. 'NVML' appears only as a label in the Fig. 1 flowchart; text says 'GPU power telemetry'. How power becomes J/token is not described. Table 4 cluster-level energy/token is computed from profiles over a synthetic trace (modeled), not the headline. regime: fixed-QPS trace replay and QPS sweeps.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "ciency is evaluated via energy per token (Joule/token) using"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "GPU power telemetry. Output quality is assessed via accu-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power telemetry. Output quality is assessed via accu-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVML"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "GPU power telemetry. Output quality is assessed via accu-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "and TPOT over a 2-minute trace, energy per token from"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "Inference engine. We use TensorRT-LLM v0.19.0 [42] due"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Inference engine. We use TensorRT-LLM v0.19.0 [42] due"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "We replay a mid-range request stream defined as 50% of"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "ciency is evaluated via energy per token (Joule/token) using"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "with both H100 and A100 to capture performance and energy"
+  }
+ }
+}

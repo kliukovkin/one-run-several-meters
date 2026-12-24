@@ -1,0 +1,102 @@
+{
+ "id": "D11",
+ "notes": "Headline is carbon (kgCO2e per generation) and a derived efficiency score (EES); no kWh/J figure is printed. Kept in scope because the carbon is CodeCarbon energy times a factor; a strict \"energy figure\" reading would make in_scope = no. The Metrics section says CE is derived from the number of generated tokens (token_based wording), but the setup says emissions were measured with CodeCarbon on the authors' RTX A6000, and CE per token differs between formats in Table 1, so coded measured. CodeCarbon components (GPU/CPU/RAM) are not listed, so boundary not_stated. if_nvml = yes by the CodeCarbon rule, not from the text. Concurrency is not explicitly stated; single_request is read from per-instance issuing and metrics.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "put generation were estimated using CodeCarbon4 . Consistent with"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "our evaluation protocol, emissions were measured exclusively dur-"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "put generation were estimated using CodeCarbon4 . Consistent with"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "put generation were estimated using CodeCarbon4 . Consistent with"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "ing the output generation phase, starting from the first generated"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "are computed at the level of a single generation instance and are"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "in terms of the estimated carbon emissions (in kgCO2 e) produced"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "clock time elapsed from the moment the model starts producing"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "natural language query is issued once for each original structured"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "RAM, and an NVIDIA RTX A6000 with 48 GB memory."
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D69",
+ "notes": "Headline is a ratio of three differently obtained figures: GPU from NVML via CodeCarbon (measured), CPU from CodeCarbon's estimate because AWS hypervisors block direct reading (modeled), FPGA from Vivado and AWS tools with no statement of an on-board measurement (modeled under the v1.2 FPGA rule). Hence kind=mixed; boundary=gpu_only is that of the only measured part. FPGA latency comes from synthesis/system simulation. if_other_sw=yes for the Vivado/AWS tools. Energy per token = latency x average power (power_integration as closest value; tool_default is the alternative, since CodeCarbon supplies the GPU/CPU figures). Unit is mWh/token, coded j_per_token as energy per token. GPU runs use Meta's original Llama 2 implementation, FPGA a llama2.c-based design: engine=other.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "reduction and 8.25x reduction in energy used per"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "measurement, energy consumption metrics for FPGA is"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "bon sources energy consumption directly from NVIDIA’s"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "bon sources energy consumption directly from NVIDIA’s"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "consumption cannot be directly sourced since AWS uses hy-"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "provided by Vivado and AWS provided tools (AWS)."
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "the inference latency and average power consumption. We"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "duration of inference; therefore we introduce a new metric,"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "We use the original Llama 2 implementation provided by"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "non-batched inference (batch size 1)."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "the total energy consumption per token, calculated by using"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "run all our experiments 100 times and take the average for our results."
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "and an NVIDIA RTX 3090 GPU for our GPU benchmarks."
+  }
+ }
+}

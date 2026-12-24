@@ -1,0 +1,102 @@
+{
+ "id": "D105",
+ "notes": "SPROUT. Reports carbon (g CO2, % saving), not energy in J/Wh; in_scope=yes because carbon is computed from per-request energy the authors monitor. boundary: the text mentions only GPU power/device energy; Section II carbon plots apply PUE 1.2 (facility arguable), and CarbonTracker's CPU coverage is not mentioned, so if_rapl=no. The GPT-4 evaluator overhead (Fig. 14a) is a TDP-style estimate, not the headline. 'nvidia-smi' is worded as 'tools such as'.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "PUE and device energy with tools such as nvidia-smi to"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "has been adapted to monitor each inference processing node,"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "record the GPU power and processing time of requests and"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "PUE and device energy with tools such as nvidia-smi to"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "metrics as outlined in Eq. 2, the CarbonTracker [38] package"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "for requests employing various generation directive levels. The"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "inference practices, the server incorporates vLLM [17] for"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "request patterns from the Alibaba Platform for AI trace [48],"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "sions of LLM inference services by more than 40% while"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "NVIDIA A100 40GB Tensor Core GPUs and two AMD"
+  }
+ }
+}

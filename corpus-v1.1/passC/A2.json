@@ -1,0 +1,102 @@
+{
+ "id": "A2",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "average energy usage (in kWh) for 1,000 inferences."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "Table 7. Full performance metrics for the 32 models (24 finetuned, 8 multi-purpose) that we evaluated as part of our study."
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "used the Code Carbon package [47] to measure both the energy consumed and the carbon emitted during inference"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "fine-grained breakdown by hardware component (GPU, CPU and RAM)"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "used the Code Carbon package [47]"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "fine-grained breakdown by hardware component (GPU, CPU and RAM)"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "logs produced by Code Carbon, which not only provides the total energy consumed"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "For each model, we ran 1,000 inferences for each of the 3 datasets from the task it was trained for"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "using the Transformers [55] library."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "using the Transformers [55] library."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "the idle power usage of the other GPUs is also reflected in the numbers that we report"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "We set up the inferences sequentially – i.e., without batching –"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "average energy usage (in kWh) for 1,000 inferences."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "We ran each set of inferences 10 times"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "a node of 8 NVIDIA A100-SXM4-80GB GPUs"
+  }
+ }
+}

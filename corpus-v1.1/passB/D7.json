@@ -1,0 +1,102 @@
+{
+ "id": "D7",
+ "notes": "NVML is named only as a box in the qMeter flowchart (Fig. 1: 'NVML Pipe' / 'GPU Monitor'); the body text says 'GPU power telemetry'. How power becomes energy is not described, so energy_method=not_stated (judgement call vs power_integration). Sampling interval not given. Window coded yes on the 2-minute trace statement. Requests are replayed at a set QPS (mid-range and sweeps to saturation), arrival distribution not named; coded arrival_process. The cluster-level figures in Section 8.3 (Table 4) are derived from profiling data on a synthetic trace; headline figures are measured.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "ciency is evaluated via energy per token (Joule/token) using"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "and TPOT over a 2-minute trace, energy per token from"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power telemetry. Output quality is assessed via accu-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVML"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "GPU power telemetry. Output quality is assessed via accu-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "and TPOT over a 2-minute trace, energy per token from"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "Inference engine. We use TensorRT-LLM v0.19.0 [42] due"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Inference engine. We use TensorRT-LLM v0.19.0 [42] due"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": "tion with CUDA kernels optimized for low-latency inference,"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "ence. We replay a mid-range request stream defined as 50% of"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "ciency is evaluated via energy per token (Joule/token) using"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "with both H100 and A100 to capture performance and energy"
+  }
+ }
+}

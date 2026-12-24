@@ -1,0 +1,102 @@
+{
+ "id": "A10",
+ "notes": "Two headline scenarios: batch (energy per token, J/token; 1,000 queries submitted at once to vLLM) and server (mean GPU power in W under Poisson arrivals at 0.017 and 0.3). metric coded on the energy headline (j_per_token); server results are power only. idle coded on the batch energy headline (idle before/after the batch outside scope); in the server scenario idle is deliberately included in mean power, and idle power per GPU is measured (NVML, before each run) and reported, not subtracted. RAPL is used only in a side validation of GPU share (CPU+DRAM) on one RTX 4090 machine, so if_rapl yes but headline boundary is gpu_only. NVML-vs-meter accuracy is only cited from prior work, no own meter comparison. psutil is used for CPU/memory utilization, not energy. Sampling 10 Hz (1-200 Hz tested).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy consumption of LLMs, with over 5,000 experiments for 50 LLMs across 10 NVIDIA Graphics"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We leverage EnergyMeter [6] to measure the energy"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power draw is sampled with NVML at board level"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "GPU power draw is sampled with NVML at board level"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "CPU and DRAM via RAPL. In batch and high load server"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "fully reproducible without physical power meters. It pro-"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "at 10 Hz during each experiment, reflecting the complete de-"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "at 10 Hz during each experiment, reflecting the complete de-"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "has shown its measurements deviations from external power"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Library (NVML) and integrates it over execution time to"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "execution of the finite workload, i.e., idle periods"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "vLLM inference engine [34] operating in one of two modes:"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "before or after batch execution are outside the scope"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "batch, which uses the synchronous engine to process all"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "throughput [42], making energy per token the appropriate"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "figuration was repeated five independent times following the"
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "class and consumer-grade devices (Table 2), enabling the"
+  }
+ }
+}

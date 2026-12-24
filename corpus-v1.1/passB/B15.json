@@ -1,0 +1,102 @@
+{
+ "id": "B15",
+ "notes": "Paper's contribution is an analytical model (SweetSpot) fitted to the authors' own NVML measurements; energy-efficiency figures are measured, so kind=measured. ext_validation=internal_only because the only comparison is model prediction vs NVML-based measurement (no physical meter). Both J/token (fitted quantity) and tokens/J (reported in figures and text) are used; tokens_per_joule coded as it carries the reported values. Integration interval is named but its start/end is not described. Authors mention a non-negligible timing error of the monitoring framework but no clock.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "an average score of 55.91. In contrast, Falcon-RW 7B exhibits the"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "the average energy efficiency measured across the entire dataset"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power, measured as described in Section 5.1.1 over the mea-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "rics such as nvmlDeviceGetPowerUsage and NVML_CLOCK_GRAPHICS"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "rics during LLM inference, we employ an updated version of Ex-"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "(pynvml [5]). These metrics are sampled at 500 ms intervals, pub-"
+  },
+  "sampling_value_ms": {
+   "code": "500",
+   "quote": "(pynvml [5]). These metrics are sampled at 500 ms intervals, pub-"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "closely matches measured energy trends and correctly identifies"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "sumption 𝐸 tot as the discrete integration of the mean instantaneous"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": "surement interval Δ𝑡, according to the following expression:"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "We conduct our study using TensorRT-LLM,1 a state-of-the-art"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Version 0.21.0, accessed September 15, 2025."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "we focus on the saturation scenario and fix 𝑁 req to 1000. A more"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "ergy efficiency as the number of output tokens generated per unit"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "framework introduces a non-negligible timing error, preventing"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "hosts four NVIDIA H100 Tensor Core GPUs, connected through"
+  }
+ }
+}

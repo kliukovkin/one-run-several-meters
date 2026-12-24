@@ -1,0 +1,102 @@
+{
+ "id": "A11",
+ "notes": "Throughput benchmark; power is secondary (Fig. 16: average power in W and tokens/sec/watt, NVIDIA GPUs only). No joule figure; in scope because throughput per watt is an energy-efficiency figure (= tokens per joule). Average power is defined only as 'total work done to the total time taken'; sampling and window not described, so energy_method not_stated. Engine version stated only for TensorRT-LLM (0.11.0), not for vLLM.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "the performance per watt (measured in tokens/sec/watt) across"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "metrics of only Nvidia GPUs using pynvml [31] and these"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "power consumed only by the accelerators, not host and other"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "metrics of only Nvidia GPUs using pynvml [31] and these"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "power consumed only by the accelerators, not host and other"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "measurements on other hardware are planned for future work."
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "which is calculated as the ratio of total work done to the"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "using vLLM and TRT-LLM frameworks. LLaMA-2-7B on"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "version of 0.11.0 in our experiments. vLLM [27] is an"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "1024, and 2048 and batch sizes of 1, 16, 32, and 64."
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "the performance per watt (measured in tokens/sec/watt) across"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "2-7B and LLaMA-3-8B models on A100, H100 and GH200"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D105",
+ "notes": "Results are given only as carbon (gCO2 per request, % carbon saving); no J or Wh figure of its own appears. Kept in scope because the carbon is computed from the paper's own per-request energy (Eq. 1, CarbonTracker); judgement call. Boundary: device energy (nvidia-smi / CarbonTracker) with PUE; PUE 1.2 is stated explicitly for the Section II figures, and PUE monitoring is part of the described carbon feedback, so facility; the underlying hardware measurement is the GPU, and the PUE used in Section V is not restated. The CarbonTracker adaptation is not described; CPU energy measurement is not mentioned, so if_rapl=no. The GPT-4 evaluator overhead (Fig. 14a) is estimated from 16 GPUs x 250 W x 500 ms, a side figure, not the headline. Window: energy is attributed per request, but how it is split among batched requests is not described. Headline savings combine measured profiles with carbon-intensity traces.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Here, Ereq and Treq represent the energy consumption and ex-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "has been adapted to monitor each inference processing node,"
+  },
+  "boundary": {
+   "code": "facility",
+   "quote": "usage effectiveness (PUE) of 1.2, while in the real world, the"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "PUE and device energy with tools such as nvidia-smi to"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "metrics as outlined in Eq. 2, the CarbonTracker [38] package"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "represent the average energy (in kWh) and processing time"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "inference practices, the server incorporates vLLM [17] for"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "inference practices, the server incorporates vLLM [17] for"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "request patterns from the Alibaba Platform for AI trace [48],"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "with each inference, averaged for comparison against the"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "NVIDIA A100 40GB Tensor Core GPUs and two AMD"
+  }
+ }
+}

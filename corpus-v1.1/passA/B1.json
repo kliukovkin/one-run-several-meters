@@ -1,0 +1,102 @@
+{
+ "id": "B1",
+ "notes": "NVML and RAPL cumulative counters sampled at 10 Hz (100 ms); IPMI/BMC read about every 1.5 s. Headline system energy comes from IPMI, so sampling_value_ms=1500 and energy_method=power_integration (GPU/CPU components use energy counters). idle: 300 s idle is measured and reported and idle draw is treated as part of task cost, coded included_deliberately (measured_not_subtracted is the alternative). repeats: serving averaged over three 300 s windows; agent tasks rerun only for a 10-task subset.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We present a full-system energy"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "use the measured IPMI energy. Computing phase energy directly from"
+  },
+  "boundary": {
+   "code": "node_bmc",
+   "quote": "the server’s baseboard management controller (BMC) or an external"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We read three power interfaces in a common timing loop. NVML"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "provides cumulative per-GPU energy counters, and RAPL [15]"
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "IPMI reads CPU, memory, fan, and full-system power from"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "estimate, and we have no external power meter to validate the BMC"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "the sensors of the server’s BMC about every 1.5 s. We use its CPU"
+  },
+  "sampling_value_ms": {
+   "code": "1500",
+   "quote": "the sensors of the server’s BMC about every 1.5 s. We use its CPU"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "and memory readings to cross-check RAPL. Across the evaluated"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "a cumulative-energy curve, interpolate it linearly between samples,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "agent runner records the wall-clock interval of every model call, tool"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "610.57 with CUDA 13.3, and vLLM 0.30.0 [17]. Qwen3.8-27B [18]"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "610.57 with CUDA 13.3, and vLLM 0.30.0 [17]. Qwen3.8-27B [18]"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "are disabled on this server. It runs Ubuntu 26.04, NVIDIA driver"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "610.57 with CUDA 13.3, and vLLM 0.30.0 [17]. Qwen3.8-27B [18]"
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "and it keeps accruing while the agent waits for tools. The platform is"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "• Continuous serving. We serve ShareGPT [14] prompts at Poisson"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "unless stated as GPU-only. Energy per token (mJ/tok) is the system"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "execution, sandbox setup, and test evaluation on the same host clock"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "RATES , AVERAGED OVER THREE 300 S WINDOWS ."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "The server has two NVIDIA RTX PRO 6000 Blackwell Server"
+  }
+ }
+}

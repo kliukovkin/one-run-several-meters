@@ -1,0 +1,102 @@
+{
+ "id": "D80",
+ "notes": "Embedded FPGA (ZCU102). Power read through the board's System Controller UI (SCUI); paper does not say which rails, sensors, sampling or averaging. boundary=board_rails inferred from SCUI being an on-board monitor. if_other_sw=yes for SCUI. Headline 6.1x 'power efficiency' is tok/s/W, coded tokens_per_joule. Not a GPU: gpu_driver/cuda na, gpu_class edge (SoC FPGA).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "14.3-15.8x speedup and a 6.1x power efficiency improvement"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "system controller user interface (SCUI) to monitor power"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "system controller user interface (SCUI) to monitor power"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "system controller user interface (SCUI) to monitor power"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "other",
+   "quote": "The host code and accelerator are both developed in"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "of one to meet the real-time processing requirements."
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "(tok/s/W)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "Our design is implemented on the Xilinx Zynq ZCU102"
+  }
+ }
+}

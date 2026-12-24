@@ -1,0 +1,102 @@
+{
+ "id": "D18",
+ "notes": "Energy measured as GPU energy via CodeCarbon (NVML); per-bin measured energy is then extrapolated by a binning model to simulated offline workloads and compared with a TDP/FLOPs idealised baseline, so headline (73% saving) is measured-then-modelled; coded mixed. Boundary GPU only (limitations say CPU, memory, disk not counted). gpu_class datacenter per rule (RTX A6000/A6000 Ada/A100). CPU-energy not measured so if_rapl no.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "Using this approximation allows us to estab-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "mated by total GPU power usage. Although GPUs"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Nvidia Management Library (NVML)"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "the CodeCarbon library (Courty et al., 2024). Prior"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "for the inference of 1,024 examples"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "PyTorch with HuggingFace transform-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "largest possible batches that fit in GPU memory."
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "Energy (kWh)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "latency, or power usage of three runs."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "Nvidia RTX A6000"
+  }
+ }
+}

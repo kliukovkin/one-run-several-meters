@@ -1,0 +1,102 @@
+{
+ "id": "B16",
+ "notes": "J per output token is called the primary efficiency metric; J/prompt is also reported. Energy = mean sampled power x wall-clock call duration (coded power_integration). Idle power is measured (20 s) and a delta power is reported, but E_GPU uses gross mean load power, so measured_not_subtracted. engine_version: only a Docker version ('Docker v4.69.0') is given, not an Ollama version. CUDA: only the compute capability (8.9) is given, no CUDA version. time_source borderline: 'wall-clock duration' is used in the energy formula but no specific clock is named or checked, coded no. Regime: prompts are sent one after another in non-streaming mode; single_request is not named as such.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "token (J/token), and throughput (tok/s). Our findings suggest"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "ence engine, GPU power draw was sampled at 2 Hz via"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "accounted for; CPU energy contributions are not measured."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "GPU power draw was queried using nvidia-smi at a"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "accounted for; CPU energy contributions are not measured."
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "nominal rate of 2 Hz (polling interval 0.5 s) running in a ded-"
+  },
+  "sampling_value_ms": {
+   "code": "500",
+   "quote": "the 500 ms polling interval may underestimate instantaneous"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "window, ∆t is the wall-clock duration of the inference call,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "began immediately before the API call and ended upon"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Models were served by Ollama running inside an"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "Ollama (Docker v4.69.0, GPU passthrough)"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "GPU Driver           591.86"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": "GDDR6X VRAM and CUDA Compute Capability 8.9, was"
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "3) Idle baseline: GPU power was sampled for 20 s with the"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "4) Load measurement: The 15-prompt set was executed"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "report J per output token, the primary energy efficiency metric"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "window, ∆t is the wall-clock duration of the inference call,"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "in three independent runs, yielding 15 × 3 = 45 prompt-"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "NVIDIA GeForce RTX 4060 Ti"
+  }
+ }
+}

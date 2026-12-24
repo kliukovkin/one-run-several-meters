@@ -1,0 +1,102 @@
+{
+ "id": "D12",
+ "notes": "The paper never says how power or energy was obtained: no interface, sampling, integration or window. kind=measured rests on experiments run on a real DGX-H100. boundary=not_stated: figures speak of per-GPU power (Fig. 9) and total energy of a model instance, but the energy boundary is not defined; gpu_only is the alternative. All energy values are normalized (no absolute unit); metric coded energy_total from the 'normalized total energy' captions. Load is a streaming workload defined by requests per second, shown at 'medium load': regime=arrival_process, though the arrival distribution is not given.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Figure 5 shows the corresponding energy consumption. It"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "trends [30]. We run our experiments on an NVIDIA DGX-"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": "Fig. 9. Normalized per-GPU power consumption of a LLama2 instance under"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": "shown at a medium load the corresponding configuration can"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "H100 [29] using vLLM [23], a state-of-the-art open-source"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "workload types. We run a streaming workload through the"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "Fig. 10. Normalized total energy consumption of a LLama2 instance under"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "The maximum frequency for NVIDIA H100 is 1980 MHz."
+  }
+ }
+}

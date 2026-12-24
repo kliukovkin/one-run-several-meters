@@ -1,0 +1,42 @@
+[01:31:24] === E1 reader controls smoke: plan v1 sha256 74089c9cb9e4
+[01:31:24] plan: 24 runs, window 10 s, about 0.2 h; 0 already measured
+[01:31:24] tool smi-l1: win nvidia-smi 621.24, NVML 621.24, driver 621.24
+[01:31:24] tool smi-q100: win nvidia-smi 621.24, NVML 621.24, driver 621.24
+[01:31:24] tool smi-once: wsl nvidia-smi 620.73.02, NVML 620.73, driver 621.24
+[01:31:24] tool codecarbon: wsl 3.3.3
+[01:31:24] tool zeus: wsl 0.17.0
+[01:31:24] tool dcgm: NOT AVAILABLE (no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0))
+[01:31:25] SM clocks reset (-rgc) at the start
+[01:31:26] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\readers\meters.py --dir C:\e1\readers\smoke --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[01:31:27] block A1: 14 runs, load full
+[01:31:29] load full is up
+[01:31:59] A/b1/a10 (r0002): counter 288.2 W, DC 306.1 W, counter/DC 0.9415, reads 100, 66 C, 2775 MHz []
+[01:32:17] A/b1/self10 (r0003): counter 307.7 W, DC 310.8 W, counter/DC 0.9902, reads 98, 69 C, 2775 MHz []
+[01:32:36] A/b1/a37 (r0004): counter 225.9 W, DC 312.3 W, counter/DC 0.7232, reads 370, 70 C, 2760 MHz []
+[01:32:56] A/b1/j100 (r0005): counter 144.8 W, DC 311.9 W, counter/DC 0.464, reads 1006, 70 C, 2760 MHz []
+[01:33:14] A/b1/poll-a10 (r0006): counter 308.4 W, DC 312.4 W, counter/DC 0.9874, reads 100, 70 C, 2760 MHz []
+[01:33:33] A/b1/a100 (r0007): counter 182.5 W, DC 312.6 W, counter/DC 0.5837, reads 1000, 70 C, 2760 MHz []
+[01:33:53] A/b1/poll-a100 (r0008): counter 95.2 W, DC 316.1 W, counter/DC 0.3012, reads 998, 70 C, 2790 MHz []
+[01:34:11] A/b1/poll-none (r0009): counter 319.4 W, DC 316.2 W, counter/DC 1.0099, reads 0, 71 C, 2790 MHz []
+[01:34:29] A/b1/a13 (r0010): counter 283.9 W, DC 313.5 W, counter/DC 0.9055, reads 130, 70 C, 2760 MHz []
+[01:34:49] A/b1/p10 (r0011): counter 296.3 W, DC 312.9 W, counter/DC 0.9468, reads 94, 70 C, 2760 MHz []
+[01:35:08] A/b1/none (r0012): counter 315.8 W, DC 313.2 W, counter/DC 1.0084, reads 0, 70 C, 2790 MHz []
+[01:35:28] A/b1/self100 (r0013): counter 132.0 W, DC 316.2 W, counter/DC 0.4174, reads 998, 70 C, 2790 MHz []
+[01:35:46] A/b1/j10 (r0014): counter 293.5 W, DC 316.2 W, counter/DC 0.928, reads 102, 71 C, 2790 MHz []
+[01:36:04] A/b1/a7 (r0015): counter 300.1 W, DC 316.3 W, counter/DC 0.9487, reads 70, 71 C, 2790 MHz []
+[01:36:10] block B1: 7 runs, load full
+[01:36:13] load full is up
+[01:36:43] B/b1/smi-q100 (r0017): counter 315.7 W, DC 312.9 W, counter/DC 1.0089, reads None, 71 C, 2760 MHz []
+[01:37:03] B/b1/codecarbon (r0018): counter 316.2 W, DC 313.7 W, counter/DC 1.0082, reads None, 71 C, 2760 MHz []
+[01:37:24] B/b1/smi-l1 (r0019): counter 316.3 W, DC 313.7 W, counter/DC 1.0081, reads None, 71 C, 2760 MHz []
+[01:37:42] B/b1/none (r0020): counter 316.3 W, DC 313.6 W, counter/DC 1.0085, reads 0, 71 C, 2760 MHz []
+[01:37:44] B/b1/dcgm: skipped, no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)
+[01:38:04] B/b1/zeus (r0021): counter 316.2 W, DC 313.7 W, counter/DC 1.0077, reads None, 71 C, 2760 MHz []
+[01:38:24] B/b1/smi-once (r0022): counter 316.4 W, DC 313.6 W, counter/DC 1.0089, reads None, 71 C, 2760 MHz []
+[01:38:29] block C1: 3 runs, load half
+[01:38:31] load half is up
+[01:39:02] C/b1/a100 (r0024): counter 88.6 W, DC 188.2 W, counter/DC 0.4711, reads 1001, 54 C, 2805 MHz []
+[01:39:20] C/b1/a10 (r0025): counter 181.4 W, DC 184.2 W, counter/DC 0.9851, reads 100, 63 C, 2805 MHz []
+[01:39:38] C/b1/none (r0026): counter 191.7 W, DC 185.9 W, counter/DC 1.0314, reads 0, 54 C, 2805 MHz []
+[01:39:43] COMPLETE: 24 runs
+[01:39:45] SM clocks reset (-rgc) at the end

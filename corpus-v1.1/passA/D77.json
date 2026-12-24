@@ -1,0 +1,30 @@
+{
+ "id": "D77",
+ "notes": "MCBP accelerator paper. Its own accelerator energy is modeled (Synopsys DC, CACTI, cycle simulator); the A100 GPU baseline is measured with nvidia-smi (idle-subtracted dynamic power). The headline 31.1x energy efficiency vs A100 combines both, so kind=mixed and the measurement fields (boundary, sampling, energy_method, window, idle, repeats) describe the GPU baseline. Treating the measured GPU as only a comparator would give kind=modeled, boundary=modeled. The paper does not say how GPU power is turned into energy. cudaEvent is named for execution time only, not for energy integration, so time_source=no. gpu_class refers to the measured A100.",
+ "fields": {
+  "in_scope": {"code": "yes", "quote": "9.43× speed up and 31.1× higher energy efficiency than"},
+  "read_depth": {"code": "full", "quote": ""},
+  "kind": {"code": "mixed", "quote": "Synopsys DC on TSMC 28nm CMOS technology to estimate"},
+  "boundary": {"code": "gpu_only", "quote": "nvidia-smi; dynamic power is computed as the difference between"},
+  "if_nvml": {"code": "yes", "quote": "nvidia-smi; dynamic power is computed as the difference between"},
+  "if_rapl": {"code": "no", "quote": ""},
+  "if_bmc": {"code": "no", "quote": ""},
+  "if_ext_meter": {"code": "no", "quote": ""},
+  "if_other_sw": {"code": "no", "quote": ""},
+  "sampling": {"code": "not_stated", "quote": ""},
+  "sampling_value_ms": {"code": "null", "quote": ""},
+  "ext_validation": {"code": "no", "quote": ""},
+  "energy_method": {"code": "not_stated", "quote": "nvprof to exclude non-computational phases. Power is measured via"},
+  "window_stated": {"code": "yes", "quote": "nvprof to exclude non-computational phases. Power is measured via"},
+  "engine": {"code": "trtllm", "quote": "SOTA TensorRT-LLM [66]. To exclude the software overhead, we"},
+  "engine_version": {"code": "not_stated", "quote": ""},
+  "gpu_driver": {"code": "not_stated", "quote": ""},
+  "cuda": {"code": "not_stated", "quote": ""},
+  "idle": {"code": "subtracted", "quote": "nvidia-smi; dynamic power is computed as the difference between"},
+  "regime": {"code": "fixed_batch", "quote": "with A100 GPU on all benchmarks with batch sizes of 8 and 128."},
+  "metric": {"code": "other", "quote": "The MCBP accelerator achieves an average energy efficiency of"},
+  "time_source": {"code": "no", "quote": "measure execution time with cudaEvent, isolating GPU execution"},
+  "repeats": {"code": "yes", "quote": "active and idle states. Each experiment is run 2k times, discarding"},
+  "gpu_class": {"code": "datacenter", "quote": "GPU comparison We run benchmarks on Nvidia A100 with"}
+ }
+}

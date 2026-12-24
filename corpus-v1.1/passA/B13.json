@@ -1,0 +1,30 @@
+{
+ "id": "B13",
+ "notes": "Dataset paper covering fine-tuning (nvidia-smi, out of inference scope) and vLLM inference (DCGM); coded from the inference part. energy_method: inference default table says hardware energy counter; Sec 4.1 also defines E as the integral of P(t), and fine-tuning uses polled power. ext_validation=internal_only only because the fitted scaling law is compared with DCGM measurements (model vs counter); no physical meter. SGLang is used only in a separate prefill-decode calibration reporting total GPU power, so engine=vllm (concurrency sweep uses vLLM 0.21.0, rest 0.28.0). Idle power P0 is measured and subtracted only inside the scaling-law fit, not from reported energy per token. repeats=no: no cell is repeated by design, though the closed-loop default has up to three runs per model and GPU. Kind=measured; the scaling-law predictions are secondary.",
+ "fields": {
+  "in_scope": {"code": "yes", "quote": "Energy per token falls about 45-fold, from 3.9 to"},
+  "read_depth": {"code": "full", "quote": ""},
+  "kind": {"code": "measured", "quote": "each with 100 ms per-GPU telemetry, the full run configuration,"},
+  "boundary": {"code": "gpu_only", "quote": "time-resolved, per-GPU power traces for LLM fine-tuning and inference, sampled"},
+  "if_nvml": {"code": "yes", "quote": "For serving runs, the logger queries DCGM every 100 ms for power (field"},
+  "if_rapl": {"code": "no", "quote": ""},
+  "if_bmc": {"code": "no", "quote": "and add multi-node training, server- and facility-level measurements"},
+  "if_ext_meter": {"code": "no", "quote": ""},
+  "if_other_sw": {"code": "no", "quote": ""},
+  "sampling": {"code": "stated", "quote": "For serving runs, the logger queries DCGM every 100 ms for power (field"},
+  "sampling_value_ms": {"code": "100", "quote": "Nominal 100-ms DCGM polling; device"},
+  "ext_validation": {"code": "internal_only", "quote": "Predicted versus measured mean node power per run."},
+  "energy_method": {"code": "counter_diff", "quote": "Energy                  hardware energy counter"},
+  "window_stated": {"code": "yes", "quote": "Measurement window      600 s (closed loop)"},
+  "engine": {"code": "vllm", "quote": "Inference traces are collected with vLLM (Kwon et al., 2023) on A100, H100, and H200 GPUs,"},
+  "engine_version": {"code": "stated", "quote": "Engine                 vLLM 0.28.0"},
+  "gpu_driver": {"code": "not_stated", "quote": ""},
+  "cuda": {"code": "not_stated", "quote": ""},
+  "idle": {"code": "measured_not_subtracted", "quote": "P0,H is measured, not fitted: it is the median power between “server ready” and the first request"},
+  "regime": {"code": "arrival_process", "quote": "among closed-loop (a fixed number of requests in flight), Poisson, or replayed BurstGPT traffic."},
+  "metric": {"code": "j_per_token", "quote": "energy per token etok = E/Ntok"},
+  "time_source": {"code": "no", "quote": "recorded timestamps, device power, SM"},
+  "repeats": {"code": "no", "quote": "Repeats and quality flags. No cell is repeated by design"},
+  "gpu_class": {"code": "datacenter", "quote": "We selected NVIDIA L40S, A100, H100, and H200 to cover a broad range"}
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "B6",
+ "notes": "Primary interface is the NVML cumulative energy counter differenced at window boundaries; a 50 ms power polling exists only as a smoothed diagnostic, so sampling=counter_diff and value null. ext_validation internal_only: resident floor power from NVML power samples cross-checked with the NVML energy counter; no physical meter. Idle: resident floor (model loaded, no kernels) measured and used for attribution, not subtracted from the headline request energy. Regime: synthetic fixed-shape batches B=1..16; the reasoning section uses B=1. torch.profiler is active during profiled runs, counter energy taken over the last five of ten. Both J/token and request energy are headline; coded j_per_token, j_per_request is the alternative. An affine energy model is fitted to the measurements, kind stays measured.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "NVML energy measurements on H100 and H200 GPUs, we"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "is the measured energy of the complete batched"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU energy and its associated circuitry during the measured"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "the GPU cumulative NVML energy counter [23], which gives"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "cumulative energy-counter difference is used as the primary"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "a cross-check and use the energy-counter-derived power as the"
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "cumulative energy-counter difference is used as the primary"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "energy of the complete inference window. Floor and per-kernel"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "formers 4.57.3. Unless stated otherwise, runs use BFloat16"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "formers 4.57.3. Unless stated otherwise, runs use BFloat16"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "2.9.0+cu128, cuda12.6/toolkit module, and Trans-"
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "First, we measure resident floor power from loading the model"
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "{10, 128, 512} for two H200 operating points: low load (B=1,"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "energy from 7.46 to 0.72 J/token while total batched inference-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "By default, we use W = 10 warmup runs and R = 10"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "H100 and H200 GPUs across dense and mixture-of-experts"
+  }
+ }
+}

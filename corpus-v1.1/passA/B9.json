@@ -1,0 +1,102 @@
+{
+ "id": "B9",
+ "notes": "Headline energy values are NVML-measured J/token; a fitted 'Token-Energy Law' predicts held-out measured condition means (coded measured, not mixed: the model is calibrated and validated on own measurements). sampling: only a maximum gap between samples is given (50 ms), coded as stated/50. ext_validation internal_only: on GH200 integrated module-scope NVML power is checked against the cumulative energy counter; no physical meter. idle: explicit gross, no subtraction, no idle measurement. engine_version 'NVIDIA vLLM 25.09' is given for GH200; GB300 runtime version not given. time_source: 'synchronized' boundaries but no clock named.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "The primary outcome is gross GPU-board energy per useful decode output. We integrate scope-0"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "instantaneous NVML power over synchronized decode boundaries, using the same interval for"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "We report gross GPU-board energy without subtracting an idle baseline. The measurement covers"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "instantaneous NVML power over synchronized decode boundaries, using the same interval for"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "runtime policy, excluding host-CPU energy."
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": "the participating GPU boards, not the entire server or facility."
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "duration and useful-output count. Samples must bracket both endpoints, with no gap above 50 ms."
+  },
+  "sampling_value_ms": {
+   "code": "50",
+   "quote": "duration and useful-output count. Samples must bracket both endpoints, with no gap above 50 ms."
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "On GH200, integrated scope-1 module power must also agree with the scope-matched cumulative"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "instantaneous NVML power over synchronized decode boundaries, using the same interval for"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "starts after an unmetered bootstrap makes the requests decode-ready and ends after the last counted"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "with 144-GB HBM3e per device, running ARM64 NVIDIA vLLM 25.09 with a fixed 700-W power"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "with 144-GB HBM3e per device, running ARM64 NVIDIA vLLM 25.09 with a fixed 700-W power"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": "We report gross GPU-board energy without subtracting an idle baseline."
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "generates 1,024 metered outputs per request on GH200 and 2,048 on GB300, with all requests"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "is GPU-board energy in joules per useful output token."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "cell is evaluated in five separate runs."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "using three dense language models on NVIDIA GH200 and"
+  }
+ }
+}

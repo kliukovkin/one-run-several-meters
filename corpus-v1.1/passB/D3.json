@@ -1,0 +1,102 @@
+{
+ "id": "D3",
+ "notes": "Energy (kWh) and CO2 (g) measured with Carbontracker only for the locally hosted Llama4-Scout (vLLM, 8x H200); API models are reported in USD. Paper does not say which components Carbontracker covers, so boundary not_stated and if_rapl no. Headline is CO2 reduction (~35%), shown as CO2 (gm) per method/task, so metric=other. Client-side batcher (batch size 300, timeout 2 s) groups requests; serving-side load regime not described, coded not_stated. 10 runs for main experiments.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "reduces cost by ≃ 25% and CO2 by ≃ 35%."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "in grams) measured using Carbontracker (Anthony"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "in grams) measured using Carbontracker (Anthony"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "We measure these quantities using Carbontracker (Anthony et al., 2020)."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "sumption (in kWh) and the estimated CO2 emissions (in grams) to run a reasoning strategy for a"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "the Anthropic API. For our local experiments, our models were deployed using the vLLM (Kwon et al.,"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "other",
+   "quote": "CO2 (gm)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "each experiment 10 times and report both mean and"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "machine with 8 H200 GPUs, an AMD EPYC 9555"
+  }
+ }
+}

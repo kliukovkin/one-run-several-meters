@@ -1,0 +1,102 @@
+{
+ "id": "C6",
+ "notes": "Android: current and voltage from android.os.BatteryManager polled every 50 ms (the OS value itself updates only every 250 ms) and used to calculate energy; coded device_battery. iOS: Xcode energy gauge, relative power without units, so the 2 iPhones contribute only relative energy to the 23% headline. energy_method coded power_integration from 'current and voltage ... to calculate energy'; the exact formula is not given. window_stated=no: energy is reported per token and discussed as decode energy, but Section 5.3 also speaks of total energy including prefill, and the span measured in the evaluation is not defined explicitly. Tests run unplugged, phones cooled below 40 C; no idle/baseline treatment mentioned. LLM decoding runs on the phone CPU; gpu_class edge as phone. Battery uAh/token is reported as a second metric.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "to original MNN, MNN-AECS cuts down energy use by 23%"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "energy evaluation testbed to measure energy and speed of"
+  },
+  "boundary": {
+   "code": "device_battery",
+   "quote": "able from Java via android.os.BatteryManager. The OS inter-"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "energy data probed from OS interfaces and passed to MNN-"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "ing more precise, we probe BatteryManager every 50 ms so"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "ing more precise, we probe BatteryManager every 50 ms so"
+  },
+  "sampling_value_ms": {
+   "code": "50",
+   "quote": "ing more precise, we probe BatteryManager every 50 ms so"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "voltage in a separate profiling thread to calculate energy,"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "5 state-of-the-art on-device LLM engines across 5 popular"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "1 user and thus processes 1 query at a time (i.e., batch size ="
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Metrics. 4 major metrics are compared: energy (mJ/token),"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "mobile devices, 5 different Android phones and 2 iOS phones"
+  }
+ }
+}

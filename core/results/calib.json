@@ -1,0 +1,51 @@
+{
+ "models": {
+  "qwen3-1.7b-bf16": {
+   "kv_gib": 10.54,
+   "kv_tokens": 89600,
+   "c_max": 64,
+   "load_s": 23.4
+  },
+  "qwen3-4b-bf16": {
+   "kv_gib": 5.61,
+   "kv_tokens": 35840,
+   "c_max": 28,
+   "load_s": 46.7,
+   "note": "first fit test (launch of 14:04 PT, calib-try1, before the flag fix). The second launch (14:09, calib) got 6.21 GiB, 37376 tokens = 29 requests with 256 tokens to spare; the KV cache moved by 1536 tokens between two launches, so the first and smaller fit is the frozen one"
+  },
+  "qwen3-8b-fp8": {
+   "kv_gib": 3.87,
+   "kv_tokens": 23552,
+   "c_max": 18,
+   "load_s": 55.7
+  },
+  "qwen3-8b-awq": {
+   "kv_gib": 7.01,
+   "kv_tokens": 46592,
+   "c_max": 36,
+   "load_s": 135.3
+  },
+  "llama-3.1-8b-fp8": {
+   "kv_gib": 4.41,
+   "kv_tokens": 30720,
+   "c_max": 24,
+   "load_s": 52.7
+  }
+ },
+ "saturation": {
+  "qwen3-1.7b-bf16": {
+   "req_per_s": 24.095513897887795,
+   "tok_per_s": 6168.451557859275,
+   "conc": 64,
+   "t": 1797977304.132553,
+   "run": "calib"
+  },
+  "qwen3-8b-fp8": {
+   "req_per_s": 5.005778317066372,
+   "tok_per_s": 1281.4792491689911,
+   "conc": 18,
+   "t": 1797977651.6919217,
+   "run": "calib"
+  }
+ }
+}

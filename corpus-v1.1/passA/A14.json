@@ -1,0 +1,102 @@
+{
+ "id": "A14",
+ "notes": "MELODI framework: CPU (Scaphandre/RAPL, process level) + GPU (nvidia-smi) power integrated per inference request. Headline figures are kWh per token and per response (coded j_per_token). One machine (Laptop 1) is CPU-only; GPUs are RTX A5000, RTX A2000, Quadro RTX 4000 (workstation/professional, coded datacenter per v1.2). idle: no subtraction and no idle measurement reported; window is trimmed to inference plus a 0.2 s post buffer to limit baseline inclusion, coded excluded_by_window (not_stated is a defensible alternative). sampling: 10 Hz is given in Table 8 as MELODI's default sampling frequency. repeats: the count (100 iterations of one prompt) applies to the RQ5 variability experiment only; main dataset appears to run each prompt once. ext_validation: compared only against other software tools (PyJoules, CodeCarbon, EnergyMeter). Authors write conversion divisor as 3.6 x 10^12 from microwatts.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We apply MELODI to profile inference-time en-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "For each inference request, MELODI"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "nvidia-smi for real-time tracking of both CPU and GPU"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVIDIA-SMI (via NVML)"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "RAPL (via Scaphandre)"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "specialized power usage monitoring tools (Scaphandre [34]"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Default sampling freq.           10 Hz"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "of 10 Hz compared to the lower frequency of CodeCarbon"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "four tools: MELODI, PyJoules [52], CodeCarbon [25], and"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "by integrating the power consumption over the duration t,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "for all experiments, balancing measurement accuracy and"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Ollama for our experiments due to its easy setup, compat-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "sumption outside the inference window. Smaller buffers"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "for each prompt, aggregating data on the prompt,"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "consume roughly two orders of magnitude more energy per token"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "erations of a prompt"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "NVIDIA RTX A5000"
+  }
+ }
+}

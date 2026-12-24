@@ -1,0 +1,102 @@
+{
+ "id": "B19",
+ "notes": "sampling: the cumulative NVML energy counter is read at 10 Hz and energy is the difference of two readings; coded stated/100 ms because a rate is given (counter_diff would also be defensible; the paper notes the counter updates slower than a draft or verify phase). engine_version is a lower bound only ('0.5.12 or newer', one build per model). Text mentions both H100 SXM5 and H200. idle/baseline power is not discussed ('baseline' means the non-speculative run). The paper's main results are relative savings and J per output token of decode.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "a paired energy measurement of speculative decoding as production engines"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We measure speculative decoding under production serving conditions (SGLang, CUDA graphs enabled) on H100 and H200 GPUs"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "The counter covers the GPU board only, not"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "comes from the cumulative energy counter built into the GPU (nvmlDeviceGetTotalEnergyConsumption), read at"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "(nvmlDeviceGetTotalEnergyConsumption), read at"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "10 Hz; the energy of a generation is the difference between two readings."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "the energy of a generation is the difference between two readings."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "every energy number is a total over a whole generation"
+  },
+  "engine": {
+   "code": "sglang",
+   "quote": "(SGLang, CUDA graphs enabled) on H100 and H200 GPUs"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "uses one SGLang build (0.5.12 or newer) under CUDA 13.2."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "SGLang build (0.5.12 or newer) under CUDA 13.2."
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "a batch of 𝐵 is 𝐵 requests submitted together and decoded"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy per output token of the non-speculative baseline and of the scheme with the largest saving"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "each cell runs at least 3 seeds"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "on H100 and H200 GPUs"
+  }
+ }
+}

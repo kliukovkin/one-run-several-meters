@@ -1,0 +1,98 @@
+{
+ "cells": [
+  {
+   "key": "p1/unlocked",
+   "pair": 1,
+   "clock": "unlocked"
+  },
+  {
+   "key": "p1/2475",
+   "pair": 1,
+   "clock": "2475"
+  },
+  {
+   "key": "p2/2475",
+   "pair": 2,
+   "clock": "2475"
+  },
+  {
+   "key": "p2/unlocked",
+   "pair": 2,
+   "clock": "unlocked"
+  },
+  {
+   "key": "p3/unlocked",
+   "pair": 3,
+   "clock": "unlocked"
+  },
+  {
+   "key": "p3/2475",
+   "pair": 3,
+   "clock": "2475"
+  },
+  {
+   "key": "p4/unlocked",
+   "pair": 4,
+   "clock": "unlocked"
+  },
+  {
+   "key": "p4/2475",
+   "pair": 4,
+   "clock": "2475"
+  },
+  {
+   "key": "p5/unlocked",
+   "pair": 5,
+   "clock": "unlocked"
+  },
+  {
+   "key": "p5/2475",
+   "pair": 5,
+   "clock": "2475"
+  }
+ ],
+ "workload": {
+  "conc": 64,
+  "output": 512,
+  "warm_s": 15,
+  "window_s": 60,
+  "settle_s": 8
+ },
+ "model": {
+  "id": "qwen3-1.7b-bf16",
+  "repo": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "precision": "BF16",
+  "role": "continuity with paper 1; reference cell"
+ },
+ "mhz": 2475,
+ "grid_seed": 20261222,
+ "t": 1798030609.1088207,
+ "env": {
+  "smi": "name, driver_version, vbios_version, pstate, power.limit [W], power.default_limit [W], power.min_limit [W], power.max_limit [W], pcie.link.gen.current, pcie.link.width.current, persistence_mode\nNVIDIA GeForce RTX 5080, 621.24, 98.03.6c.00.24, P8, 360.00 W, 360.00 W, 250.00 W, 360.00 W, 4, 16, Enabled",
+  "uname": "Linux Ultron 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
+  "vllm": "0.34.0",
+  "torch": "2.14.0+cu130",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "workloads": {
+   "chat": [
+    8,
+    256,
+    128
+   ],
+   "long": [
+    4,
+    8000,
+    128
+   ],
+   "batch": [
+    64,
+    256,
+    512
+   ]
+  },
+  "warm_s": 15,
+  "window_s": 60
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D15",
+ "notes": "Energy = mean NVML power x inference duration timed with the Python time module, so the clock enters the energy figure: time_source=yes under v1.2 (no clock check is described). Headline kJ totals are for the 150-query set, with per-query energy recorded underneath: metric=energy_total. Internal inconsistency: 84.2 kJ to 22.0 kJ is a 73.9% reduction, not the stated 67.5%; 13.8 s to 3.5 s is about 75%, not 68%. The keep_alive: 0 policy unloads models to cut idle power, but whether idle or model-load energy is counted is not stated. regime=single_request is read from per-query execution and the statement that high concurrency was not examined. CUDA 11.8 stated, driver not.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "model switching approach can reduce energy consumption by up to 67.5% compared to always using"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "with CUDA acceleration where available. Energy consumption was measured using NVIDIA"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "(watts) and inference duration (seconds). CPU-side energy was not independently instrumented;"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Management Library (NVML) GPU power telemetry combined with software-level timing via the"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "(watts) and inference duration (seconds). CPU-side energy was not independently instrumented;"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Python time module, recording per-query energy in Joules as the product of mean GPU power draw"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Python time module, recording per-query energy in Joules as the product of mean GPU power draw"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "memory model. Model inference was executed through Ollama with Python 3.10, leveraging PyTorch"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "with CUDA 11.8 support. GPU memory was shared with system RAM under the Windows unified"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "deployment and did not examine effects of high concurrency or distributed architecture. Quality"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "inference energy requirements. The baseline system consumed a mean of 84.2 kJ for the standard 150-"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "Management Library (NVML) GPU power telemetry combined with software-level timing via the"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "evenly across simple, medium, and complex categories. Each query was executed three times to"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "3.2 GHz), 32 GB DDR4 RAM, and an NVIDIA GeForce GTX 1650 Ti GPU (4 GB GDDR6 VRAM)"
+  }
+ }
+}

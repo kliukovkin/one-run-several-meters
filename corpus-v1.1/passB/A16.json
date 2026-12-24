@@ -1,0 +1,102 @@
+{
+ "id": "A16",
+ "notes": "Journalism: article plus linked methodology note. Text-model headline: GPU energy per response for Llama 3.1 8B/405B measured by the ML.Energy team on H100 (method not described in the source), then doubled as a modeled total (Microsoft 2024 paper, 'about half'). Both figures are given side by side, so kind mixed; widest headline boundary is the doubled modeled total, so boundary modeled. Video figures (not LLM) by CodeCarbon, hence if_nvml yes by the CodeCarbon rule; nothing about the interface for text models. No window, regime, versions, idle, repeats. Note: pass A's hand-back message named three of its codes (A16 boundary and if_rapl, B12 idle) before this file was written; these codes were settled from the text before that message arrived.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "the model required about 57 joules per response, or an estimated 114 joules when accounting for cooling, other computations, and other demands."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "So we took the team’s GPU energy estimate and doubled it to get a sense of total energy demands."
+  },
+  "boundary": {
+   "code": "modeled",
+   "quote": "So we took the team’s GPU energy estimate and doubled it to get a sense of total energy demands."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We asked Luccioni to use her tool, called Code Carbon"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "Once we collected figures for different models’ GPU energy use from their team"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "The ML.Energy team uses a batch of 500 prompts from a larger dataset to test models."
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "the model required about 57 joules per response"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "the GPU is a popular Nvidia chip called the H100."
+  }
+ }
+}

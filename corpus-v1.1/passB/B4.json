@@ -1,0 +1,102 @@
+{
+ "id": "B4",
+ "notes": "Headline = primary accelerator energy per benchmark attempt (one pass over a benchmark, suite geometric mean, Wh), coded energy_total; J/token and Wh per correct answer are secondary. if_nvml: NVML/nvidia-smi is not named; coded yes from 'driver's onboard sensor' and the nvidia-smi field name 'power.draw'. GB10 uses hwmon cumulative energy counters (counter_diff there); the other five platforms integrate power samples, so energy_method = power_integration. Package/module energy on GB10/GH200 is reported as a wider boundary, not as validation. vLLM is 'pinned' but no version number given. Repeats: k = 1 for five benchmarks, 2 for GPQA, 4 for AIME. A batch-size-1 side experiment exists (App. C.1); headline is saturated. RTX A6000 / RTX PRO 6000 count as datacenter under v1.2, plus GeForce and GB10, hence mixed.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We directly measured the inference energy of 136 serving configurations of open-weight LLMs"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We directly measured the inference energy of 136 serving configurations of open-weight LLMs"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "Energy measurement We use accelerator-level energy as our primary measurement boundary."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Hopper GPU + HBM3 (power.draw)"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "GPU rail (hwmon gpu counter)"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "On discrete GPUs, board power is sampled from NVIDIA’s onboard sensors and integrated over"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "On discrete GPUs, board power is sampled from NVIDIA’s onboard sensors and integrated over"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "startup and CPU-side scoring. The first 10% and final 15% of the active interval are removed to"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "Deployment We serve all models with a pinned version of vLLM (Kwon et al., 2023) under sat-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "Deployment We serve all models with a pinned version of vLLM (Kwon et al., 2023) under sat-"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "Driver          580.126       580.65      580.65         580.95         595.84       580.65"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "CUDA            13.0          13.0        13.0           13.0           13.2         13.0"
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "exclude ramp-up and drain-out, leaving the saturated steady-state region."
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "ported in Appendix A.3. All main experiments use saturated continuous batching, the energy values"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "GPU energy per attempt; y: mean suite score. Marker encoding follows the legend; steps"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "AIME 25/26 (Zhang & Team, 2026)        competition math         60   4   32K   exact match"
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "forms ranging from a consumer GPU to an eight-GPU server. We find large differ-"
+  }
+ }
+}

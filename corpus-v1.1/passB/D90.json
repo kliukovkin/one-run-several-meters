@@ -1,0 +1,102 @@
+{
+ "id": "D90",
+ "notes": "Headline energy metric = tokens/s/W per card. NorthPole power stated as measured per card (method/interface not described); GPU power values in Table I equal rated figures (72/350/400/700 W) and the paper says no instrumentation was available, same power used for all batch sizes -> GPU side modeled (rated power). Hence kind mixed. Engine: vLLM 0.5.4 for GPUs plus NorthPole's own runtime library -> multiple.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "672 W for 16 NorthPole cards in a compact 2U form factor."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "For the NorthPole 16-card appliance, power was measured per card, while total system throughput was divided by 16 cards."
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": "power was measured per card"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": "Because there is no instrumentation available to measure the actual power for different batch sizes,"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "GPTQ quantized models and tested using vLLM (version"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "0.5.4) Marlin kernels for benchmarking against NorthPole."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "batch size of N = 28, divided into M = 14 equal micro-"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "(tokens / second / W) while providing better latency."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "to a suite of GPUs (A100 / L4 / L40S / H100, respectively, in"
+  }
+ }
+}

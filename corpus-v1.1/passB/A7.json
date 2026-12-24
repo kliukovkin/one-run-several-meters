@@ -1,0 +1,102 @@
+{
+ "id": "A7",
+ "notes": "Project documentation page (FAQ + Documentation), not a paper; per-model numbers live on the leaderboard, not on this page. Headline: GPU energy in Wh per 1,000 queries on H100, CodeCarbon (nvidia-smi); CPU and RAM energy also measured but not used for the score (if_rapl yes by the CodeCarbon rule; RAPL not named). Phases preprocess/prefill/decode measured separately and summed. Batch size 1. Ten runs averaged. Runtime: Transformers library (default pytorch backend of ai_energy_benchmarks). Class A reference hardware RTX 4090 is a size class; experiments run on H100, so gpu_class datacenter.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "The primary metric for evaluation is GPU energy consumption, measured in watt-hours per 1,000 queries."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We utilize the AI Energy Benchmarks from Neuralwatt to launch the benchmark and CodeCarbon to track energy consumption."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "only GPU energy consumption is used for scoring and benchmarking."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "CodeCarbon leverages the NVIDIA System Management Interface (nvidia-smi), a command-line utility, to measure GPU energy consumption."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "While the system’s total energy usage—including CPU and RAM—is measured for transparency"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "CodeCarbon to track energy consumption"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Each phase (preprocess, prefill, and decode) is evaluated separately and summed for the final total value."
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "By default, the Transformers library operaties in FP32. We, therefore used FP32 for all tasks, with the exception of Text Generation."
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "we have standardized the batch size to 1 for all models tested."
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "measured in watt-hours per 1,000 queries"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "each model is evaluated on the task-specific dataset ten times."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "Experiments are conducted on a cluster equipped with NVIDIA H100 GPUs (with 80GB memory)."
+  }
+ }
+}

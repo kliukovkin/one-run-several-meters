@@ -1,0 +1,102 @@
+{
+ "id": "A13",
+ "notes": "Energy is DCGM aggregate GPU energy of the rank-0 node multiplied by the number of nodes (not measured on every node); how DCGM's aggregate is obtained is not described, hence energy_method = tool_default (counter_diff would be an inference). The 100 ms interval is stated for nvidia-smi usage logging, not for the DCGM energy figure. Three metrics are reported side by side: energy per second (Watts), per output token (3-4 J) and per response; j_per_token taken as headline. Engine is Meta's reference PyTorch + FairScale implementation. Error bars shown but no repetition count.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "for a output token, which is approximately the same amount"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "aggregate GPU energy in Joules for the rank-0 node. For a"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU energy spent from a single experiment/job (across all"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "NVIDIA DCGM [24] utilities to study GPU utilization, energy,"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "utility is used to capture GPU usage over time at 100ms"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "utility is used to capture GPU usage over time at 100ms"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "aggregate GPU energy in Joules for the rank-0 node. For a"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "seconds. A single experiment/job denotes a single run through"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "GitHub [19]. This implementation of the model uses Pytorch"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "all 4,096 prompts under a specified batch size. Energy per"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "token and energy per response are similarly defined as total"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "quantities and lines indicate error bars. Energy is averaged"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "on two generations of popular GPUs (NVIDIA V100 & A100)"
+  }
+ }
+}

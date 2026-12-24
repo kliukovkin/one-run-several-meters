@@ -1,0 +1,102 @@
+{
+ "id": "D108",
+ "notes": "IEEE Access 2024 full text. EnergyMeter (own tool) combines pyRAPL (CPU, DRAM), pyNVML power sampling (GPU, default 500 ms, mean power x duration) and eBPF+spec-sheet model for storage. Idle: tool default drops 0%-utilization GPU samples and shortens the window; the paper does not say explicitly the experiments kept the default, coded excluded_by_window on that basis. Regime: batch size 1 for model-size/architecture experiments plus batch sweep 1-100 and a QA app at batch 1, hence multiple. CPU energy is counter_diff, GPU (dominant) is power integration.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "we present an approach to profile the energy consumption of LLMs during inference"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We use pyNVML [24] to access nvidia-smi and sample the"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "capable of distinguishing the consumption of CPU,"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We use pyNVML [24] to access nvidia-smi and sample the"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "We leverage pyRAPL to estimate the total energy used by the"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "we leverage eBPF through custom bpftrace probes that"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "The sampling interval is set by default to 500ms and it"
+  },
+  "sampling_value_ms": {
+   "code": "500",
+   "quote": "The sampling interval is set by default to 500ms and it"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "the GPU is calculated as the mean power draw (µPGPU )"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "The energy measurement starts when"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "using HuggingFace Transform-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "when idle is ignored; to do this, we remove the power draw"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "as the batch size increases from 1 to 100 for models"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "energy and latency (execution time) required per token by"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "process 10 times for each model using the same input text and"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "a single NVIDIA GeForce RTX 4090 (24GB RAM) and 1TB"
+  }
+ }
+}

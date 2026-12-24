@@ -1,0 +1,193 @@
+{
+ "night": 1,
+ "grid": {
+  "version": 1,
+  "note": "E1 core grid, protocol v1 section 5. Frozen with the commit that adds it; a change is a new version and is said in roadmap-updates.md.",
+  "seed": 20261222,
+  "input_tokens": 256,
+  "outputs": [
+   128,
+   1024
+  ],
+  "concurrency": [
+   1,
+   16,
+   "max"
+  ],
+  "max_concurrency": 64,
+  "open_loop": {
+   "models": [
+    "qwen3-1.7b-bf16",
+    "qwen3-8b-fp8"
+   ],
+   "fractions": [
+    0.1,
+    0.3,
+    0.7
+   ],
+   "output": 256,
+   "sat_window_s": 60,
+   "max_in_flight": 256
+  },
+  "reference": {
+   "model": "qwen3-1.7b-bf16",
+   "conc": 16,
+   "output": 128
+  },
+  "window_s": 180,
+  "warm_s": 45,
+  "settle_s": 8,
+  "idle_s": 300,
+  "drain_s": 150,
+  "cooldown_s": 20,
+  "engine": {
+   "max_model_len": 2048,
+   "gpu_memory_utilization": 0.88,
+   "port": 8021,
+   "load_timeout_s": 900
+  },
+  "fit": {
+   "kv_min_gib": 2.0,
+   "tokens_per_request": 1280
+  },
+  "safety": {
+   "wire_ma": 9500,
+   "pmd_gap_s": 5,
+   "gpu_temp_c": 87,
+   "disk_free_gb": 5
+  },
+  "models": [
+   {
+    "id": "qwen3-1.7b-bf16",
+    "repo": "Qwen/Qwen3-1.7B",
+    "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "precision": "BF16",
+    "role": "continuity with paper 1; reference cell"
+   },
+   {
+    "id": "qwen3-4b-bf16",
+    "repo": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "precision": "BF16",
+    "role": "mid size"
+   },
+   {
+    "id": "qwen3-8b-fp8",
+    "repo": "Qwen/Qwen3-8B-FP8",
+    "revision": "220b46e3b2180893580a4454f21f22d3ebb187d3",
+    "precision": "FP8",
+    "role": "quantization pair"
+   },
+   {
+    "id": "qwen3-8b-awq",
+    "repo": "Qwen/Qwen3-8B-AWQ",
+    "revision": "4da05a8edb55c6046cce958586c33b61da07bb79",
+    "precision": "AWQ-INT4",
+    "role": "quantization pair"
+   },
+   {
+    "id": "llama-3.1-8b-fp8",
+    "repo": "RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8",
+    "revision": "5bbe28ab517619a8766527ab71c5df1f6f162f1d",
+    "precision": "FP8",
+    "role": "non-Chinese reference; public FP8 build, so no gated download and no token"
+   },
+   {
+    "id": "glm-4-9b-0414-awq",
+    "repo": null,
+    "revision": null,
+    "precision": "AWQ-INT4",
+    "role": "second Chinese family",
+    "dropped": "no AWQ-INT4 build of GLM-4-9B-0414 on the Hugging Face Hub on 2026-12-22 (the BF16 original, zai-org/GLM-4-9B-0414, is ~18 GB and does not fit 16 GB); protocol section 5 keeps it only if it loads cleanly"
+   }
+  ]
+ },
+ "env": {
+  "smi": "name, driver_version, vbios_version, power.limit [W], power.default_limit [W], clocks.current.sm [MHz], clocks.max.sm [MHz], pcie.link.gen.current, pcie.link.width.current, fan.speed [%], temperature.gpu\nNVIDIA GeForce RTX 5080, 621.24, 98.03.6c.00.24, 360.00 W, 360.00 W, 180 MHz, 3090 MHz, 1, 16, 33 %, 34.76",
+  "uname": "Linux Ultron 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux",
+  "vllm": "0.34.0",
+  "torch": "2.14.0+cu130",
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "workloads": {
+   "chat": [
+    8,
+    256,
+    128
+   ],
+   "long": [
+    4,
+    8000,
+    128
+   ],
+   "batch": [
+    64,
+    256,
+    512
+   ]
+  },
+  "warm_s": 15,
+  "window_s": 60,
+  "platform": "WSL2 on Windows: no RAPL, no CPU temperature, no Xid log",
+  "energy_counter": true,
+  "repo_head": "214b3ed1314e59e075a19dbaee49a9cd77bd104b"
+ },
+ "plan": [
+  {
+   "model": "qwen3-1.7b-bf16",
+   "cells": [
+    {
+     "key": "calib/qwen3-1.7b-bf16",
+     "kind": "calib",
+     "model": "qwen3-1.7b-bf16"
+    }
+   ]
+  },
+  {
+   "model": "qwen3-4b-bf16",
+   "cells": [
+    {
+     "key": "calib/qwen3-4b-bf16",
+     "kind": "calib",
+     "model": "qwen3-4b-bf16"
+    }
+   ]
+  },
+  {
+   "model": "qwen3-8b-fp8",
+   "cells": [
+    {
+     "key": "calib/qwen3-8b-fp8",
+     "kind": "calib",
+     "model": "qwen3-8b-fp8"
+    }
+   ]
+  },
+  {
+   "model": "qwen3-8b-awq",
+   "cells": [
+    {
+     "key": "calib/qwen3-8b-awq",
+     "kind": "calib",
+     "model": "qwen3-8b-awq"
+    }
+   ]
+  },
+  {
+   "model": "llama-3.1-8b-fp8",
+   "cells": [
+    {
+     "key": "calib/llama-3.1-8b-fp8",
+     "kind": "calib",
+     "model": "llama-3.1-8b-fp8"
+    }
+   ]
+  }
+ ],
+ "dead": {},
+ "calib": {
+  "models": {},
+  "saturation": {}
+ },
+ "t": 1797977154.208955
+}

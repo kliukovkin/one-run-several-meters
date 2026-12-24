@@ -1,0 +1,102 @@
+{
+ "id": "B19",
+ "notes": "Headline is the percentage saving in energy per output token versus a paired non-speculative baseline; underlying unit J/token. Cumulative NVML energy counter differenced, and also read at 10 Hz: sampling coded stated/100 ms (counter_diff would be the alternative code). engine_version borderline: given as a lower bound ('0.5.12 or newer'), coded stated. CUDA 13.2 given, GPU driver version not given. Window: whole generation (512 tokens per request, no arrivals); savings are called 'decode energy' and prefill treatment in the energy window is not spelled out (Table 4 notes prefill subtraction for latency only). Idle power is not discussed. Regime: fixed batches 1-64, all submitted together.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "contributes (1) a paired energy measurement of speculative decoding as production engines serve it; (2) a mechanism,"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We measure speculative decoding under production serving conditions (SGLang, CUDA graphs enabled) on H100 and H200 GPUs, at"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "10 Hz; the energy of a generation is the difference between two readings. The counter covers the GPU board only, not"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "comes from the cumulative energy counter built into the GPU (nvmlDeviceGetTotalEnergyConsumption), read at"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "the host processor, host memory, network or cooling, which favours n-gram drafting, whose matching runs on the"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "10 Hz; the energy of a generation is the difference between two readings."
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "10 Hz; the energy of a generation is the difference between two readings."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "the energy of a generation is the difference between two readings."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "by time; every energy number is a total over a whole generation, and the draft’s share comes from removing the"
+  },
+  "engine": {
+   "code": "sglang",
+   "quote": "uses one SGLang build (0.5.12 or newer) under CUDA 13.2."
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "uses one SGLang build (0.5.12 or newer) under CUDA 13.2."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "uses one SGLang build (0.5.12 or newer) under CUDA 13.2."
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "Every run generates 512 tokens per request: a batch of 𝐵 is 𝐵 requests submitted together and decoded"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Table 3. Energy per output token of the non-speculative baseline and of the scheme with the largest saving with capture enabled,"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "host. Weights and the key-value cache are BF16, decoding is greedy, each cell runs at least 3 seeds, and each model"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "one NVIDIA H100 SXM5 with 94 GB of HBM2e and a 700 W power limit, on which we measure a memory bandwidth of"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A2",
+ "notes": "Study covers 88 models across NLP and vision; LLM inference figures are the text-generation and BLOOMz/Flan-T5 results. idle: footnote states idle power of the other 7 GPUs on the node is reflected in the reported numbers; coded included_deliberately (under the v1.1 rule on 'gross, no subtraction' it could be read as not_stated). if_rapl=yes because the paper reports a CPU component from CodeCarbon.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "various ML models and architectures, including large language models (LLMs)- as such, our study is, to our knowledge,"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "used the Code Carbon package [47] to measure both the energy consumed and the carbon emitted during inference 3 ."
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "fine-grained breakdown by hardware component (GPU, CPU and RAM), which can be used to carry out further analyses."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "used the Code Carbon package [47] to measure both the energy consumed and the carbon emitted during inference 3 ."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "fine-grained breakdown by hardware component (GPU, CPU and RAM), which can be used to carry out further analyses."
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "used the Code Carbon package [47] to measure both the energy consumed and the carbon emitted during inference 3 ."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "deployment cost as the amount of energy and carbon required to perform 1,000 inferences on representative benchmark dataset using"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "using the Transformers [55] library. We ran each set of inferences 10 times to ensure statistical significance of our"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "the idle power usage of the other GPUs is also reflected in the numbers that we report in our"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "measurements. We set up the inferences sequentially – i.e., without batching – in order to reflect the variability of"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "1,000 inferences and its standard deviation. We can see that classification tasks for both images and text are on the"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "using the Transformers [55] library. We ran each set of inferences 10 times to ensure statistical significance of our"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "We ran all of our experiments on a node of 8 NVIDIA A100-SXM4-80GB GPUs hosted on Amazon Web Services, and"
+  }
+ }
+}

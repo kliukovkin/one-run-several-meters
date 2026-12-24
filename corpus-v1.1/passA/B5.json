@@ -1,0 +1,102 @@
+{
+ "id": "B5",
+ "notes": "repeats=no: paper states a single run per context length. time_source=no: timestamp alignment with engine markers mentioned, no clock named. No idle/baseline treatment (warm-up pass only; output energy obtained by subtracting prefill energy). engine=multiple: HF Transformers baseline and vLLM both give headline numbers; no versions. The paper's stated 1 ms sampling rate is coded as given; it is the query rate, the text ties it to NVML's update interval.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Through high-resolution telemetry of Llama-3.1 and Qwen-2"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We utilise a multi-threaded telemetry manager that samples GPU"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "approach of Caravaca et al. [2], focusing on the GPU as the pri-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "power draw via the NVIDIA Management Library (NVML) at a high-"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "CPU/DRAM telemetry (e.g., RAPL) is often restricted in virtualised"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "resolution 1ms sampling rate, consistent with NVML’s documented"
+  },
+  "sampling_value_ms": {
+   "code": "1",
+   "quote": "resolution 1ms sampling rate, consistent with NVML’s documented"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "This allows us to integrate power"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "the completion of the first-token generation, effectively isolating"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "We utilise two distinct inference engines as our experimental groups:"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "istic (fixed synthetic inputs, greedy decoding, no batching), each"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Table 1. Prefill Energy Intensity at 𝐿 ≈ 112𝑘 tokens."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "is timestamp-aligned with the inference engine’s event markers"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "context length is measured in a single run; prior work on similar"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "conducted on NVIDIA A100 (80GB) instances across two model fam-"
+  }
+ }
+}

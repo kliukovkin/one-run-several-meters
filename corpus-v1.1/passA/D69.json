@@ -1,0 +1,102 @@
+{
+ "id": "D69",
+ "notes": "Headline = energy per token (given in mWh/token, coded j_per_token) for FPGA vs CPU vs GPU. GPU: CodeCarbon/NVML (measured). CPU: CodeCarbon estimate (hypervisor, no RAPL). FPGA: 'Vivado and AWS provided tools', no on-board or external measurement stated, so treated as modeled per v1.2; hence kind mixed. Boundary taken from the measured GPU figure. if_other_sw=yes for the AWS tools is a judgement call (tool unnamed). FPGA timings come from system simulations. Engine: Meta's Llama 2 code on GPU, own HLS kernel on FPGA (llama2.c based); coded other rather than multiple.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "reduction and 8.25x reduction in energy used per"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "provided by Vivado and AWS provided tools (AWS)."
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "bon sources energy consumption directly from NVIDIA’s"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "bon sources energy consumption directly from NVIDIA’s"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "consumption cannot be directly sourced since AWS uses hy-"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "provided by Vivado and AWS provided tools (AWS)."
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "We utilize the CodeCarbon library, also used by Hugging-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "the total energy consumption per token, calculated by using"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "We use the original Llama 2 implementation provided by"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "non-batched inference (batch size 1)."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "measure the energy consumption per token in milliwatt"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "run all our experiments 100 times and take the average for our results."
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "and an NVIDIA RTX 3090 GPU for our GPU benchmarks."
+  }
+ }
+}

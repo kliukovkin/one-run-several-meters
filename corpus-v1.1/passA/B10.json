@@ -1,0 +1,102 @@
+{
+ "id": "B10",
+ "notes": "Headline energy figures are DCGM-measured (J per 1k output tokens); the CPU projector's predictions are reported as error against them, so kind=measured (mixed is arguable). DCGM cumulative energy counter around the request window; 100-ms telemetry is also emitted. regime: closed-loop, unbounded offered rate with concurrency 1-32 sweep and fixed request counts (fixed_batch is arguable).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "study measures H100 device energy during the active benchmark"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "study measures H100 device energy during the active benchmark"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "156); host, network, cooling, model loading, and embodied energy"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "DCGM’s cumulative device-energy counter around the active re-"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "window using DCGM’s cumulative device-energy counter (field"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "DCGM’s cumulative device-energy counter around the active re-"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "quest window, excluding model loading, health checks, graph cap-"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "4.6.1. A digest-pinned vLLM 0.23.0 container serves Qwen2.5-7B-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "4.6.1. A digest-pinned vLLM 0.23.0 container serves Qwen2.5-7B-"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "GPU at a fixed 700-W limit, using driver 580.173.02 and DCGM"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "quest window, excluding model loading, health checks, graph cap-"
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "spanning 256–2,048 input tokens and concurrency 1–32, each re-"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "contain GPU device energy per 1,000 output tokens and output-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "peated three times, fit the residual model; leave-one-workload-out"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "All serving experiments run on one NVIDIA H100 80GB HBM3"
+  }
+ }
+}

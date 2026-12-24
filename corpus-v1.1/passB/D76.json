@@ -1,0 +1,102 @@
+{
+ "id": "D76",
+ "notes": "FPGA (ZCU102 MPSoC) ternary MatMul for a 220M Llama-2 model. Ternary design power via XRT (stated as measuring power; on-board vs report not specified); the non-ternary INT8 baseline exceeds DSP capacity and is reported from post-synthesis estimates, so the headline 52% energy reduction compares a measured-claimed figure with an estimate -> kind mixed (modeled also defensible under the FPGA rule). Dynamic/total power columns look like a power report. Energy (J) = power x wall-clock time numerically, method not described. GPU 130 W figure cited from [19], HWINFO named for GPU. Engine = custom C++ host + HLS kernel over XRT; toolchain version 2024.2 stated.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "shows a 52% reduction in total energy consumption compared to the baseline, making"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "exceeds device capacity in DSP consumption, is reported based on post-synthesis estimates"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "For measuring power, the XRT [29] tool was used for the FPGA, and HWINFO [30] was"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "reduction in the total energy required to perform the matrix multiplication."
+  },
+  "engine": {
+   "code": "other",
+   "quote": "The design is partitioned into a C++ host application and a specialized FPGA kernel,"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "and Vivado version 2024.2."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "E NERGY U SED (J OULES )"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "Our work specifically targets the AMD-Xilinx ZCU102 (AMD, Inc., Santa Clara,"
+  }
+ }
+}

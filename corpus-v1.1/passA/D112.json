@@ -1,0 +1,102 @@
+{
+ "id": "D112",
+ "notes": "Judgement calls: (1) ext_validation = internal_only: surrogate energy models are scored against NVML-measured values (R2). (2) energy_method = power_integration: NVML sampled at 10 ms; integration is not described. (3) regime = not_stated: fixed 512/128 token lengths, but batch size and concurrency are not given. (4) window_stated = yes on 'energy consumption per inference' only. (5) Credibility concern for the audit: tabulated energies (e.g. 0.04-0.15 J for 1B-class models, ms-level latencies) and very uniform gains look implausible against the stated 128-token output; hardware behind each table row is not identified.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy (measured via NVIDIA Management"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "time), memory (peak GPU memory), and energy (measured via NVIDIA Management"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "NVML APIs at 10ms intervals."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "Energy metrics are sampled via"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "NVML APIs at 10ms intervals."
+  },
+  "sampling_value_ms": {
+   "code": "10",
+   "quote": "NVML APIs at 10ms intervals."
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "on held-out configurations for all"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Energy metrics are sampled via"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "accounts for energy consumption per inference"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": "temperature, concurrent processes, and driver versions."
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "sequence length at 512 tokens and output at 128 tokens."
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "is better), and energy in Joules (lower is better)."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "Measurements are averaged over 100 runs following 10 warmup iterations."
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "Evaluation is conducted on Consumer-Grade (RTX 4090), Data Center"
+  }
+ }
+}

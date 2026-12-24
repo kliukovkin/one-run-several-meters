@@ -1,0 +1,102 @@
+{
+ "id": "D35",
+ "notes": "NVML cumulative energy counter differenced at task start and end (cites Zeus/You et al. alongside NVML; NVML API named as the source). Sampling coded counter_diff although the paper does not literally say the interval is irrelevant. Denominator is inconsistent: Sec. 5.1 defines energy per token over prompt+generated tokens, Table 8 and Sec. 5.6 call it energy per output token. vLLM version, driver and CUDA version not given. Idle is discussed only as a conceptual energy component; no idle treatment of the measured figure. Table 9 also uses A100, without energy figures.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "TTFT by up to 70%, end-to-end latency by 41% and per-token energy by up to 22%. Evaluations show that"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "Energy: We measured the total energy consumed by"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "the GPU devices during LLM serving using NVML’s"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "the GPU devices during LLM serving using NVML’s"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "API returns the cumulative energy used from the time the"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "energy by invoking it at the start and end of the task and"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "energy by invoking it at the start and end of the task and"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "We implement layered prefill on top of vLLM (Kwon et al.,"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "We implement layered prefill on top of vLLM (Kwon et al.,"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "arrivals with a Poisson process."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "the total energy divided by the total number of prompt and"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "equipped with two NVIDIA H100 GPUs (80 GB each) con-"
+  }
+ }
+}

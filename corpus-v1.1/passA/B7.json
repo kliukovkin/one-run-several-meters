@@ -1,0 +1,102 @@
+{
+ "id": "B7",
+ "notes": "Headline figure (execution-idle = 19.7% of in-execution time, 10.7% of energy) comes from 31-day passive cluster telemetry over mixed workloads (training, batch inference, serving), not LLM-only; in scope because it also reports measured LLM serving energy (trace replay, Llama-13B, vLLM, L40S). metric coded energy_total (headline is a share of integrated GPU energy; absolute kWh also given). engine refers to the replay only; engines in cluster jobs are unknown. if_other_sw=yes rests on Intel VTune CPU/DRAM power used only for the Figure 1 matrix-multiplication illustration (not LLM); if_rapl=no because the paper does not mention RAPL. Deep idle is excluded from the fraction denominators while execution-idle is counted as a cost (coded included_deliberately). The frequency-scaling replay uses average power as a proxy for energy. Driver/CUDA come from the cluster table in the appendix.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy. It accounts for 48% of energy in long-lived, aca-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "telemetry from NVML [34], DCGM [31],"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU board power used for energy accounting."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We quantify energy using NVML-reported board power:"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "package and DRAM power measured with Intel VTune; GPU power is total"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "at 1 Hz, so very short bursts and sub-second transitions may"
+  },
+  "sampling_value_ms": {
+   "code": "1000",
+   "quote": "at 1 Hz, so very short bursts and sub-second transitions may"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "integrating power over all samples yields total GPU energy,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "during job execution in which the GPU remains allocated"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "model [51] on L40S GPUs using vLLM [18]. Because the"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "Driver 575.51.03, CUDA 12.9, DCGM 3.3.9"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "Driver 575.51.03, CUDA 12.9, DCGM 3.3.9"
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "the fraction of GPU energy spent in execution-idle."
+  },
+  "regime": {
+   "code": "production",
+   "quote": "Cluster and study window. Our study uses passive teleme-"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "The cluster’s GPUs consumed 74,491 kWh in total,"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "Per-sample timestamp used to align telemetry across sources and over"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "multiple generations: 200 A6000 [36], 52 RTX 6000 Ada [35],"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A8",
+ "notes": "Benchmark methodology paper over 1,841 vendor submissions; LLM inference (GPT-J, Llama2-70B) is one part of the results. Coded for the inference path (SPEC-approved external power analyzer, AC wall, full system). Training/HPC path uses node telemetry (IPMI/Redfish/PDU) plus estimated interconnect power, hence if_bmc=yes. 'Hardware counters' for compute at datacenter training scale are mentioned without naming NVML or RAPL. PUE and cooling explicitly excluded. Metric: LLM energy is given as J/Sample (111.4 for Llama2, tokens converted to samples with an estimated median length), trends as normalized samples/joule; coded j_per_request, 'other' is the alternative. Regime: scenarios vary (offline throughput, single-stream for tiny); scenario for the LLM figure is not named. energy_method: analyzer power is averaged over the run, coded meter_reading as the source is the external meter; power_integration is the alternative. idle: energy limited to the execution phase. Accelerator types not identified, so gpu_class not_stated. Sampling rates said to be specified but no value given.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "consumes 111.4 J/Sample at 70B parameters, current models"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "suite to collect 1,841 reproducible measurements from 60 systems"
+  },
+  "boundary": {
+   "code": "wall_ac",
+   "quote": "such as the Yokogawa WT310. When measuring AC wall"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "the submitter’s own telemetry systems, such as IPMI [48]"
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "methodology requires the use of a SPEC-certified power meter"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "durations and sampling rates to ensure that the power data ad-"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "Director logs power data from the analyzer, typically in a"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "the active portion of the workload. By aligning power mea-"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "center, we focus on measuring the power consumption during"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "For throughput benchmarks, such as datacenter and offline"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "consumes 111.4 J/Sample at 70B parameters, current models"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "process begins with an NTP (Network Time Protocol) sync"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "not_stated",
+   "quote": ""
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "C10",
+ "notes": "Validation study covering 20 LLMs (Ollama) and 30 vision classifiers (Keras); coded for the LLM part, kept kind = measured because LLM energy per query is measured. Headline is the plug-meter ground truth against CodeCarbon and a static TDP estimate (errors up to 40%). Meter energy display is photographed at start and end of each experiment and read by OCR, hence sampling = counter_diff; CodeCarbon's interval is not given. RAPL and NVML are mentioned as the interfaces used by such libraries; the CPU static power is a constant 125 W. LLM request concurrency is not described (random prompts for 15 minutes, energy per query), so regime = not_stated. Unit is Watt-seconds per query (= J).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "1000 images (vision) or answering a single query (language)."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "surements discussed in this work were obtained from a sim-"
+  },
+  "boundary": {
+   "code": "wall_ac",
+   "quote": "installed between the power socket and plug of the hardware"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "and NVIDIA’s management library [41]. They allow to it-"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "facturer tools such as Intel’s running average power limit [29]"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "mental setup, using a basic energy meter by LogiLink, a cam-"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "yes_meter",
+   "quote": "static estimation, dynamic estimation, and external measure-"
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "60, 42] offered by Ollama 0.11.8 [7] was measured. Later re-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "60, 42] offered by Ollama 0.11.8 [7] was measured. Later re-"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "prompts from the Puffin dataset [39] for 15 minutes, using a"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "ergy (Watt-seconds, logarithmic y-axis) required to classify"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "sults were averaged over three consecutive runs that reduce"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "with an Intel i9-13900K CPU and NVIDIA RTX 4090 GPU."
+  }
+ }
+}

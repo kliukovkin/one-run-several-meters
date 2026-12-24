@@ -1,0 +1,102 @@
+{
+ "id": "D14",
+ "notes": "Paper does not name the power/energy measurement tool, sampling or boundary (no NVML/nvidia-smi mention); energy and power reported from A100 runs on Azure trace. Engine Triton + TensorRT-LLM, versions not given. arXiv 2408.05235 text.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "tokens per Joule (TPJ), measuring the number of tokens"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "consumption measured during the execution of the trace for"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "consumption measured during the execution of the trace for"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "server [40] and TensorRT-LLM backend [39] which provides"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "Load generation: Workload is generated using invocation"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "tokens per Joule (TPJ), measuring the number of tokens"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "AWS EC2 instance equipped with 8× NVIDIA A100 40GB"
+  }
+ }
+}

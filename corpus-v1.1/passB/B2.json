@@ -1,0 +1,102 @@
+{
+ "id": "B2",
+ "notes": "Only the LLM case study (Section V-B) is coded; the Ceph I/O case study is non-LLM. Headline is Wh per 1,000 generated tokens, coded j_per_token (energy per token, other unit). Facility figure = whole-node IPMI energy x contemporaneously measured PUE. if_ext_meter=yes rests on the facility electrical-line energy meters used to derive PUE (no plug meter or power analyzer on the node); PDU data are counted under if_bmc. Facility meter and PDU are sampled at 30 s, node interfaces at 1 Hz. Ten repetitions are stated only for the I/O study and the TSDB benchmark, not for the LLM runs. The paper cites, but does not itself perform, a BMC-vs-wattmeter comparison. GPU appendix lists H100 PCIe; the case study says 8 H100.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Energy is reported in Wh per 1000 generated tokens and"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "where Esys is the whole-node energy from IPMI, CPU"
+  },
+  "boundary": {
+   "code": "facility",
+   "quote": "run, rather than a nameplate or annualized value, since PUE"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "ergies from NVML (nvidia_smi), split between the GPUs"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "energy comes from RAPL (turbostat), and per-GPU en-"
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "where Esys is the whole-node energy from IPMI, CPU"
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "equipment. The second queries the facility energy meters"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "level tables collect data at 1 Hz, with the notable exception"
+  },
+  "sampling_value_ms": {
+   "code": "1000",
+   "quote": "level tables collect data at 1 Hz, with the notable exception"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "comparisons against external wattmeters report deviations on the order of 5%"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "a fixed frequency (e.g., 1 Hz), so that power can be"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "1000 and 2000 tokens, prompting continuously for 15 minutes"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "by vLLM on a Kubernetes node with eight NVIDIA H100"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "assigned to the model and the idle ones. Eother is the resid-"
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "emulating 20 concurrent users, each drawing from 200 fixed"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy is reported in Wh per 1000 generated tokens and"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "ples with nanosecond precision using the system clock,"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "by vLLM on a Kubernetes node with eight NVIDIA H100"
+  }
+ }
+}

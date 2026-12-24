@@ -1,0 +1,102 @@
+{
+ "id": "C10",
+ "notes": "LLM part (20 models via Ollama) plus vision classifiers via Keras; engine coded for the LLM figures. Ground truth is a plug energy meter whose cumulative display is photographed at start and end (sampling=counter_diff). CodeCarbon's own sampling interval is not stated. if_rapl=yes because the paper mentions CPU power profiling through RAPL.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "language models need"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "ments discussed in this work were obtained from a sim-"
+  },
+  "boundary": {
+   "code": "wall_ac",
+   "quote": "installed between the power socket and plug of the hardware"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "performed with CodeCarbon 3.0.1 [10], while the static es-"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "facturer tools such as Intel’s running average power limit [29]"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "ple yet effective approach, using a standard energy meter,"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "yes_meter",
+   "quote": "reliability of static and dynamic energy estimation approaches through comparisons with ground-truth measurements across"
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "60, 42] offered by Ollama 0.11.8 [7] was measured. Later re-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "60, 42] offered by Ollama 0.11.8 [7] was measured. Later re-"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "prompts from the Puffin dataset [39] for 15 minutes, using a"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "1000 images (vision) or answering a single query (language)."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "sults were averaged over three consecutive runs that reduce"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "with an Intel i9-13900K CPU and NVIDIA RTX 4090 GPU."
+  }
+ }
+}

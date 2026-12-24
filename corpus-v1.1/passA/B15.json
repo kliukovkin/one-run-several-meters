@@ -1,0 +1,102 @@
+{
+ "id": "B15",
+ "notes": "Analytical model (SweetSpot) fitted to own NVML measurements; headline efficiency figures (e.g. 33.41x) are measured, so kind=measured; model-vs-counter comparison coded internal_only. Collection goes through the ExaMon monitoring framework, but the power source is pynvml, so if_other_sw=no. Engine version 0.21.0 appears only in the reference entry for TensorRT-LLM. window_stated is weak: energy is integrated over 'the measurement interval' of a trtllm-bench run, with no steady-state/trim description.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "sumption 𝐸 tot as the discrete integration of the mean instantaneous"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "ergy consumption using TensorRT-LLM on NVIDIA H100 GPUs"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power, measured as described in Section 5.1.1 over the mea-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "are sampled using the NVIDIA Management Library Python API"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "are sampled at 500 ms intervals, pub-"
+  },
+  "sampling_value_ms": {
+   "code": "500",
+   "quote": "are sampled at 500 ms intervals, pub-"
+  },
+  "ext_validation": {
+   "code": "internal_only",
+   "quote": "closely matches measured energy trends and correctly identifies"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "sumption 𝐸 tot as the discrete integration of the mean instantaneous"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "GPU power, measured as described in Section 5.1.1 over the mea-"
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "We conduct our study using TensorRT-LLM,1 a state-of-the-art"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Version 0.21.0, accessed September 15, 2025."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "we focus on the saturation scenario and fix 𝑁 req to 1000."
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "ergy efficiency as the number of output tokens generated per unit"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "hosts four NVIDIA H100 Tensor Core GPUs, connected through"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "C6",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "to original MNN, MNN-AECS cuts down energy use by 23%"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "Association, USA, Article 11, 18 pages."
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "energy data probed from OS interfaces"
+  },
+  "boundary": {
+   "code": "device_battery",
+   "quote": "able from Java via android.os.BatteryManager."
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "energy data probed from OS interfaces"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "we probe BatteryManager every 50 ms"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "we probe BatteryManager every 50 ms"
+  },
+  "sampling_value_ms": {
+   "code": "50",
+   "quote": "we probe BatteryManager every 50 ms"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "as the product of power 𝑃 (𝐼 ) and time 𝑡 (𝐼 )."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "under different (a) prompt and (b) decode length."
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "MNN, llama.cpp, executorch, mllm, and MediaPipe across 5"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "1 user and thus processes 1 query at a time"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Metrics. 4 major metrics are compared: energy (mJ/token),"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "averaged over 4 datasets."
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "5 different Android phones and 2 iOS phones"
+  }
+ }
+}

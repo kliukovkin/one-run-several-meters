@@ -1,0 +1,102 @@
+{
+ "id": "C8",
+ "notes": "Three power interfaces: nvidia-smi 100 ms (RTX 4050, GPU only), INA219 1 kHz on RPi 5 PMIC rails (Hailo, whole system), Android BatteryManager per iteration (S24). Boundary coded as the widest headline one (board_rails, Hailo); sampling coded from nvidia-smi (first headline figure). Versions stated for MLC-LLM, MLX, HailoRT, PyTorch but not for vLLM or hailo-ollama. INA219 counted as external shunt sensor. Internal inconsistency: Table 1 gives RPi 5 + Hailo idle power about 3.5 W, above the reported 1.87 W average under load; this puts the Hailo energy figures in doubt. Table captions also call RTX power 'system-level' though it is nvidia-smi GPU draw. Timing is only described as wall-clock (time_source no).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "we measure throughput, latency, power, and thermal behaviour. For"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "we measure throughput, latency, power, and thermal behaviour. For"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "PMIC rails via an INA219 at 1 kHz; this reflects total system draw rather than isolated NPU power,"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "nvidia-smi logs GPU power, utilisation, and temperature at 100 ms."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "PMIC rails via an INA219 at 1 kHz"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "BatteryManager and HealthService APIs per iteration, with absolute accuracy caveated."
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "nvidia-smi logs GPU power, utilisation, and temperature at 100 ms."
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "nvidia-smi logs GPU power, utilisation, and temperature at 100 ms."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Pavg · tdecode /Ndecode"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Mean system power draw over inference duration"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "Each platform uses a different inference framework (vLLM, MLC-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "MLC-LLM 0.1.0"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "The RTX 4050 laptop serves the model via vLLM with the PyTorch backend on CUDA 12.1;"
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "System idle power ∼15 W; GPU idle power ∼2 W per nvidia-smi."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "before executing 20 iterations with a 1-second"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy/token         mJ"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "Wall-clock duration of the decode phase"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "before executing 20 iterations with a 1-second"
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "a Samsung Galaxy S24"
+  }
+ }
+}

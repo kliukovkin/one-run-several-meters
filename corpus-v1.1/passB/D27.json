@@ -1,0 +1,102 @@
+{
+ "id": "D27",
+ "notes": "On-device sensor readings (RPi 5 PMIC; Orin sensor source not named, only sysfs) corrected by a linear regression trained against an external Monsoon power monitor (MAPE <2.5%); boundary coded by the primary interface (board_rails), though calibration targets real power draw at the Monsoon's DC supply point, which is not described. Sampling: 10 ms is the configured sleep; effective interval 15-20 ms (Orin) and 30-35 ms (RPi 5). energy_method: integration formula not given; mean power per phase from samples over time. idle: loading/idle exclusion is stated in the cost analysis (Sec. 6.3); energy is reported per prefill/generation phase; no idle power reported and baseline subtraction not mentioned. repeats: five runs, runs 2-5 reported. regime: single prompt, 100 output tokens; batch size not stated. gpu_driver: only Jetson Linux 36.3 is given, no driver version. CPU-only results on RPi 5 and Orin CPU are also headline.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "consumption per token for the Phi 3.5 Mini model"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "a custom C script that retrieved system metrics from sysfs files. Current and voltage measurements on"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "the RPi 5 were obtained from the power management integrated circuit, using code adapted from the"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "data we used an external Monsoon High Voltage Power Monitor [35]."
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "a custom C script that retrieved system metrics from sysfs files."
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "custom script implemented a 10 ms sleep interval between measurements."
+  },
+  "sampling_value_ms": {
+   "code": "10",
+   "quote": "custom script implemented a 10 ms sleep interval between measurements."
+  },
+  "ext_validation": {
+   "code": "yes_meter",
+   "quote": "this methodology and achieved a mean absolute percentage error below 2.5% for both devices on our test"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "the mean power draw for time periods longer than 100ms, aligned with the shortest time periods of interest"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "consumed during an inference phase and the token throughput"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "All experiments were conducted using llama.cpp [17] (version 4501) as the inference engine."
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "llama.cpp [17] (version 4501)"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": "NVIDIA Jetson Linux 36.3 (Ubuntu-based)"
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "not account for power supply inefficiencies or energy usage during loading and idle states."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "A single input prompt was used for evaluation, consisting of a summary task of a short story generated"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy consumption per token for all configurations, quantization schemes, and devices"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "model and configuration, five runs were performed to enhance statistical reliability."
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "GPU-accelerated NVIDIA Jetson Orin Nano."
+  }
+ }
+}

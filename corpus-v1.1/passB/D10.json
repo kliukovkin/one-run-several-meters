@@ -1,0 +1,102 @@
+{
+ "id": "D10",
+ "notes": "Headline savings (44-89%) are in total GPU energy per inference (Table 5), so metric = j_per_request; energy per token (J) is a second main metric used for the amplification results. Energy = average power x time per token window from 10 Hz pyNVML samples, coded power_integration; the 100 ms interval is of the order of one token's generation time, which the authors discuss only as phase misalignment. Timestamps are aligned but the clock is not named or checked, so time_source = no. single_request is read from \"per single inference\"; batch size is not stated explicitly. repeats = no: each model-workload trial was executed once (means are over 164 or 50 prompts). PyTorch 2.8.0 is stated but no CUDA or driver version.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "consumption (in joules) per inference for each LLM. These statistics are computed across the benchmark."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "To answer the main research question, we measure the energy con-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "(1) GPU energy (J): We focus on GPU energy, since it domi-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "sumption, we used pyNVML [29], a Python binding of the NVIDIA"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Management Library [25]. The sampling frequency was set to 10Hz,"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "ergy consumption is sampled every 0.1 seconds with corresponding"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "determined as a product of average power and time."
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "timestamp for the start of the first token generation is recorded"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "HuggingFace transformers 4.56.1 and executed using PyTorch"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "HuggingFace transformers 4.56.1 and executed using PyTorch"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "per single inference, averaged over a given workload."
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "with total energy consumption per inference. Δ shows the difference between the baseline and early stopping. Red and green"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "recorded for each generated token at the end of its generation. The"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "workloads, resulting in 50 experimental trials. Each trial was exe-"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "lected NVIDIA A10 GPU with 24GB of memory. All experiments"
+  }
+ }
+}

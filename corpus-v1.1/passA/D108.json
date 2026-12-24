@@ -1,0 +1,102 @@
+{
+ "id": "D108",
+ "notes": "EnergyMeter: pyRAPL CPU/DRAM, pyNVML GPU power polled and integrated, storage modelled from spec values via eBPF IO; headline per-token energy over CPU+GPU+memory+storage. Main engine HF Transformers; ctransformers GGUF only in quantization experiment. Idle: GPU samples at 0% utilisation removed by default.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "we profile the energy consumption of LLMs"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "using HuggingFace Transform-"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "the energy consumption of the main components of a computer"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We use pyNVML [24] to access nvidia-smi and sample the power draw of the GPU during the measurement period."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "We leverage pyRAPL to estimate the total energy used by the"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "We use pyNVML [24] to access nvidia-smi and sample the"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "The sampling interval is set by default to 500ms and it"
+  },
+  "sampling_value_ms": {
+   "code": "500",
+   "quote": "The sampling interval is set by default to 500ms"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "the GPU is calculated as the mean power draw"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "and storage), and the duration of the measurement period in"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "above-described experiments using HuggingFace Transform-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "samples when the GPU utilization percentage was 0 from"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "we evaluate how the batch size affects inference time and energy consumption per token in LLMs"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Figure 1 presents the energy consumed per token for different model sizes and the execution time."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "We repeat this process 10 times for each model using the same input text"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "a single NVIDIA GeForce RTX 4090 (24GB RAM)"
+  }
+ }
+}

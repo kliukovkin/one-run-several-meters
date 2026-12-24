@@ -1,0 +1,102 @@
+{
+ "id": "B4",
+ "notes": "Headline is GPU/accelerator energy (Wh per attempt, J per generated token). NVML not named; NVIDIA onboard/driver sensor and a power.draw field, coded if_nvml yes. GB10 uses SoC hwmon cumulative energy counters (GPU rail) as primary there, so energy_method on that one platform is counter_diff; discrete GPUs use power integration. Package/module vs GPU comparison (Fig. 7) is a boundary breakdown, not counter validation, coded ext_validation no. Sampling interval not given. vLLM version said to be pinned but no number. repeats: k seeded attempts stated only above 1 for GPQA (2) and AIME (4); k=1 elsewhere. regime: batch-size-1 runs are appendix only. Paper states 134 configurations in places and 136 in the conclusion.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We directly measure this trade-off for 86 open-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We directly measure this trade-off for 86 open-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "We use accelerator-level energy as our primary measurement boundary."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "On discrete GPUs, board power is sampled from NVIDIA’s onboard sensors and integrated over"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "On the GB10, we read the SoC’s"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "On discrete GPUs, board power is read from the driver’s onboard sensor and"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "The first 10% and final 15% of the active interval are removed to"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "Deployment We serve all models with a pinned version of vLLM (Kwon et al., 2023) under sat-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "Deployment We serve all models with a pinned version of vLLM (Kwon et al., 2023) under sat-"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "Driver          580.126       580.65      580.65         580.95         595.84       580.65"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "CUDA            13.0          13.0        13.0           13.0           13.2         13.0"
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "We identify the active serving interval from server-side token counters and exclude harness"
+  },
+  "regime": {
+   "code": "saturated_batch",
+   "quote": "We standardise the serving regime rather than a numerical concurrency: each platform retains the"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "Energy per Attempt (Wh, Suite Geometric Mean)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "We use multiple seeded attempts for the higher-variance GPQA and AIME benchmarks."
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "ranging from a consumer GPU to an eight-GPU server."
+  }
+ }
+}

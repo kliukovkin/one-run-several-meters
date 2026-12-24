@@ -1,0 +1,102 @@
+{
+ "id": "D13",
+ "notes": "Cluster experiments on real 8xH100 servers (hour and day traces) plus a discrete-time simulator for week-long and large-scale results; paper never says how energy/power is read (no tool, interface, interval, idle treatment, driver, engine version). Wh/kWh headline; boundary not stated. kind coded mixed because measured cluster runs and simulator results are separate headline figures.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "discrete-time simulator that simulates the energy consumption"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "1 hour open-source traces [50] and 1-day and 1-week traces"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "using vLLM [26] inference engine. We analyze the energy"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "We set the load using production-level traces:"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "we measure the energy consumption in Watt-hours"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "We run our experiments on servers with 8 H100 GPUs [44]."
+  }
+ }
+}

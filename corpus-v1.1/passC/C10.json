@@ -1,0 +1,102 @@
+{
+ "id": "C10",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "1000 images (vision) or answering a single query (language)."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "2018.00907."
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "samples (second row), and energy estimation errors (third row), assessed for all three approaches and across all tested models."
+  },
+  "boundary": {
+   "code": "wall_ac",
+   "quote": "installed between the power socket and plug of the hardware"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "and NVIDIA’s management library [41]."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "Intel’s running average power limit [29]"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "using a basic energy meter by LogiLink"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "counter_diff",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "yes_meter",
+   "quote": "Figure 3: Hardware setup for validating energy estimation with ground-truth data from an energy meter, tracked with a camera."
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "energy consumption at the start and end of any experiment,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "prompts from the Puffin dataset [39] for 15 minutes,"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "offered by Ollama 0.11.8 [7]"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Ollama 0.11.8"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "prompts from the Puffin dataset [39] for 15 minutes,"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "1000 images (vision) or answering a single query (language)."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "averaged over three consecutive runs"
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "NVIDIA RTX 4090 GPU"
+  }
+ }
+}

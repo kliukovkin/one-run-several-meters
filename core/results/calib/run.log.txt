@@ -1,0 +1,25 @@
+[14:05:53] === E1 core calib: grid v1 sha256 a5bd0ee41d9e
+[14:05:53] model glm-4-9b-0414-awq is out of the grid: no AWQ-INT4 build of GLM-4-9B-0414 on the Hugging Face Hub on 2026-12-22 (the BF16 original, zai-org/GLM-4-9B-0414, is ~18 GB and does not fit 16 GB); protocol section 5 keeps it only if it loads cleanly
+[14:05:53] plan: 5 cells in 5 launches, about 0.6 h; order: qwen3-1.7b-bf16 > qwen3-4b-bf16 > qwen3-8b-fp8 > qwen3-8b-awq > llama-3.1-8b-fp8
+[14:05:54] NVML energy counter: yes
+[14:05:54] SM clocks reset (-rgc) at the start
+[14:05:54] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\core\meters.py --dir C:\e1\core\calib --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[14:05:55] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261223
+[14:06:18] model qwen3-1.7b-bf16 up in 23.4 s: KV 10.54 GiB, 89600 tokens, max concurrency 64
+[14:08:24] saturation of qwen3-1.7b-bf16 frozen: 6168 tok/s
+[14:09:05] calib/qwen3-1.7b-bf16: 0.103186 J/tok counter, 0.101189 DC, 0.153458 wall, 2381 tok/s, R_a 1.01974, batch 15.9, err 0 []
+[14:09:25] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-4B --revision 1cfa9a7208912126459214e8b04321603b3df60c --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261223
+[14:09:49] model qwen3-4b-bf16 up in 24.0 s: KV 6.21 GiB, 37376 tokens, max concurrency 29
+[14:10:49] calib/qwen3-4b-bf16: 0.222432 J/tok counter, 0.218299 DC, 0.320689 wall, 1157 tok/s, R_a 1.01893, batch 15.68, err 0 []
+[14:11:09] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-8B-FP8 --revision 220b46e3b2180893580a4454f21f22d3ebb187d3 --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261223
+[14:12:05] model qwen3-8b-fp8 up in 55.7 s: KV 3.87 GiB, 23552 tokens, max concurrency 18
+[14:14:11] saturation of qwen3-8b-fp8 frozen: 1281 tok/s
+[14:14:53] calib/qwen3-8b-fp8: 0.236425 J/tok counter, 0.231633 DC, 0.344241 wall, 1040 tok/s, R_a 1.02069, batch 15.87, err 0 []
+[14:15:14] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-8B-AWQ --revision 4da05a8edb55c6046cce958586c33b61da07bb79 --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261223
+[14:17:29] model qwen3-8b-awq up in 135.3 s: KV 7.01 GiB, 46592 tokens, max concurrency 36
+[14:18:28] calib/qwen3-8b-awq: 0.208962 J/tok counter, 0.204969 DC, 0.298409 wall, 1280 tok/s, R_a 1.01948, batch 15.65, err 0 []
+[14:18:49] starting vLLM: ~/e1-vllm/bin/vllm serve RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8 --revision 5bbe28ab517619a8766527ab71c5df1f6f162f1d --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261223
+[14:19:42] model llama-3.1-8b-fp8 up in 52.7 s: KV 4.41 GiB, 30720 tokens, max concurrency 24
+[14:20:42] calib/llama-3.1-8b-fp8: 0.218773 J/tok counter, 0.214193 DC, 0.319088 wall, 1103 tok/s, R_a 1.02138, batch 15.71, err 0 []
+[14:21:02] COMPLETE: 5 cells of calib
+[14:21:03] SM clocks reset (-rgc) at the end

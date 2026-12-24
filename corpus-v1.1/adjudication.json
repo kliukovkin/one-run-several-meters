@@ -1,0 +1,416 @@
+{
+ "A10": {
+  "idle": [
+   "excluded_by_window",
+   "Headline is batch J/token; idle before/after batch is out of scope. Server scenarios (W only) include idle."
+  ]
+ },
+ "A13": {
+  "sampling": [
+   "not_stated",
+   "100 ms is stated for nvidia-smi usage capture, not for the DCGM energy figure."
+  ],
+  "sampling_value_ms": [
+   "null",
+   "same"
+  ]
+ },
+ "A4": {
+  "gpu_driver": [
+   "na",
+   "Accelerators are not described as NVIDIA GPUs."
+  ],
+  "cuda": [
+   "na",
+   "same"
+  ]
+ },
+ "A8": {
+  "energy_method": [
+   "power_integration",
+   "Analyzer power samples are averaged over the run duration."
+  ],
+  "regime": [
+   "multiple",
+   "Datacenter, offline and edge scenarios."
+  ],
+  "gpu_class": [
+   "mixed",
+   "Adjudicator's code: submissions span datacenter, edge and tiny systems; neither coder's value fits."
+  ]
+ },
+ "B1": {
+  "metric": [
+   "j_per_request",
+   "Abstract leads with energy per agent task; mJ/token is secondary."
+  ]
+ },
+ "B10": {
+  "kind": [
+   "measured",
+   "The model is fitted to and checked against the authors' own measurements; same rule as B13, B15, B9."
+  ],
+  "ext_validation": [
+   "internal_only",
+   "Model vs counter (codebook v1)."
+  ]
+ },
+ "B13": {
+  "ext_validation": [
+   "internal_only",
+   "Model vs counter (codebook v1)."
+  ]
+ },
+ "B14": {
+  "regime": [
+   "arrival_process",
+   "Closed loop of 8 or 16 concurrent users."
+  ]
+ },
+ "B15": {
+  "window_stated": [
+   "no",
+   "Only a symbol for the interval; the span is not described."
+  ]
+ },
+ "B18": {
+  "regime": [
+   "multiple",
+   "Single prompts and batches are both reported."
+  ]
+ },
+ "B2": {
+  "ext_validation": [
+   "internal_only",
+   "GPU telemetry is compared with IPMI and facility energy; no counter is checked against a meter on one boundary."
+  ]
+ },
+ "B20": {
+  "boundary": [
+   "gpu_cpu_sw",
+   "Methods: CodeCarbon with NVML, pyRAPL and a RAM heuristic. The limitations section says GPU only: the paper contradicts itself."
+  ],
+  "idle": [
+   "measured_not_subtracted",
+   "An idle figure (about 120 W) is reported."
+  ]
+ },
+ "B22": {
+  "energy_method": [
+   "power_integration",
+   "The paper describes the tool as integrating board power."
+  ]
+ },
+ "B3": {
+  "regime": [
+   "saturated_batch",
+   "All prompts are submitted at once to the server."
+  ]
+ },
+ "B4": {
+  "metric": [
+   "energy_total",
+   "Wh per benchmark attempt (a pass over a benchmark), not per query."
+  ]
+ },
+ "B5": {
+  "idle": [
+   "excluded_by_window",
+   "Power is integrated between prefill markers; same rule as A3, A6, A14."
+  ]
+ },
+ "B7": {
+  "regime": [
+   "production",
+   "The headline covers production cluster telemetry."
+  ],
+  "metric": [
+   "other",
+   "Headline is a share of GPU energy."
+  ]
+ },
+ "C1": {
+  "gpu_driver": [
+   "na",
+   "Apple Silicon."
+  ]
+ },
+ "C10": {
+  "regime": [
+   "not_stated",
+   "Request concurrency is not described."
+  ]
+ },
+ "C5": {
+  "if_other_sw": [
+   "no",
+   "The in-house monitor is a shunt/ADC, a physical meter, coded under if_ext_meter."
+  ],
+  "energy_method": [
+   "not_stated",
+   "How power becomes energy is not described."
+  ],
+  "gpu_driver": [
+   "na",
+   "Phones, laptop NPU/SoC and a board."
+  ],
+  "cuda": [
+   "na",
+   "same"
+  ]
+ },
+ "C6": {
+  "window_stated": [
+   "yes",
+   "Energy is attributed to the decode phase."
+  ],
+  "gpu_driver": [
+   "na",
+   "CPU decoding on phones."
+  ],
+  "cuda": [
+   "na",
+   "same"
+  ]
+ },
+ "A16": {
+  "energy_method": [
+   "not_stated",
+   "Headline is the text-model figure from the ML.Energy team, whose method the source does not describe; CodeCarbon is named only for the video (non-LLM) figures."
+  ]
+ },
+ "D9": {
+  "window_stated": [
+   "yes",
+   "The run length (1,000 s) is stated and the per-second samples are summed over the run; the codebook counts 'whole run' as a stated window."
+  ]
+ },
+ "D12": {
+  "boundary": [
+   "not_stated",
+   "The only hint is a figure caption about per-GPU power; the paper never says what the energy figures cover or how they were obtained."
+  ]
+ },
+ "D69": {
+  "energy_method": [
+   "power_integration",
+   "The paper names CodeCarbon but also states the computation: energy per token from average power and inference latency."
+  ]
+ },
+ "D77": {
+  "kind": [
+   "mixed",
+   "The headline efficiency ratio sets a simulated accelerator against an A100 measured by the authors with nvidia-smi; same treatment as D69 and D70, where both passes coded mixed."
+  ],
+  "boundary": [
+   "gpu_only",
+   "Follows kind = mixed: the measured part is GPU power from nvidia-smi."
+  ],
+  "sampling": [
+   "not_stated",
+   "Follows kind = mixed: the nvidia-smi sampling interval is not given."
+  ],
+  "ext_validation": [
+   "no",
+   "Follows kind = mixed: no comparison with a physical meter."
+  ],
+  "energy_method": [
+   "not_stated",
+   "Follows kind = mixed: how nvidia-smi power becomes energy is not described."
+  ],
+  "window_stated": [
+   "yes",
+   "Non-computational phases are excluded with nvprof, which defines the window of the measured part."
+  ],
+  "regime": [
+   "fixed_batch",
+   "The measured GPU baseline is run at batch sizes 8 and 128."
+  ]
+ },
+ "D85": {
+  "energy_method": [
+   "power_integration",
+   "Power from the DC supply is averaged over a looped run and multiplied by time; no energy reading is taken from the instrument."
+  ]
+ },
+ "D89": {
+  "energy_method": [
+   "not_stated",
+   "Power is read every 100 ms, but the step from samples to energy is never written; Eq. 4 is the analytical model."
+  ],
+  "metric": [
+   "j_per_request",
+   "The paper defines its energy quantity as average energy per request; the energy-delay product in the headline is derived from it and is not an energy unit."
+  ]
+ },
+ "D101": {
+  "window_stated": [
+   "no",
+   "'End-to-end energy consumption across all instances' gives no time span for the energy figure."
+  ]
+ },
+ "D102": {
+  "kind": [
+   "mixed",
+   "The authors measure CPU and GPU power themselves (RAPL, NVML) and report results from models and a simulator built on those readings."
+  ],
+  "boundary": [
+   "gpu_cpu_sw",
+   "Follows kind = mixed: RAPL plus NVML."
+  ],
+  "sampling": [
+   "not_stated",
+   "Follows kind = mixed."
+  ],
+  "ext_validation": [
+   "no",
+   "Follows kind = mixed."
+  ],
+  "energy_method": [
+   "not_stated",
+   "Follows kind = mixed: only a power-times-runtime carbon equation is given."
+  ]
+ },
+ "D105": {
+  "boundary": [
+   "gpu_only",
+   "The evaluation records GPU power per request; PUE 1.2 is stated only for the motivation figures."
+  ]
+ },
+ "D112": {
+  "energy_method": [
+   "not_stated",
+   "'Sampled via NVML APIs at 10 ms intervals' does not say how samples become energy."
+  ]
+ },
+ "D2": {
+  "window_stated": [
+   "yes",
+   "Each trial is run on the experiment queries after a 100-query warm-up 'to ensure that each trial was conducted under stable conditions', with a 5-minute cool-down after: the span energy is attributed to is described."
+  ]
+ },
+ "D3": {
+  "metric": [
+   "energy_total",
+   "'we report the energy consumption (in kWh) and the carbon footprint' for locally hosted LLMs, averaged over 10 runs: total energy of a task run, not a per-unit figure."
+  ]
+ },
+ "D4": {
+  "energy_method": [
+   "not_stated",
+   "'the energy is measured every 100ms using the Nvidia NVML library. We accumulate the periodic measurements': the paper does not say whether power samples or counter values are read, so neither method is stated."
+  ],
+  "engine": [
+   "multiple",
+   "Table V compares the energy cost of HybridServe (PyTorch/Ray/Triton) with the DeepSpeed baseline (v0.5.8): two serving stacks produce the headline energy numbers."
+  ]
+ },
+ "D8": {
+  "engine_version": [
+   "stated",
+   "'All adopted strategies have been implemented in the Hugging Face library (v4.51.3)'; the paper runs on Hugging Face/PyTorch, so the engine's version is given."
+  ],
+  "metric": [
+   "wh_per_query",
+   "The results tables report energy as 'Wh/query' per decoding strategy; watt-hours is the unit, per query the normalisation."
+  ]
+ },
+ "D14": {
+  "boundary": [
+   "gpu_only",
+   "The only power the paper names is 'GPU power consumption' (characterisation, Fig. 2d) for the A100s; no CPU, node or wall power is mentioned."
+  ]
+ },
+ "D18": {
+  "kind": [
+   "mixed",
+   "Besides measured per-configuration energy, the paper 'introduce[s] a modeling approach that approximates real-world LLM workflows through a binning strategy' and reports the resulting 'total estimated energy' separately."
+  ]
+ },
+ "D30": {
+  "kind": [
+   "measured",
+   "'we first measure the power of every server component when serving LLM' (RAPL for CPU, GPU power): the energy figures are measured; only embodied carbon is modeled, and that is not an energy figure."
+  ]
+ },
+ "D76": {
+  "window_stated": [
+   "no",
+   "Energy is said to be for 'the matrix multiplication', but the span over which XRT power was taken and how time was obtained are not described."
+  ],
+  "engine_version": [
+   "stated",
+   "The engine is the authors' own C++ host plus HLS kernel; the toolchain that builds it is versioned ('Vivado version 2024.2')."
+  ],
+  "metric": [
+   "energy_total",
+   "Table column 'Energy used (Joules)' per matrix-multiplication workload; a matmul is not a request, so total energy of a fixed workload."
+  ],
+  "gpu_class": [
+   "edge",
+   "The headline energy is on the AMD-Xilinx ZCU102 board; the RTX 3090 enters only as a context figure ('consumes 130 W [19]', cited)."
+  ]
+ },
+ "D91": {
+  "boundary": [
+   "modeled",
+   "The headline HADES figure uses 'Vivado tool to estimate the power consumption of C HLS and HADES' (FPGA rule: estimate = modeled); the measured GPU baselines give no boundary."
+  ]
+ },
+ "D92": {
+  "regime": [
+   "single_request",
+   "llama-bench with '-p 128 -n 128' processes one prompt and generates one sequence; the paper itself explains batches there as prompt processing that 'processes a prompt in batches', not concurrent requests."
+  ]
+ },
+ "D99": {
+  "cuda": [
+   "na",
+   "Energy is measured on the Redmi K60 Pro phone (Android power_supply); 'CUDA 12.5' is stated only for the server that runs the accuracy evaluation, so CUDA does not apply to the energy figures."
+  ]
+ },
+ "D107": {
+  "kind": [
+   "measured",
+   "'we track energy usage and estimate carbon footprints by monitoring power consumption' on the authors' own laptop: an own measurement whose interface is not named (recorded in the not_stated fields), not a number from elsewhere."
+  ],
+  "sampling": [
+   "not_stated",
+   "Measured item (see kind); no sampling interval is given."
+  ],
+  "ext_validation": [
+   "no",
+   "Measured item (see kind); no comparison against a meter or second source."
+  ],
+  "energy_method": [
+   "not_stated",
+   "Measured item (see kind); how energy is obtained from 'monitoring power consumption' is not described."
+  ],
+  "window_stated": [
+   "no",
+   "Measured item (see kind); the measurement span is not described."
+  ],
+  "gpu_driver": [
+   "na",
+   "CPU-only laptop (i7-1165G7, gpu_class none): no GPU, so the GPU driver does not apply."
+  ],
+  "cuda": [
+   "na",
+   "CPU-only laptop (gpu_class none): CUDA does not apply."
+  ]
+ },
+ "D118": {
+  "boundary": [
+   "facility",
+   "'Energy consumption (E) is calculated via Eq. (2)', and Eq. (2) multiplies by PUE ('adjusted by the Power Usage Effectiveness (PUE)'); the measured part is GPU power from CodeCarbon."
+  ],
+  "energy_method": [
+   "power_integration",
+   "The method is described: CodeCarbon 'sampling GPU power draw at 100ms intervals' and energy as 'the integration of system power draw over the inference duration'."
+  ],
+  "window_stated": [
+   "yes",
+   "Energy for the query set is 'the integration of system power draw over the inference duration': the span is stated."
+  ]
+ }
+}

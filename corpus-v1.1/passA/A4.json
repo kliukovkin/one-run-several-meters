@@ -1,0 +1,102 @@
+{
+ "id": "A4",
+ "notes": "Production fleet telemetry at Google: PSU tray power for host and accelerators, hourly average power, scaled by campus PUE (boundary=facility). if_other_sw=yes reflects the in-house fleet telemetry that collects the PSU data. Hourly averaging is stated but no raw sampling interval, so sampling=not_stated. Engine is Google's in-house stack (XLA, Pallas, Pathways), not explicitly named as the serving engine. Accelerators are TPUs; gpu_driver/cuda not stated.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "find the median Gemini Apps"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "we have developed a methodology following the"
+  },
+  "boundary": {
+   "code": "facility",
+   "quote": "Effectiveness (PUE) metric [9]. This metric includes the"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "the host and AI accelerators based on external power"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "it is based on internal telemetry deployed across Google’s AI"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "Hourly average total machine power, given by"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Hourly average total machine power, given by"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We measure over a day or longer. This is sufficiently"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "kernels [27], and Pathways [28] systems enable model"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "factored into the total energy footprint. This metric in-"
+  },
+  "regime": {
+   "code": "production",
+   "quote": "in a production environment. This paper addresses this gap"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "text prompt consumes 0.24 Wh of energy"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "Custom-built hardware: We design our TPUs from the"
+  }
+ }
+}

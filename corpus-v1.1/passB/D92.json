@@ -1,0 +1,102 @@
+{
+ "id": "D92",
+ "notes": "Mac Mini M4, energy from powermetrics (Apple PMU sensors) at 100 ms, CPU+GPU domains aggregated, integrated over runtime; boundary soc_package. Not a meter: paper argues SoC sensors over wall meters, no comparison to a meter. llama.cpp via llama-bench -p 128 -n 128 with default batch sizes, one benchmark prompt per run -> coded single_request (batching not otherwise described). llama.cpp commit hashes promised for a repository, not in the paper. No NVIDIA GPU: gpu_driver and cuda na (macOS Sequoia 15.1 and LLVM 16.0.6 stated). Final solutions benchmarked 30 times; fitness = worst of 5.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy consumption by 13.5% and runtime by 19.5% for the 1-billion-parameter model"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "For energy consumption measurements, the powermetrics [50] tool"
+  },
+  "boundary": {
+   "code": "soc_package",
+   "quote": "with minimal system overhead. The reported energy values aggregate"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "For energy consumption measurements, the powermetrics [50] tool"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "interval of 100 ms was selected to balance measurement granularity"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "interval of 100 ms was selected to balance measurement granularity"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "is derived through numerical integration of the discrete"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "power samples over the execution runtime"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Experiments conducted on a Mac Mini with Apple Silicon M4 using llama.cpp"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": "repository will include: exact commit hashes for llama.cpp and WL-"
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "-n 128, forcing the processing and generation of 128 tokens, respec-"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "energy consumption by 13.5% and runtime by 19.5% for the 1-billion-parameter model"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "dently benchmarked 30 additional times to produce the comparative"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "We employ a Mac device that incorporates the Apple Silicon M4 chip,"
+  }
+ }
+}

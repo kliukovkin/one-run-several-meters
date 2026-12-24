@@ -1,0 +1,102 @@
+{
+ "id": "D77",
+ "notes": "ASIC accelerator (MCBP) energy is from synthesis/CACTI/Ramulator/cycle simulation; the A100 baseline in the headline 31.1x ratio is measured with nvidia-smi. Coded modeled per the simulated-accelerator rule; interface flags, engine, idle, repeats and gpu_class describe the measured A100 baseline. idle: GPU dynamic power = active minus idle. sampling interval of nvidia-smi and how GPU power becomes energy are not stated (coded na because kind=modeled). cudaEvent is named for execution time only, not for energy integration, so time_source=no. Headline metric is GOPS/W and energy-efficiency ratios.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "achieves 9.43× speed up and 31.1× higher energy efficiency than"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "modeled",
+   "quote": "custom cycle-level simulator to evaluate end-to-end performance."
+  },
+  "boundary": {
+   "code": "modeled",
+   "quote": "lize Synopsys DC on TSMC 28nm CMOS technology to estimate"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "nvidia-smi; dynamic power is computed as the difference between"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "na",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "na",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "na",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "na",
+   "quote": ""
+  },
+  "engine": {
+   "code": "trtllm",
+   "quote": "SOTA TensorRT-LLM [66]. To exclude the software overhead, we"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "nvidia-smi; dynamic power is computed as the difference between"
+  },
+  "regime": {
+   "code": "assumed",
+   "quote": "custom cycle-level simulator to evaluate end-to-end performance."
+  },
+  "metric": {
+   "code": "other",
+   "quote": "22740 GOPS/W, which is 31.1×, 35×, 5.2× and 3.2× higher than"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "measure execution time with cudaEvent, isolating GPU execution"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "active and idle states. Each experiment is run 2k times, discarding"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "GPU comparison We run benchmarks on Nvidia A100 with"
+  }
+ }
+}

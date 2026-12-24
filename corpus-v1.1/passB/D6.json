@@ -1,0 +1,102 @@
+{
+ "id": "D6",
+ "notes": "Joulescope JS110 is an external DC analyzer in series between the Raspberry Pi 4 and its power supply: coded board_rails (in-line DC, whole device) plus if_ext_meter yes; it is not an AC wall reading. Two rates are stated: power sampled at 2 MHz (0.0005 ms, coded), accumulated energy recorded at 2 Hz (500 ms). Clocks of the Pi and the recording computer were synchronized (method not given). 'Multiple runs' without a count, so repeats=no. CPU-only inference on an edge SoC board: gpu_class edge rather than none. One-at-a-time requests are implied by per-query energy and sequential evaluation, not stated literally. J/token is the RQ1 headline; J/response is also reported.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "we computed the average energy consumption (Joules per token) for all model"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We measure the energy consumption of quantized LLM inference using Joulescope (JS110) [35],"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "ries between the Raspberry Pi 4 and its power"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "external hardware-based power meter, as our primary energy measurement tool. Unlike software-"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "telemetry and hardware support for edge devices, making them unsuitable for our study. Both"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "Its sampling frequency of the power consumption is 2 MHz, and we recorded the accumulated"
+  },
+  "sampling_value_ms": {
+   "code": "0.0005",
+   "quote": "Its sampling frequency of the power consumption is 2 MHz, and we recorded the accumulated"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "energy consumption at 2 Hz. The Joulescope software, running on a laptop, records and visualizes"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "and accuracy metrics per inference operation. To ensure statistical robustness, we aggregated"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "framework [50], which serves as a high-level abstraction of llama.cpp [47], a highly optimized C++-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "and used the average value to subtract the baseline energy consumption from our measurements."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "During inference, models were evaluated sequentially per dataset, with continuous power logging."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "we computed the average energy consumption (Joules per token) for all model"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "with inference execution, we synchronized clocks between the RPi and the recording computer."
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "measurements across multiple runs for each model variant. The data is categorized by model"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "core Cortex-A72 (ARM v8) CPU at 1.5 GHz and"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "D30",
+ "notes": "Headline is carbon (gCO2e per prompt, % reduction): GPU/CPU power measured with pyNVML/RAPL, SSD/DRAM power from spec sheets, plus modeled embodied carbon and grid CI; coded mixed. Embodied carbon is modeled. Text is the arXiv v3 layout.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": ""
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "we first measure the power of every server component when"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "The CPU power is measured using a RAPL tool [8] and GPU power is"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "measured using pyNVML [61] every 1 ms."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "The CPU power is measured using a RAPL tool [8]"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "measured using pyNVML [61] every 1 ms."
+  },
+  "sampling_value_ms": {
+   "code": "1",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "first computes the total energy consumption using the timing and latency measurements"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "we record the performance and carbon emissions of 500 prompts"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "system is built on top of LMCache [45], which includes vLLM [34] and continuous batching [78]"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "The request follows a Poisson"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "gCO2e/prompt"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "Experiments are conducted on a system with 4\u00d7 NVIDIA L40 GPUs"
+  }
+ }
+}

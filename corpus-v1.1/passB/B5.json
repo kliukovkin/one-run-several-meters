@@ -1,0 +1,102 @@
+{
+ "id": "B5",
+ "notes": "GPU-only, NVML power sampled at a claimed 1 ms and integrated between prefill_start and prefill_end markers. idle coded excluded_by_window because integration is restricted to the active prefill phase; idle or baseline power is never discussed explicitly (not_stated is the alternative). prefill_end is the completion of the first token, so the prefill figure includes one decode step. Output-token energy is derived by subtracting the prefill energy of a separate run from the total. time_source no: samples are 'timestamp-aligned' with engine events but no clock is named. repeats no: single run per context length is stated. RAPL is mentioned only as unavailable. Both HF Transformers and vLLM give headline numbers; no versions stated. Cloud (virtualised) environment is implied.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "112,000 tokens, the vLLM engine processed the Llama-3.1 input in"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "power draw via the NVIDIA Management Library (NVML) at a high-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "approach of Caravaca et al. [2], focusing on the GPU as the pri-"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "power draw via the NVIDIA Management Library (NVML) at a high-"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": "CPU/DRAM telemetry (e.g., RAPL) is often restricted in virtualised"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "resolution 1ms sampling rate, consistent with NVML’s documented"
+  },
+  "sampling_value_ms": {
+   "code": "1",
+   "quote": "resolution 1ms sampling rate, consistent with NVML’s documented"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "the context-processing phase. This allows us to integrate power"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "(prefill_start and prefill_end). In our benchmarks, the latter denotes"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "We utilise two distinct inference engines as our experimental groups:"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "over precisely defined intervals to calculate"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "istic (fixed synthetic inputs, greedy decoding, no batching), each"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Fig. 1. Energy Intensity (𝑚𝐽 /𝑇 𝑜𝑘) across context lengths."
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "is timestamp-aligned with the inference engine’s event markers"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "context length is measured in a single run; prior work on similar"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "conducted on NVIDIA A100 (80GB) instances across two model fam-"
+  }
+ }
+}

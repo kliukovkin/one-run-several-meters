@@ -1,0 +1,102 @@
+{
+ "id": "C8",
+ "notes": "Three power interfaces with different scopes: RTX 4050 laptop = nvidia-smi GPU power at 100 ms; RPi 5 + Hailo-10H = INA219 on PMIC rails at 1 kHz (whole system); S24 Ultra = Android BatteryManager per iteration (device battery, caveated); iPhone energy not reported. Boundary coded as the widest headline one (INA219 whole-system rails = board_rails). sampling_value_ms is for nvidia-smi (INA219 would be 1). if_ext_meter=yes rests on the INA219 current sensor; the paper does not say whether it is an added external board. Internal inconsistencies: Table 5 labels RTX power 'system', Table 9 and Sec. 5.4 say GPU-level; Table 1 gives RPi idle ~3.5 W, above the 1.87 W average 'whole-system' power under load. Idle power is listed in Table 1, not subtracted and not discussed as baseline. Energy/token = Pavg x decode time, so prefill energy is excluded although Pavg is over inference duration. Engine versions given for MLC-LLM, MLX, HailoRT, not for vLLM or hailo-ollama.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "Energy per token stabilises at 297 ± 7 mJ across warm runs."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "decoding, we measure throughput, latency, power, and thermal behaviour. For"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "PMIC rails via an INA219 at 1 kHz; this reflects total system draw rather than isolated NPU power,"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "nvidia-smi logs GPU power, utilisation, and temperature at 100 ms. Runs were conducted on"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "an INA219 current sensor on the PMIC supply rails, reflecting whole-system draw rather than isolated"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "BatteryManager and HealthService APIs per iteration, with absolute accuracy caveated."
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "nvidia-smi logs GPU power, utilisation, and temperature at 100 ms. Runs were conducted on"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "100 ms intervals, capturing GPU-level draw with reasonable accuracy. The RPi 5 + Hailo-10H uses"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "sensor for more precise power measurement, investigate duty-cycling and active cooling strategies"
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Pavg · tdecode /Ndecode"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Mean system power draw over inference duration"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "Framework heterogeneity. Each platform uses a different inference framework (vLLM, MLC-"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "MLC-LLM 0.1.0"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "The RTX 4050 laptop serves the model via vLLM with the PyTorch backend on CUDA 12.1;"
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "System idle power ∼15 W; GPU idle power ∼2 W per nvidia-smi."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "all iterations, representing realistic interactive assistant usage where queries arrive consecutively."
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "energy per token of 270.5 mJ (Hailo-10H) versus 297.3 mJ (RTX 4050). The S24 Ultra’s fuel-gauge-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "Wall-clock duration of the decode phase"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "258-token prompt over 20 warm-condition iterations per device under greedy"
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "a laptop with NVIDIA RTX 4050 GPU, using a standardised prompt and uniform metric collection"
+  }
+ }
+}

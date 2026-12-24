@@ -1,0 +1,102 @@
+{
+ "id": "D91",
+ "notes": "Energy-efficiency headline (tokens/sec/Watt) mixes measured power of A6000/A100/i7 from unnamed 'profiling tools' with AMD Vivado power estimates for C HLS and HADES; the 159.66x/117.95x ratios therefore combine a measured GPU figure and a modeled (Vivado) accelerator figure, coded mixed. Only the verification phase is evaluated. Profiling tools unnamed, so if_other_sw yes and boundary not_stated. Engine: software speculative decoding in DeepSpeed (also gpt-fast mentioned); unclear which produced the GPU verification numbers.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "The verification tokens/sec/Watt are plotted in Figure 3."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "consumption for A6000, A100, i7-12700k, and AMD Vivado"
+  },
+  "boundary": {
+   "code": "not_stated",
+   "quote": "used profiling tools to measure the real-time power"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "used profiling tools to measure the real-time power"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "other",
+   "quote": "implement in the Microsoft DeepSpeed library [12]. We use the"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "We set the batch size to 1 and use"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "159.66x and 117.95x better tokens/sec/Watt than A6000, A100,"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "We evaluate the verification performance with A100, A6000,"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "A8",
+ "notes": "MLPerf Power methodology plus analysis of 1,841 MLPerf submissions (authors' consortium rules; data measured by submitters). Coded for the LLM inference figures (Fig. 7: GPT-J, Llama2-70b datacenter, J/Sample; Llama2 111.4 J/Sample). Boundary/idle/energy_method follow the inference methodology (SPEC analyzer, active portion); training/HPC uses IPMI/Redfish/PDU telemetry (hence if_bmc yes) with estimated switch power, not LLM inference. GPU tooling (NVML etc.) and engines are not mentioned. Regime (offline/server) of the Fig. 7 LLM numbers is not stated; Figs 8 and 10 use offline but are not LLM figures. Tokens converted to samples via estimated median sequence length. gpu_class is that of the LLM systems; the paper as a whole also covers edge and tiny.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "While our largest benchmarked LLM Llama2"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "suite to collect 1,841 reproducible measurements from 60 systems"
+  },
+  "boundary": {
+   "code": "wall_ac",
+   "quote": "SPEC-approved power analyzer through PTD (Power-Thermal"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "the submitter’s own telemetry systems, such as IPMI [48]"
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "SPEC-approved power analyzer through PTD (Power-Thermal"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "We also specify minimum measurement"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "We then average the power over the duration of"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "the active portion of the workload. By aligning power mea-"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "the active portion of the workload. By aligning power mea-"
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "consumes 111.4 J/Sample at 70B parameters, current models"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "process begins with an NTP (Network Time Protocol) sync"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "per inference sample and workload computation size for each"
+  }
+ }
+}

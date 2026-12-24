@@ -1,0 +1,102 @@
+{
+ "id": "D119",
+ "notes": "Energy = average NVML GPU power x median prompt execution time (per prompt, 150 tokens); carbon is modeled from it, energy is measured. Headline unit ambiguous: per-prompt J (Fig. 1b) and J/token (Figs. 2b, 3b) both prominent; coded j_per_request. RTX6000 Ada is workstation = datacenter per v1.2. Two-column layout: quotes are single-line fragments.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We use NVML [22] to measure the"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We use NVML [22] to measure the"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "on GPU power consumption. We use NVML [22] to measure the"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We use NVML [22] to measure the"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "GPU’s power every 100 ms."
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "GPU’s power every 100 ms."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "a prompt is the product of the average GPU power (𝑃prompt ) and"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "the execution time of the prompt (𝑡 prompt ):"
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "size), including both per-query and per-token measurement in the"
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "Energy consumption. Figure 1b shows the energy consump-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "different types of GPUs: a latest-generation Nvidia RTX6000 Ada"
+  }
+ }
+}

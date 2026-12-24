@@ -1,0 +1,102 @@
+{
+ "id": "B20",
+ "notes": "Boundary is inconsistent in the paper: Fig. 3 (headline per-request energy) says GPU, CPU, RAM and the setup uses CodeCarbon for GPU+CPU with heuristic RAM, but Section 5.1 says TGI energy was tracked via nvml, Section 6 calls the 1.2e-1 Wh baseline GPU energy, and the limitations say measurements focus on GPU only; Figs. 1-2 are GPU only. Widest stated boundary coded. Engines: Transformers (static batching, sequential) and TGI; only the TGI version is given. Idle: 120 W idle GPU power is quoted as typical, no procedure and no subtraction; not_stated is the alternative. Regime: single requests, static batches and arrival patterns. Decode energy is obtained by differencing full-generation and prefill runs. The 10 repeats are stated for the Section 2 setup, not explicitly for TGI runs.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "7R13 CPU cores, with no co-scheduled jobs. GPU and CPU energy were measured using the"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "7R13 CPU cores, with no co-scheduled jobs. GPU and CPU energy were measured using the"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "request (GPU, CPU, RAM) under"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "CodeCarbon library (Courty et al., 2024), which leverages NVML and pyRAPL for real-time"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "CodeCarbon library (Courty et al., 2024), which leverages NVML and pyRAPL for real-time"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": "energy monitoring, while RAM energy was estimated via a CodeCarbon heuristic 1 based on CPU"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "CodeCarbon library (Courty et al., 2024), which leverages NVML and pyRAPL for real-time"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "by generating a single token, and obtain decode as the difference between the full generation and the"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "handling) to Hugging Face’s text-generation-inference (TGI) server (with burst-mode"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "using Hugging Face’s text-generation-inference (TGI) server (v3.3.4). TGI enables"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "GPU idle power remains non-negligible - typically around 120 W even when no kernel is running"
+  },
+  "regime": {
+   "code": "multiple",
+   "quote": "We evaluated the per-request energy consumption under different inter-arrival patterns:"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "constant spacing of 500 ms reduces energy to as low as 1.1 × 10−3 Wh per request, corresponding"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "count and usage duration. Latency was recorded at the CUDA kernel level."
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "For each configuration, we repeated the same request 10 times and report the average energy and"
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "All runs were conducted on a dedicated NVIDIA H100 SXM GPU (80GB) and 8 AMD EPYC"
+  }
+ }
+}

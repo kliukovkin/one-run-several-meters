@@ -1,0 +1,102 @@
+{
+ "id": "C6",
+ "notes": "Android: polls os.BatteryManager current and voltage every 50 ms (the OS interface updates every 250 ms); sampling coded 50. iOS: Xcode energy gauge (relative power without units, needs developer mode), used for evaluation only. LLM decoding runs on the phone CPU, so gpu_driver/cuda are essentially not applicable; coded not_stated. No idle/baseline treatment is mentioned. Phones run unplugged. Figure 4/Table 4 report whole-device power; which phases are inside the fixed-length energy (J) totals is less explicit than the decode-phase focus. No repeat count stated.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "MNN-AECS cuts down energy use by 23%"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "energy evaluation testbed to measure energy and speed of"
+  },
+  "boundary": {
+   "code": "device_battery",
+   "quote": "able from Java via android.os.BatteryManager. The OS inter-"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "able from Java via android.os.BatteryManager. The OS inter-"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "ing more precise, we probe BatteryManager every 50 ms so"
+  },
+  "sampling_value_ms": {
+   "code": "50",
+   "quote": "ing more precise, we probe BatteryManager every 50 ms so"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "voltage in a separate profiling thread to calculate energy,"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "Thus, we focus on decode phase energy optimization,"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "MNN, llama.cpp, executorch, mllm, and MediaPipe across 5"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "1 user and thus processes 1 query at a time (i.e., batch size ="
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Metrics. 4 major metrics are compared: energy (mJ/token),"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "iOS devices on 5 popular LLMs of various sizes. Compared"
+  }
+ }
+}

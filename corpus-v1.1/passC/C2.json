@@ -1,0 +1,102 @@
+{
+ "id": "C2",
+ "coder": "OpenAI Codex (GPT-6)",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "the Apple M3 Ultra achieving up to 23× higher energy efficiency (tokens/joule)"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": "09388, https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct"
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "powermetrics utility to sample SoC power draw."
+  },
+  "boundary": {
+   "code": "soc_package",
+   "quote": "powermetrics utility to sample SoC power draw."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "PyNVML energy counters at 100ms intervals."
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "powermetrics utility to sample SoC power draw."
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "PyNVML energy counters at 100ms intervals."
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "PyNVML energy counters at 100ms intervals."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Total energy was derived\n      by integrating"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "power consumption over the duration of the inference task"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "TensorRT-LLM v1.1.0 [9] on\nthe Nvidia platform and MLX v0.30.6 [6] on Apple Silicon."
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "TensorRT-LLM v1.1.0 [9] on\nthe Nvidia platform and MLX v0.30.6 [6] on Apple Silicon."
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "excluded_by_window",
+   "quote": "power consumption over the duration of the inference task"
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": "bound at batch size 1, the newer architecture provides a throughput gain"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "Energy Efficiency (Tokens/Joule)"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "Time-To-First-Token (TTFT): The wall-clock latency (ms) from request"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "We report the average of three consecutive timed runs"
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "tokens per joule than the RTX 5090. This stems directly from the System-on-"
+  }
+ }
+}

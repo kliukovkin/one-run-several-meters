@@ -1,0 +1,102 @@
+{
+ "id": "D5",
+ "notes": "GPU energy via the zeus library on one A100 80GB. Headline is cumulative energy in Wh (31% reduction vs random routing). Eq. 1 defines energy as an integral of power, but the implementation only says zeus is used, so energy_method=tool_default. CUDA 12.2 is stated; no driver version. 'Python time module' is used for latency only.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "ing cumulative energy consumption by 31%. Finally, we evaluated"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "We measure actual GPU power draw in watt-hours for di-"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "rectly via GPU power monitoring (§5)."
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "rect optimization of actual resource consumption using the zeus"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "rect optimization of actual resource consumption using the zeus"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "The system tracks energy consumption and latency from the"
+  },
+  "engine": {
+   "code": "transformers",
+   "quote": "compatible models using the transformers [16] library in con-"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "GPU with 80 GB VRAM (CUDA 12.2), and an AMD EPYC 9354P"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "istics, we process each request independently (batch_size = 1)"
+  },
+  "metric": {
+   "code": "energy_total",
+   "quote": "total energy consumption (Wh), model selection frequency, and cu-"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": "Inference latency is measured with Python’s time mod-"
+  },
+  "repeats": {
+   "code": "yes",
+   "quote": "50 runs for each configuration by employing LinUCB."
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "22.04.5 LTS and equipped with 512 GB of RAM, an NVIDIA A100"
+  }
+ }
+}

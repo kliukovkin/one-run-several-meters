@@ -1,0 +1,102 @@
+{
+ "id": "D4",
+ "notes": "Models served include GPT-2/GPT-J (language models) plus T5 and ViT; headline 19.8x is for ViT, GPT numbers in Table V. Energy per request from NVML every 100 ms, accumulated over a time frame and divided by requests; text says 'energy is measured' and 'accumulate the periodic measurements', read as periodic energy-counter readings summed (counter_diff), but it could be power samples; ambiguous. Idle GPU energy explicitly included. Engine: HybridServe (PyTorch/Ray/Triton) vs DeepSpeed baseline both produce Table V numbers, coded multiple. Which testbed (A5000 server or T4 cluster) gives the energy table is not stated explicitly; both datacenter class. Load/arrival process for energy runs not described.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "TABLE V: Energy savings comparison (per request in mWh)."
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "we first measure the energy consumed by"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "a GPU in a time frame. Specifically, the energy is measured"
+  },
+  "sampling_value_ms": {
+   "code": "100",
+   "quote": "every 100ms using the Nvidia NVML library. We accumulate"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "counter_diff",
+   "quote": "the periodic measurements and divide the accumulated energy"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "by the number of requests that have arrived in this time frame."
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "(ii) Performance baseline: DeepSpeed [45] (version: 0.5.8)"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "(v1.11.0), Ray (v1.9.2) and Triton (r22.21). We report the"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "The energy cost also includes idle GPU energy consumption."
+  },
+  "regime": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "metric": {
+   "code": "j_per_request",
+   "quote": "system. We thus design a metric – Joules per request. To"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "has a Nvidia T4 GPU, 8 CPU threads and 128 GB memory."
+  }
+ }
+}

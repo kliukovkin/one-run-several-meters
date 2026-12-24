@@ -1,0 +1,102 @@
+{
+ "id": "D16",
+ "notes": "Carbon cost (g CO2) from CodeCarbon, which the paper says records CPU, GPU and RAM power; energy figure is reported only as CO2 (static UK grid intensity 237.6 g/kWh), so metric other. Emissions of quantised large models were scaled from 50 unquantised-prompt runs (partly scaled/estimated). Engine not named: models 'loaded in Python using the weights available on Hugging Face'. Batch size 8 stated in comparison with prior work. 95% CIs given but no stated number of runs. GPUs RTX A5000 and GeForce RTX 3090 -> mixed.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "We calculate carbon cost using the CodeCarbon li-"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "brary (Courty et al., 2024), which works by record-"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "ing the power consumption of CPU, GPU, and"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "We calculate carbon cost using the CodeCarbon li-"
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "ing the power consumption of CPU, GPU, and"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "tool_default",
+   "quote": "We calculate carbon cost using the CodeCarbon li-"
+  },
+  "window_stated": {
+   "code": "no",
+   "quote": ""
+  },
+  "engine": {
+   "code": "not_stated",
+   "quote": "Models are loaded in Python using the weights"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "fixed_batch",
+   "quote": "employ much higher batch sizes (64 vs. 8), run on"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "Router                            Emissions (grams CO2 )         Similarity Score"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "mixed",
+   "quote": "• NVIDIA GeForce RTX 3090 : 24.00 GB"
+  }
+ }
+}

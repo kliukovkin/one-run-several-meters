@@ -1,0 +1,102 @@
+{
+ "id": "D30",
+ "notes": "GreenCache: headline is carbon (gCO2e/prompt, % carbon reduction), operational part = measured energy x CI plus modeled embodied carbon. Energy: GPU power by pyNVML every 1 ms, CPU by RAPL tool; SSD and DRAM from typical spec power; energy from power x latency (TTFT) per request. Counted in scope because operational carbon derives from own measured inference energy; metric coded other (carbon per prompt). LMCache on vLLM; Poisson arrivals with Azure trace rates.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "For operational carbon emissions, we first measure the power of every server component when"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "The CPU power is measured using a RAPL tool [8] and GPU power is"
+  },
+  "boundary": {
+   "code": "gpu_cpu_sw",
+   "quote": "The CPU power is measured using a RAPL tool [8] and GPU power is"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "measured using pyNVML [61] every 1 ms."
+  },
+  "if_rapl": {
+   "code": "yes",
+   "quote": "The CPU power is measured using a RAPL tool [8]"
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "measured using pyNVML [61] every 1 ms."
+  },
+  "sampling_value_ms": {
+   "code": "1",
+   "quote": "measured using pyNVML [61] every 1 ms."
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "calculated by multiplying power, TTFT, and CI"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "serving LLM and the prompt execution latency to obtain energy consumption."
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "system is built on top of LMCache [45], which includes vLLM [34] and continuous batching [78]"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "The request follows a Poisson"
+  },
+  "metric": {
+   "code": "other",
+   "quote": "Figure 7a demonstrates that the average per-prompt carbon emissions"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "conducted on a system with 4× NVIDIA L40 GPUs and configurable SSD storage of up to 16 TB."
+  }
+ }
+}

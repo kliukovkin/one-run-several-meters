@@ -1,0 +1,68 @@
+[21:44:03] === E1 core night3: grid v1 sha256 a5bd0ee41d9e
+[21:44:03] model glm-4-9b-0414-awq is out of the grid: no AWQ-INT4 build of GLM-4-9B-0414 on the Hugging Face Hub on 2026-12-22 (the BF16 original, zai-org/GLM-4-9B-0414, is ~18 GB and does not fit 16 GB); protocol section 5 keeps it only if it loads cleanly
+[21:44:03] plan: 46 cells in 9 launches, about 3.8 h; order: no-engine > qwen3-1.7b-bf16 > qwen3-8b-fp8 > qwen3-1.7b-bf16 > qwen3-4b-bf16 > llama-3.1-8b-fp8 > qwen3-8b-awq > qwen3-1.7b-bf16 > no-engine
+[21:44:04] NVML energy counter: yes
+[21:44:04] SM clocks reset (-rgc) at the start
+[21:44:04] meters: /mnt/c/e1/venv/Scripts/python.exe C:\e1\core\meters.py --dir C:\e1\core\night3 --port COM3 --shelly-json C:\e1\shelly\find.json --wire-ma 9500 --gap-s 5
+[21:49:22] noengine-0: counter 16.8 W, wall 68.7 W []
+[21:49:22] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[21:49:51] model qwen3-1.7b-bf16 up in 28.7 s: KV 10.54 GiB, 89600 tokens, max concurrency 64
+[21:53:55] sentinel-0: 0.102661 J/tok counter, 0.100365 DC, 0.152468 wall, 2384 tok/s, R_a 1.02288, batch 15.72, err 0 []
+[21:57:56] qwen3-1.7b-bf16/c16/o1024: 0.102399 J/tok counter, 0.100169 DC, 0.150901 wall, 2345 tok/s, R_a 1.02226, batch 15.95, err 0 []
+[22:01:49] qwen3-1.7b-bf16/c1/o128: 1.17717 J/tok counter, 1.151601 DC, 1.684365 wall, 206 tok/s, R_a 1.0222, batch 0.99, err 0 []
+[22:05:43] qwen3-1.7b-bf16/open30: 0.131817 J/tok counter, 0.128752 DC, 0.195214 wall, 1767 tok/s, R_a 1.02381, batch 10.47, err 0 []
+[22:09:38] qwen3-1.7b-bf16/cmax/o128: 0.053446 J/tok counter, 0.052673 DC, 0.079104 wall, 5454 tok/s, R_a 1.01467, batch 62.17, err 0 []
+[22:13:31] qwen3-1.7b-bf16/c16/o128: 0.10393 J/tok counter, 0.101682 DC, 0.154347 wall, 2378 tok/s, R_a 1.02211, batch 15.74, err 0 []
+[22:18:50] qwen3-1.7b-bf16/idle: None J/tok counter, None DC, None wall, 0 tok/s, R_a 1.53087, batch None, err 0 []
+[22:22:53] qwen3-1.7b-bf16/cmax/o1024: 0.053966 J/tok counter, 0.053014 DC, 0.079571 wall, 5185 tok/s, R_a 1.01795, batch 63.86, err 0 []
+[22:26:51] qwen3-1.7b-bf16/c1/o1024: 1.181759 J/tok counter, 1.156413 DC, 1.689926 wall, 207 tok/s, R_a 1.02192, batch 0.99, err 0 []
+[22:30:44] qwen3-1.7b-bf16/open10: 0.330732 J/tok counter, 0.321913 DC, 0.491376 wall, 638 tok/s, R_a 1.02739, batch 3.37, err 0 []
+[22:34:40] qwen3-1.7b-bf16/open70: 0.063699 J/tok counter, 0.062576 DC, 0.094145 wall, 4285 tok/s, R_a 1.01795, batch 33.75, err 0 []
+[22:35:01] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-8B-FP8 --revision 220b46e3b2180893580a4454f21f22d3ebb187d3 --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[22:35:32] model qwen3-8b-fp8 up in 31.4 s: KV 4.95 GiB, 28672 tokens, max concurrency 22
+[22:39:39] qwen3-8b-fp8/open70: 0.261425 J/tok counter, 0.25522 DC, 0.377962 wall, 900 tok/s, R_a 1.02431, batch 11.98, err 0 []
+[22:43:33] qwen3-8b-fp8/cmax/o128: 0.217679 J/tok counter, 0.213273 DC, 0.313268 wall, 1168 tok/s, R_a 1.02066, batch 17.77, err 0 []
+[22:47:27] qwen3-8b-fp8/open30: 0.528071 J/tok counter, 0.514935 DC, 0.76479 wall, 421 tok/s, R_a 1.02551, batch 5.0, err 0 []
+[22:51:22] qwen3-8b-fp8/c1/o128: 2.447492 J/tok counter, 2.38762 DC, 3.531884 wall, 91 tok/s, R_a 1.02508, batch 0.97, err 0 []
+[22:55:28] qwen3-8b-fp8/cmax/o1024: 0.188942 J/tok counter, 0.184896 DC, 0.272289 wall, 1295 tok/s, R_a 1.02188, batch 17.96, err 0 []
+[22:59:29] qwen3-8b-fp8/c1/o1024: 2.427497 J/tok counter, 2.368859 DC, 3.508978 wall, 91 tok/s, R_a 1.02475, batch 1.0, err 0 []
+[23:03:35] qwen3-8b-fp8/c16/o1024: 0.203137 J/tok counter, 0.198811 DC, 0.293725 wall, 1180 tok/s, R_a 1.02176, batch 15.96, err 0 []
+[23:07:29] qwen3-8b-fp8/c16/o128: 0.236238 J/tok counter, 0.231359 DC, 0.342375 wall, 1039 tok/s, R_a 1.02109, batch 15.8, err 0 []
+[23:11:23] qwen3-8b-fp8/open10: 1.322057 J/tok counter, 1.281013 DC, 1.951851 wall, 140 tok/s, R_a 1.03204, batch 1.57, err 0 []
+[23:16:42] qwen3-8b-fp8/idle: None J/tok counter, None DC, None wall, 0 tok/s, R_a 1.53925, batch None, err 0 []
+[23:17:04] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[23:17:32] model qwen3-1.7b-bf16 up in 28.2 s: KV 10.54 GiB, 89600 tokens, max concurrency 64
+[23:21:36] sentinel-1: 0.102948 J/tok counter, 0.100675 DC, 0.152918 wall, 2382 tok/s, R_a 1.02257, batch 15.78, err 0 []
+[23:21:58] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-4B --revision 1cfa9a7208912126459214e8b04321603b3df60c --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[23:22:23] model qwen3-4b-bf16 up in 25.3 s: KV 6.21 GiB, 37376 tokens, max concurrency 29
+[23:27:51] qwen3-4b-bf16/idle: None J/tok counter, None DC, None wall, 0 tok/s, R_a 1.5498, batch None, err 0 []
+[23:31:57] qwen3-4b-bf16/cmax/o1024: 0.145208 J/tok counter, 0.142664 DC, 0.207738 wall, 1846 tok/s, R_a 1.01783, batch 27.92, err 0 []
+[23:35:52] qwen3-4b-bf16/cmax/o128: 0.168489 J/tok counter, 0.16593 DC, 0.240756 wall, 1687 tok/s, R_a 1.01543, batch 27.54, err 0 []
+[23:39:46] qwen3-4b-bf16/c1/o128: 2.649517 J/tok counter, 2.601663 DC, 3.702628 wall, 98 tok/s, R_a 1.01839, batch 0.98, err 0 []
+[23:43:51] qwen3-4b-bf16/c16/o1024: 0.20416 J/tok counter, 0.200244 DC, 0.291983 wall, 1241 tok/s, R_a 1.01956, batch 15.98, err 0 []
+[23:47:45] qwen3-4b-bf16/c16/o128: 0.228417 J/tok counter, 0.22413 DC, 0.326823 wall, 1155 tok/s, R_a 1.01913, batch 15.72, err 0 []
+[23:51:45] qwen3-4b-bf16/c1/o1024: 2.64298 J/tok counter, 2.596343 DC, 3.69929 wall, 99 tok/s, R_a 1.01796, batch 0.99, err 0 []
+[23:52:07] starting vLLM: ~/e1-vllm/bin/vllm serve RedHatAI/Meta-Llama-3.1-8B-Instruct-FP8 --revision 5bbe28ab517619a8766527ab71c5df1f6f162f1d --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[23:52:38] model llama-3.1-8b-fp8 up in 31.1 s: KV 5.24 GiB, 34816 tokens, max concurrency 27
+[23:56:49] llama-3.1-8b-fp8/c1/o1024: 2.40448 J/tok counter, 2.348756 DC, 3.44852 wall, 96 tok/s, R_a 1.02372, batch 1.0, err 0 []
+[00:00:53] llama-3.1-8b-fp8/c16/o1024: 0.198238 J/tok counter, 0.194211 DC, 0.285577 wall, 1254 tok/s, R_a 1.02074, batch 15.97, err 0 []
+[00:06:10] llama-3.1-8b-fp8/idle: None J/tok counter, None DC, None wall, 0 tok/s, R_a 1.51872, batch None, err 0 []
+[00:10:06] llama-3.1-8b-fp8/cmax/o128: 0.176209 J/tok counter, 0.172962 DC, 0.254076 wall, 1464 tok/s, R_a 1.01877, batch 23.66, err 0 []
+[00:13:59] llama-3.1-8b-fp8/c1/o128: 2.449369 J/tok counter, 2.388743 DC, 3.5082 wall, 95 tok/s, R_a 1.02538, batch 0.99, err 0 []
+[00:17:53] llama-3.1-8b-fp8/c16/o128: 0.226777 J/tok counter, 0.222733 DC, 0.3273 wall, 1115 tok/s, R_a 1.01816, batch 15.73, err 0 []
+[00:21:59] llama-3.1-8b-fp8/cmax/o1024: 0.148001 J/tok counter, 0.145328 DC, 0.21449 wall, 1705 tok/s, R_a 1.01839, batch 23.96, err 0 []
+[00:22:20] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-8B-AWQ --revision 4da05a8edb55c6046cce958586c33b61da07bb79 --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[00:22:51] model qwen3-8b-awq up in 31.2 s: KV 8.02 GiB, 50176 tokens, max concurrency 39
+[00:27:07] qwen3-8b-awq/cmax/o1024: 0.130732 J/tok counter, 0.128934 DC, 0.185246 wall, 2206 tok/s, R_a 1.01395, batch 35.93, err 0 []
+[00:31:01] qwen3-8b-awq/c1/o1024: 1.699711 J/tok counter, 1.666738 DC, 2.424437 wall, 145 tok/s, R_a 1.01978, batch 0.99, err 0 []
+[00:34:56] qwen3-8b-awq/c1/o128: 1.737641 J/tok counter, 1.703321 DC, 2.481756 wall, 141 tok/s, R_a 1.02015, batch 0.95, err 0 []
+[00:38:50] qwen3-8b-awq/cmax/o128: 0.179169 J/tok counter, 0.176654 DC, 0.254535 wall, 1597 tok/s, R_a 1.01424, batch 35.45, err 0 []
+[00:42:43] qwen3-8b-awq/c16/o128: 0.215513 J/tok counter, 0.212501 DC, 0.308242 wall, 1276 tok/s, R_a 1.01417, batch 15.79, err 0 []
+[00:46:43] qwen3-8b-awq/c16/o1024: 0.16715 J/tok counter, 0.16478 DC, 0.239334 wall, 1650 tok/s, R_a 1.01438, batch 15.97, err 0 []
+[00:52:03] qwen3-8b-awq/idle: None J/tok counter, None DC, None wall, 0 tok/s, R_a 1.53207, batch None, err 0 []
+[00:52:24] starting vLLM: ~/e1-vllm/bin/vllm serve Qwen/Qwen3-1.7B --revision 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e --port 8021 --host 127.0.0.1 --max-model-len 2048 --gpu-memory-utilization 0.88 --max-num-seqs 64 --no-enable-prefix-caching --seed 20261225
+[00:52:52] model qwen3-1.7b-bf16 up in 28.1 s: KV 10.54 GiB, 89600 tokens, max concurrency 64
+[00:56:56] sentinel-2: 0.103346 J/tok counter, 0.101187 DC, 0.153687 wall, 2378 tok/s, R_a 1.02134, batch 15.76, err 0 []
+[01:02:35] noengine-1: counter 17.1 W, wall 71.4 W []
+[01:02:35] COMPLETE: 46 cells of night3
+[01:02:36] SM clocks reset (-rgc) at the end

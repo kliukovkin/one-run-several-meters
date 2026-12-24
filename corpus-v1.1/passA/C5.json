@@ -1,0 +1,102 @@
+{
+ "id": "C5",
+ "notes": "Mixed hardware and boundaries: phones and laptop use an in-house ADC/sense-resistor monitor per component (headline efficiency = NPU+Mem rails; end-to-end device energy also reported, up to 11% saving); the board uses an inline USB power tester (FNB58) on total system power with idle subtracted. boundary coded board_rails (in-line DC sensing, no AC meter). if_other_sw=no because the 'in-house power monitor' is a hardware ADC monitor, not software. Idle subtraction is stated only for the board. energy_method: how energy is derived from the monitor/meter power is not described; coded meter_reading as the source is an external meter. Predicted power (random forest) is used for control, but reported efficiency results are measured. Engines: in-house framework (phones, laptop), RKLLM (board), MLC LLM for an extra GPU-backend test.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "efficiency—measured in tokens per joule of NPU and Mem"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "top is measured with an in-house power monitor that uses an"
+  },
+  "boundary": {
+   "code": "board_rails",
+   "quote": "ADC to sample the voltage drop across the current-limiting"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "yes",
+   "quote": "ter [15] to the board that measures the total system power. To"
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "meter_reading",
+   "quote": "top is measured with an in-house power monitor that uses an"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "consumed by the components active during decoding—i.e., the"
+  },
+  "engine": {
+   "code": "multiple",
+   "quote": "and the laptop and (ii) RKLLM [49] for evaluations on Orange"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "idle": {
+   "code": "subtracted",
+   "quote": "the idle power consumption of the board."
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "Hence, for an LLM inference, we account only for the power"
+  },
+  "metric": {
+   "code": "tokens_per_joule",
+   "quote": "efficiency—measured in tokens per joule of NPU and Mem"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "in §3, i.e., a high-end phone (H-phone), a laptop and a de-"
+  }
+ }
+}

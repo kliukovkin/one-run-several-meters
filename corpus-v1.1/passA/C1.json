@@ -1,0 +1,102 @@
+{
+ "id": "C1",
+ "notes": "kind=mixed: package energy/token uses powermetrics power (measured), system J/token uses an assumed 10 W taken from specifications (modeled); both are headline figures. boundary coded soc_package (the measured figure); the wider system-level figure is an assumption, so 'modeled' is arguable. energy_method: a single power value (0.47 W, called peak; table gives 413 mW average, 474 peak) times Ollama eval_duration, not a true integration of samples. time_source=yes because Ollama's timing is the named time base for energy; arguable since no underlying clock is named. Reported package power is implausibly low for GPU inference (possible units/method problem). cuda=na (Apple Silicon).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "a benchmarking framework that evaluates the energy efficiency,"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "estimated at 8–12 W from Apple’s M4 Pro thermal specifica-"
+  },
+  "boundary": {
+   "code": "soc_package",
+   "quote": "These readings represent CPU+GPU package power only,"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "powermetrics every two seconds to obtain package power,"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "powermetrics every two seconds to obtain package power,"
+  },
+  "sampling_value_ms": {
+   "code": "2000",
+   "quote": "powermetrics every two seconds to obtain package power,"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "age power during inference. Because LLM decoding is"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "• eval_duration: Time spent generating output tokens"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Inference Engine    Ollama v0.21.2 (llama.cpp)"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Inference Engine    Ollama v0.21.2 (llama.cpp)"
+  },
+  "gpu_driver": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "Idle baseline                   237              30                267"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "ence only. Batched inference, which is common in production"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "We provide per-token"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "precision timing for each inference call via its HTTP API:"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "(Model Mac16,8) fitted with the M4 Pro chip. Table I lists the"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "C3",
+ "notes": "Headline unit is Wh per million output tokens (also J per output token mentioned); coded j_per_token as a per-token energy. idle: no baseline treatment stated; limitations mention steady-state performance but no energy window trimming, so not_stated. Sampling interval appears only symbolically (delta t), value not given. Driver given as '570.x or later'. Workloads mix Poisson arrivals and concurrency sweeps, coded arrival_process.",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy consumption across three workloads: RAG, multi-LoRA"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "vLLM [7] and AIPerf [8], we measure throughput, latency, and"
+  },
+  "boundary": {
+   "code": "gpu_only",
+   "quote": "GPU power only, excluding CPU/memory/cooling overhead (20–"
+  },
+  "if_nvml": {
+   "code": "yes",
+   "quote": "metrics via AIPerf’s integration with NVIDIA DCGM [25] and"
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_other_sw": {
+   "code": "no",
+   "quote": ""
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "where P (ti ) is power at sample i, ∆t is the sampling interval, and"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "where P (ti ) is power at sample i, ∆t is the sampling interval, and"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We compute energy consumption per run as:"
+  },
+  "engine": {
+   "code": "vllm",
+   "quote": "Inference Engine. All models are served using vLLM 0.12 [7],"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Inference Engine. All models are served using vLLM 0.12 [7],"
+  },
+  "gpu_driver": {
+   "code": "stated",
+   "quote": "setups). We configure all instances with NVIDIA driver version"
+  },
+  "cuda": {
+   "code": "stated",
+   "quote": "570.x or later, CUDA 12.9, and cuDNN 9.x, which are required"
+  },
+  "idle": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "regime": {
+   "code": "arrival_process",
+   "quote": "Request arrival pattern: open-loop Poisson arrivals with a"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "Energy. Joules per output token and Wh per million output"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "consumer",
+   "quote": "We run all experiments on bare-metal consumer GPUs rented"
+  }
+ }
+}

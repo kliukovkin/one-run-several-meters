@@ -1,0 +1,102 @@
+{
+ "id": "C1",
+ "notes": "Two separate headline figures: package-level mJ/token (powermetrics) and system-level J/token using an assumed ~10 W taken from Apple thermal specifications, hence kind=mixed. The headline cross-platform claim (30-40x) rests on the assumed system power. boundary coded for the measured figure (soc_package); the wider system figure is modeled. energy_method is not a true integration: a single constant (0.47 W, called both 'measured peak' and 'sustained' power) is multiplied by per-token latency; power_integration is the closest code. Table III gives average 413 mW and peak 474 mW. Idle baseline (267 mW) is reported but no subtraction is described. time_source=yes because Ollama's per-call eval_duration timer is named and enters the energy formula; no clock check or alignment with powermetrics is described. 'Over 1,500 runs' counts prompts, not repetitions per configuration. gpu_driver/cuda na on Apple Silicon (macOS 15.4 is stated).",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "energy per token than larger models (7–9B). Pareto analysis"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "mixed",
+   "quote": "estimated at 8–12 W from Apple’s M4 Pro thermal specifica-"
+  },
+  "boundary": {
+   "code": "soc_package",
+   "quote": "These readings represent CPU+GPU package power only,"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "zeus-apple-silicon library or hardware wall-power"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "powermetrics every two seconds to obtain package power,"
+  },
+  "sampling": {
+   "code": "stated",
+   "quote": "powermetrics every two seconds to obtain package power,"
+  },
+  "sampling_value_ms": {
+   "code": "2000",
+   "quote": "powermetrics every two seconds to obtain package power,"
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": "meters for finer-grained, validated measurements."
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Energy per token is computed by pairing hardware power"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "• eval_duration: Time spent generating output tokens"
+  },
+  "engine": {
+   "code": "ollama_llamacpp",
+   "quote": "Ollama v0.21.2 (llama.cpp)"
+  },
+  "engine_version": {
+   "code": "stated",
+   "quote": "Ollama v0.21.2 (llama.cpp)"
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "measured_not_subtracted",
+   "quote": "Idle baseline                   237              30                267"
+  },
+  "regime": {
+   "code": "single_request",
+   "quote": "Concurrent inference. We evaluate single-request infer-"
+  },
+  "metric": {
+   "code": "j_per_token",
+   "quote": "measurements show 0.09–0.25 J/token (system-level) for 3–"
+  },
+  "time_source": {
+   "code": "yes",
+   "quote": "precision timing for each inference call via its HTTP API:"
+  },
+  "repeats": {
+   "code": "no",
+   "quote": "this protocol produced over 1,500 individual inference records"
+  },
+  "gpu_class": {
+   "code": "edge",
+   "quote": "(Model Mac16,8) fitted with the M4 Pro chip. Table I lists the"
+  }
+ }
+}

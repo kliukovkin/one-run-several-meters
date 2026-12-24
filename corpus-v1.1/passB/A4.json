@@ -1,0 +1,102 @@
+{
+ "id": "A4",
+ "notes": "Comprehensive headline 0.24 Wh per median text prompt includes PUE (fleet average 1.09 applied as a multiplier); narrower \"Existing Approach\" gives 0.10 Wh for accelerators only. Tray power is taken from PSU telemetry; only hourly averaging of power is stated, not the telemetry sampling interval, so sampling = not_stated (3600000 ms would be the aggregation interval). Accelerators are not named in the measurement section (TPUs described as Google's co-designed hardware), so gpu_driver and cuda = na. Engine is Google's in-house serving stack (XLA/Pallas/Pathways mentioned). PSU telemetry is internal, so if_ext_meter = no despite the wording \"external power supply units\".",
+ "fields": {
+  "in_scope": {
+   "code": "yes",
+   "quote": "text prompt consumes 0.24 Wh of energy—a figure substantially lower than many public estimates. We also show that"
+  },
+  "read_depth": {
+   "code": "full",
+   "quote": ""
+  },
+  "kind": {
+   "code": "measured",
+   "quote": "computer. This result is based on direct measurements"
+  },
+  "boundary": {
+   "code": "facility",
+   "quote": "energy. This overhead is captured by the Power Usage"
+  },
+  "if_nvml": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_rapl": {
+   "code": "no",
+   "quote": ""
+  },
+  "if_bmc": {
+   "code": "yes",
+   "quote": "to serve those jobs) to measure power supply unit (PSU)"
+  },
+  "if_ext_meter": {
+   "code": "no",
+   "quote": "the host and AI accelerators based on external power"
+  },
+  "if_other_sw": {
+   "code": "yes",
+   "quote": "it is based on internal telemetry deployed across Google’s AI"
+  },
+  "sampling": {
+   "code": "not_stated",
+   "quote": "Hourly average power consumed by the host"
+  },
+  "sampling_value_ms": {
+   "code": "null",
+   "quote": ""
+  },
+  "ext_validation": {
+   "code": "no",
+   "quote": ""
+  },
+  "energy_method": {
+   "code": "power_integration",
+   "quote": "Hourly average total machine power, given by"
+  },
+  "window_stated": {
+   "code": "yes",
+   "quote": "We measure over a day or longer. This is sufficiently"
+  },
+  "engine": {
+   "code": "other",
+   "quote": "kernels [27], and Pathways [28] systems enable model"
+  },
+  "engine_version": {
+   "code": "not_stated",
+   "quote": ""
+  },
+  "gpu_driver": {
+   "code": "na",
+   "quote": ""
+  },
+  "cuda": {
+   "code": "na",
+   "quote": ""
+  },
+  "idle": {
+   "code": "included_deliberately",
+   "quote": "factored into the total energy footprint. This metric in-"
+  },
+  "regime": {
+   "code": "production",
+   "quote": "instrumentation of Google’s AI infrastructure for serving the Gemini AI assistant, we find the median Gemini Apps"
+  },
+  "metric": {
+   "code": "wh_per_query",
+   "quote": "prompt in May 2025 is 0.24 Wh. As Table 1 and Figure 3 show,"
+  },
+  "time_source": {
+   "code": "no",
+   "quote": ""
+  },
+  "repeats": {
+   "code": "no",
+   "quote": ""
+  },
+  "gpu_class": {
+   "code": "datacenter",
+   "quote": "serving AI computer deployed in the data center, which includes"
+  }
+ }
+}

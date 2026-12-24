@@ -1,0 +1,1245 @@
+{
+ "plan": {
+  "version": 1,
+  "note": "E1 reader controls asked by the review of draft v0.1 (council-draft-v0.1-2026-12-22.md). Frozen with the commit that adds it; a change is a new version and is said in roadmap-updates.md section 16.",
+  "seed": 20261223,
+  "window_s": 60,
+  "warm_s": 30,
+  "lead_s": 3,
+  "victim_lead_s": 2,
+  "tail_s": 1.5,
+  "gap_s": 5,
+  "cool_s": 20,
+  "smoke": {
+   "window_s": 10,
+   "warm_s": 10,
+   "gap_s": 2,
+   "cool_s": 5,
+   "reps": 1
+  },
+  "safety": {
+   "wire_ma": 9500,
+   "pmd_gap_s": 5,
+   "gpu_temp_c": 87,
+   "disk_free_gb": 5
+  },
+  "tool_versions": {
+   "codecarbon": "3.3.3",
+   "zeus": "0.17.0"
+  },
+  "modes": {
+   "none": {
+    "cell": 1,
+    "victim": "ends",
+    "what": "no second reader"
+   },
+   "a10": {
+    "cell": 1,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 10
+    }
+   },
+   "a100": {
+    "cell": 1,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 100
+    }
+   },
+   "poll-none": {
+    "cell": 1,
+    "victim": "poll20",
+    "what": "the 6 December victim (GetPowerUsage every 20 ms), no second reader"
+   },
+   "poll-a10": {
+    "cell": 1,
+    "victim": "poll20",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 10
+    }
+   },
+   "poll-a100": {
+    "cell": 1,
+    "victim": "poll20",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 100
+    }
+   },
+   "a7": {
+    "cell": 2,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 7
+    }
+   },
+   "a13": {
+    "cell": 2,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 13
+    }
+   },
+   "a37": {
+    "cell": 2,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "periodic",
+     "hz": 37
+    }
+   },
+   "j10": {
+    "cell": 2,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "jitter",
+     "hz": 10
+    }
+   },
+   "j100": {
+    "cell": 2,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "jitter",
+     "hz": 100
+    }
+   },
+   "p10": {
+    "cell": 2,
+    "victim": "ends",
+    "reader": {
+     "kind": "aggressor",
+     "sched": "poisson",
+     "hz": 10
+    }
+   },
+   "self10": {
+    "cell": 3,
+    "victim": "self",
+    "hz": 10,
+    "what": "one process, reads the counter itself at 10 Hz"
+   },
+   "self100": {
+    "cell": 3,
+    "victim": "self",
+    "hz": 100,
+    "what": "one process, reads the counter itself at 100 Hz"
+   },
+   "smi-l1": {
+    "cell": 4,
+    "victim": "ends",
+    "reader": {
+     "kind": "tool",
+     "tool": "smi-l1"
+    }
+   },
+   "smi-q100": {
+    "cell": 4,
+    "victim": "ends",
+    "reader": {
+     "kind": "tool",
+     "tool": "smi-q100"
+    }
+   },
+   "smi-once": {
+    "cell": 4,
+    "victim": "ends",
+    "reader": {
+     "kind": "tool",
+     "tool": "smi-once"
+    },
+    "what": "the queue runner's own one-shot status query, once a second"
+   },
+   "codecarbon": {
+    "cell": 4,
+    "victim": "ends",
+    "reader": {
+     "kind": "tool",
+     "tool": "codecarbon"
+    }
+   },
+   "zeus": {
+    "cell": 4,
+    "victim": "ends",
+    "reader": {
+     "kind": "tool",
+     "tool": "zeus"
+    }
+   },
+   "dcgm": {
+    "cell": 4,
+    "victim": "ends",
+    "reader": {
+     "kind": "tool",
+     "tool": "dcgm"
+    }
+   }
+  },
+  "stages": [
+   {
+    "id": "A",
+    "what": "cells 1-3 at full load",
+    "load": "full",
+    "reps": 5,
+    "modes": [
+     "none",
+     "none",
+     "a10",
+     "a100",
+     "poll-none",
+     "poll-a10",
+     "poll-a100",
+     "a7",
+     "a13",
+     "a37",
+     "j10",
+     "j100",
+     "p10",
+     "self10",
+     "self100"
+    ]
+   },
+   {
+    "id": "B",
+    "what": "cell 4, real tools at their defaults, full load",
+    "load": "full",
+    "reps": 5,
+    "modes": [
+     "none",
+     "none",
+     "smi-l1",
+     "smi-q100",
+     "smi-once",
+     "codecarbon",
+     "zeus",
+     "dcgm"
+    ]
+   },
+   {
+    "id": "C",
+    "what": "cell 1 again at half load",
+    "load": "half",
+    "reps": 5,
+    "modes": [
+     "none",
+     "none",
+     "a10",
+     "a100"
+    ]
+   }
+  ]
+ },
+ "smoke": false,
+ "timings": {
+  "window": 60,
+  "warm": 30,
+  "lead": 3,
+  "victim_lead": 2,
+  "tail": 1.5,
+  "gap": 5,
+  "cool": 20
+ },
+ "runs": [
+  {
+   "key": "A/b1/none",
+   "stage": "A",
+   "block": 1,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/self10",
+   "stage": "A",
+   "block": 1,
+   "mode": "self10",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/a13",
+   "stage": "A",
+   "block": 1,
+   "mode": "a13",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/j100",
+   "stage": "A",
+   "block": 1,
+   "mode": "j100",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/poll-none",
+   "stage": "A",
+   "block": 1,
+   "mode": "poll-none",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/a10",
+   "stage": "A",
+   "block": 1,
+   "mode": "a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/poll-a10",
+   "stage": "A",
+   "block": 1,
+   "mode": "poll-a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/a100",
+   "stage": "A",
+   "block": 1,
+   "mode": "a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/a7",
+   "stage": "A",
+   "block": 1,
+   "mode": "a7",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/p10",
+   "stage": "A",
+   "block": 1,
+   "mode": "p10",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/j10",
+   "stage": "A",
+   "block": 1,
+   "mode": "j10",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/none#2",
+   "stage": "A",
+   "block": 1,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/self100",
+   "stage": "A",
+   "block": 1,
+   "mode": "self100",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/a37",
+   "stage": "A",
+   "block": 1,
+   "mode": "a37",
+   "load": "full"
+  },
+  {
+   "key": "A/b1/poll-a100",
+   "stage": "A",
+   "block": 1,
+   "mode": "poll-a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/poll-a10",
+   "stage": "A",
+   "block": 2,
+   "mode": "poll-a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/j100",
+   "stage": "A",
+   "block": 2,
+   "mode": "j100",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/poll-none",
+   "stage": "A",
+   "block": 2,
+   "mode": "poll-none",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/none",
+   "stage": "A",
+   "block": 2,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/j10",
+   "stage": "A",
+   "block": 2,
+   "mode": "j10",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/a100",
+   "stage": "A",
+   "block": 2,
+   "mode": "a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/self100",
+   "stage": "A",
+   "block": 2,
+   "mode": "self100",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/poll-a100",
+   "stage": "A",
+   "block": 2,
+   "mode": "poll-a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/a7",
+   "stage": "A",
+   "block": 2,
+   "mode": "a7",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/a10",
+   "stage": "A",
+   "block": 2,
+   "mode": "a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/p10",
+   "stage": "A",
+   "block": 2,
+   "mode": "p10",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/a37",
+   "stage": "A",
+   "block": 2,
+   "mode": "a37",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/self10",
+   "stage": "A",
+   "block": 2,
+   "mode": "self10",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/a13",
+   "stage": "A",
+   "block": 2,
+   "mode": "a13",
+   "load": "full"
+  },
+  {
+   "key": "A/b2/none#2",
+   "stage": "A",
+   "block": 2,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/j10",
+   "stage": "A",
+   "block": 3,
+   "mode": "j10",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/p10",
+   "stage": "A",
+   "block": 3,
+   "mode": "p10",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/poll-a10",
+   "stage": "A",
+   "block": 3,
+   "mode": "poll-a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/a37",
+   "stage": "A",
+   "block": 3,
+   "mode": "a37",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/a10",
+   "stage": "A",
+   "block": 3,
+   "mode": "a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/poll-none",
+   "stage": "A",
+   "block": 3,
+   "mode": "poll-none",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/none",
+   "stage": "A",
+   "block": 3,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/a7",
+   "stage": "A",
+   "block": 3,
+   "mode": "a7",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/j100",
+   "stage": "A",
+   "block": 3,
+   "mode": "j100",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/self10",
+   "stage": "A",
+   "block": 3,
+   "mode": "self10",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/a100",
+   "stage": "A",
+   "block": 3,
+   "mode": "a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/a13",
+   "stage": "A",
+   "block": 3,
+   "mode": "a13",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/poll-a100",
+   "stage": "A",
+   "block": 3,
+   "mode": "poll-a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/none#2",
+   "stage": "A",
+   "block": 3,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b3/self100",
+   "stage": "A",
+   "block": 3,
+   "mode": "self100",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/a100",
+   "stage": "A",
+   "block": 4,
+   "mode": "a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/j10",
+   "stage": "A",
+   "block": 4,
+   "mode": "j10",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/a13",
+   "stage": "A",
+   "block": 4,
+   "mode": "a13",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/a10",
+   "stage": "A",
+   "block": 4,
+   "mode": "a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/none",
+   "stage": "A",
+   "block": 4,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/self100",
+   "stage": "A",
+   "block": 4,
+   "mode": "self100",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/j100",
+   "stage": "A",
+   "block": 4,
+   "mode": "j100",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/self10",
+   "stage": "A",
+   "block": 4,
+   "mode": "self10",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/none#2",
+   "stage": "A",
+   "block": 4,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/a37",
+   "stage": "A",
+   "block": 4,
+   "mode": "a37",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/poll-a100",
+   "stage": "A",
+   "block": 4,
+   "mode": "poll-a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/a7",
+   "stage": "A",
+   "block": 4,
+   "mode": "a7",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/poll-a10",
+   "stage": "A",
+   "block": 4,
+   "mode": "poll-a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/poll-none",
+   "stage": "A",
+   "block": 4,
+   "mode": "poll-none",
+   "load": "full"
+  },
+  {
+   "key": "A/b4/p10",
+   "stage": "A",
+   "block": 4,
+   "mode": "p10",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/p10",
+   "stage": "A",
+   "block": 5,
+   "mode": "p10",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/none",
+   "stage": "A",
+   "block": 5,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/poll-none",
+   "stage": "A",
+   "block": 5,
+   "mode": "poll-none",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/a13",
+   "stage": "A",
+   "block": 5,
+   "mode": "a13",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/self100",
+   "stage": "A",
+   "block": 5,
+   "mode": "self100",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/j100",
+   "stage": "A",
+   "block": 5,
+   "mode": "j100",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/a37",
+   "stage": "A",
+   "block": 5,
+   "mode": "a37",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/j10",
+   "stage": "A",
+   "block": 5,
+   "mode": "j10",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/none#2",
+   "stage": "A",
+   "block": 5,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/a10",
+   "stage": "A",
+   "block": 5,
+   "mode": "a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/poll-a10",
+   "stage": "A",
+   "block": 5,
+   "mode": "poll-a10",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/poll-a100",
+   "stage": "A",
+   "block": 5,
+   "mode": "poll-a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/a100",
+   "stage": "A",
+   "block": 5,
+   "mode": "a100",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/self10",
+   "stage": "A",
+   "block": 5,
+   "mode": "self10",
+   "load": "full"
+  },
+  {
+   "key": "A/b5/a7",
+   "stage": "A",
+   "block": 5,
+   "mode": "a7",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/smi-l1",
+   "stage": "B",
+   "block": 1,
+   "mode": "smi-l1",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/none",
+   "stage": "B",
+   "block": 1,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/smi-once",
+   "stage": "B",
+   "block": 1,
+   "mode": "smi-once",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/dcgm",
+   "stage": "B",
+   "block": 1,
+   "mode": "dcgm",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/none#2",
+   "stage": "B",
+   "block": 1,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/smi-q100",
+   "stage": "B",
+   "block": 1,
+   "mode": "smi-q100",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/codecarbon",
+   "stage": "B",
+   "block": 1,
+   "mode": "codecarbon",
+   "load": "full"
+  },
+  {
+   "key": "B/b1/zeus",
+   "stage": "B",
+   "block": 1,
+   "mode": "zeus",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/smi-l1",
+   "stage": "B",
+   "block": 2,
+   "mode": "smi-l1",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/none",
+   "stage": "B",
+   "block": 2,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/dcgm",
+   "stage": "B",
+   "block": 2,
+   "mode": "dcgm",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/smi-once",
+   "stage": "B",
+   "block": 2,
+   "mode": "smi-once",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/zeus",
+   "stage": "B",
+   "block": 2,
+   "mode": "zeus",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/smi-q100",
+   "stage": "B",
+   "block": 2,
+   "mode": "smi-q100",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/none#2",
+   "stage": "B",
+   "block": 2,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b2/codecarbon",
+   "stage": "B",
+   "block": 2,
+   "mode": "codecarbon",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/smi-l1",
+   "stage": "B",
+   "block": 3,
+   "mode": "smi-l1",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/none",
+   "stage": "B",
+   "block": 3,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/smi-q100",
+   "stage": "B",
+   "block": 3,
+   "mode": "smi-q100",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/smi-once",
+   "stage": "B",
+   "block": 3,
+   "mode": "smi-once",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/none#2",
+   "stage": "B",
+   "block": 3,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/zeus",
+   "stage": "B",
+   "block": 3,
+   "mode": "zeus",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/dcgm",
+   "stage": "B",
+   "block": 3,
+   "mode": "dcgm",
+   "load": "full"
+  },
+  {
+   "key": "B/b3/codecarbon",
+   "stage": "B",
+   "block": 3,
+   "mode": "codecarbon",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/none",
+   "stage": "B",
+   "block": 4,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/smi-q100",
+   "stage": "B",
+   "block": 4,
+   "mode": "smi-q100",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/dcgm",
+   "stage": "B",
+   "block": 4,
+   "mode": "dcgm",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/smi-once",
+   "stage": "B",
+   "block": 4,
+   "mode": "smi-once",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/smi-l1",
+   "stage": "B",
+   "block": 4,
+   "mode": "smi-l1",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/codecarbon",
+   "stage": "B",
+   "block": 4,
+   "mode": "codecarbon",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/none#2",
+   "stage": "B",
+   "block": 4,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b4/zeus",
+   "stage": "B",
+   "block": 4,
+   "mode": "zeus",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/codecarbon",
+   "stage": "B",
+   "block": 5,
+   "mode": "codecarbon",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/smi-once",
+   "stage": "B",
+   "block": 5,
+   "mode": "smi-once",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/dcgm",
+   "stage": "B",
+   "block": 5,
+   "mode": "dcgm",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/none",
+   "stage": "B",
+   "block": 5,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/none#2",
+   "stage": "B",
+   "block": 5,
+   "mode": "none",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/zeus",
+   "stage": "B",
+   "block": 5,
+   "mode": "zeus",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/smi-q100",
+   "stage": "B",
+   "block": 5,
+   "mode": "smi-q100",
+   "load": "full"
+  },
+  {
+   "key": "B/b5/smi-l1",
+   "stage": "B",
+   "block": 5,
+   "mode": "smi-l1",
+   "load": "full"
+  },
+  {
+   "key": "C/b1/a10",
+   "stage": "C",
+   "block": 1,
+   "mode": "a10",
+   "load": "half"
+  },
+  {
+   "key": "C/b1/a100",
+   "stage": "C",
+   "block": 1,
+   "mode": "a100",
+   "load": "half"
+  },
+  {
+   "key": "C/b1/none",
+   "stage": "C",
+   "block": 1,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b1/none#2",
+   "stage": "C",
+   "block": 1,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b2/a10",
+   "stage": "C",
+   "block": 2,
+   "mode": "a10",
+   "load": "half"
+  },
+  {
+   "key": "C/b2/none",
+   "stage": "C",
+   "block": 2,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b2/a100",
+   "stage": "C",
+   "block": 2,
+   "mode": "a100",
+   "load": "half"
+  },
+  {
+   "key": "C/b2/none#2",
+   "stage": "C",
+   "block": 2,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b3/a10",
+   "stage": "C",
+   "block": 3,
+   "mode": "a10",
+   "load": "half"
+  },
+  {
+   "key": "C/b3/none",
+   "stage": "C",
+   "block": 3,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b3/none#2",
+   "stage": "C",
+   "block": 3,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b3/a100",
+   "stage": "C",
+   "block": 3,
+   "mode": "a100",
+   "load": "half"
+  },
+  {
+   "key": "C/b4/a100",
+   "stage": "C",
+   "block": 4,
+   "mode": "a100",
+   "load": "half"
+  },
+  {
+   "key": "C/b4/none",
+   "stage": "C",
+   "block": 4,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b4/none#2",
+   "stage": "C",
+   "block": 4,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b4/a10",
+   "stage": "C",
+   "block": 4,
+   "mode": "a10",
+   "load": "half"
+  },
+  {
+   "key": "C/b5/a100",
+   "stage": "C",
+   "block": 5,
+   "mode": "a100",
+   "load": "half"
+  },
+  {
+   "key": "C/b5/a10",
+   "stage": "C",
+   "block": 5,
+   "mode": "a10",
+   "load": "half"
+  },
+  {
+   "key": "C/b5/none",
+   "stage": "C",
+   "block": 5,
+   "mode": "none",
+   "load": "half"
+  },
+  {
+   "key": "C/b5/none#2",
+   "stage": "C",
+   "block": 5,
+   "mode": "none",
+   "load": "half"
+  }
+ ],
+ "tools": {
+  "smi-l1": {
+   "kind": "win",
+   "exe": "nvidia-smi",
+   "python": "/mnt/c/e1/venv/Scripts/python.exe",
+   "version": "nvidia-smi 621.24, NVML 621.24, driver 621.24"
+  },
+  "smi-q100": {
+   "kind": "win",
+   "exe": "nvidia-smi",
+   "python": "/mnt/c/e1/venv/Scripts/python.exe",
+   "version": "nvidia-smi 621.24, NVML 621.24, driver 621.24"
+  },
+  "smi-once": {
+   "kind": "wsl",
+   "exe": "/usr/lib/wsl/lib/nvidia-smi",
+   "python": "/usr/bin/python3",
+   "version": "nvidia-smi 620.73.02, NVML 620.73, driver 621.24"
+  },
+  "codecarbon": {
+   "kind": "wsl",
+   "python": "~/e1-readers-venv/bin/python",
+   "version": "3.3.3"
+  },
+  "zeus": {
+   "kind": "wsl",
+   "python": "~/e1-readers-venv/bin/python",
+   "version": "0.17.0"
+  },
+  "dcgm": {
+   "unavailable": "no dcgm-exporter or dcgmi on this PC: DCGM has no Windows build, and it is not installed in WSL. It cannot be installed by the task: `sudo -n true` says: sudo: a password is required; `apt-cache policy datacenter-gpu-manager` says: no output (rc=0)"
+  }
+ },
+ "env": {
+  "platform": "victim, second reader and load: native Windows python; this driver and CodeCarbon/Zeus/DCGM where tools.json says wsl: WSL2",
+  "smi": "name, driver_version, vbios_version, power.limit [W], power.default_limit [W], clocks.current.sm [MHz], clocks.max.sm [MHz], pcie.link.gen.current, pcie.link.width.current, fan.speed [%], temperature.gpu\nNVIDIA GeForce RTX 5080, 621.24, 98.03.6c.00.24, 360.00 W, 360.00 W, 180 MHz, 3090 MHz, 1, 16, 0 %, 31.22",
+  "repo_head": "f9ffb6ab9c96222810a9ec3d4b44926e2f24068a",
+  "win_python": "3.12.10 ? 2.11.0+cu128"
+ },
+ "gpu_apps_at_start": [],
+ "t": 1798019868.1045573
+}
